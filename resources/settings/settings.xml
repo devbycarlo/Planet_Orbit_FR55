@@ -1,0 +1,40 @@
+<settings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <setting propertyKey="@Properties.Theme" title="@Strings.ThemeTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.ThemeClassicLight</listEntry>
+            <listEntry value="1">@Strings.ThemeEclipseDark</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.ChapterStyle" title="@Strings.ChapterStyleTitle">
+        <settingConfig type="list">
+            <listEntry value="3">@Strings.ChapterConceptNums</listEntry>
+            <listEntry value="0">@Strings.ChapterMinimal</listEntry>
+            <listEntry value="1">@Strings.ChapterCardinalNums</listEntry>
+            <listEntry value="2">@Strings.ChapterBoldFive</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.ShowOrbitTracks" title="@Strings.ShowOrbitTracksTitle">
+        <settingConfig type="boolean" />
+    </setting>
+
+    <setting propertyKey="@Properties.SecondsMode" title="@Strings.SecondsModeTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.SecOff</listEntry>
+            <listEntry value="1">@Strings.SecRimDot</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.DataOverlay" title="@Strings.DataOverlayTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.DataPure</listEntry>
+            <listEntry value="1">@Strings.DataDateBat</listEntry>
+            <listEntry value="2">@Strings.DataDateBatHr</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.SleepBlackout" title="@Strings.SleepBlackoutTitle">
+        <settingConfig type="boolean" />
+    </setting>
+</settings>

@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build: Forerunner 55",
+      "type": "shell",
+      "command": "monkeyc",
+      "args": [
+        "-f",
+        "monkey.jungle",
+        "-o",
+        "${workspaceFolder}/bin/PlanetOrbitFace.prg",
+        "-d",
+        "fr55",
+        "-y",
+        "${workspaceFolder}/developer_key.der",
+        "-w"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [],
+      "detail": "Compile Planet Orbit watch face for Garmin Forerunner 55"
+    },
+    {
+      "label": "Run: Simulator (fr55)",
+      "type": "shell",
+      "command": "monkeydo",
+      "args": [
+        "${workspaceFolder}/bin/PlanetOrbitFace.prg",
+        "fr55"
+      ],
+      "dependsOn": "Build: Forerunner 55",
+      "group": "test",
+      "problemMatcher": [],
+      "detail": "Launch Planet Orbit watch face in the Connect IQ simulator"
+    }
+  ]
+}

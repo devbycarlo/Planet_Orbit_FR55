@@ -1,0 +1,14 @@
+<properties xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <!-- 0=Light, 1=Dark -->
+    <property id="Theme" type="number">0</property>
+    <!-- 0=Minimal 60 ticks, 1=Ticks + 60/15/30/45, 2=Ticks + 5-Min Dots, 3=Concept (Ticks + 5-Min Nums) -->
+    <property id="ChapterStyle" type="number">3</property>
+    <!-- Subtle stippled pixel orbit rings for hour & minute tracks -->
+    <property id="ShowOrbitTracks" type="boolean">false</property>
+    <!-- 0=Off (pure 3-dot), 1=Satellite dot on rim (awake only) -->
+    <property id="SecondsMode" type="number">0</property>
+    <!-- 0=Pure Orbit, 1=Date + Battery, 2=Date + Battery + HR -->
+    <property id="DataOverlay" type="number">0</property>
+    <!-- False keeps MIP orbital dial visible (updates 1x/min); true matches ref repo blackout -->
+    <property id="SleepBlackout" type="boolean">false</property>
+</properties>

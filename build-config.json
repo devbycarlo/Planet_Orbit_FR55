@@ -1,0 +1,8 @@
+{
+  "device": "fr55",
+  "key": "developer_key.der",
+  "warn": true,
+  "output": "bin/PlanetOrbitFace.prg",
+  "lastBuilt": null,
+  "sizeBytes": null
+}

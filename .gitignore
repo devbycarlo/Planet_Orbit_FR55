@@ -1,0 +1,25 @@
+# Connect IQ build outputs (regenerate with build.sh / build.ps1)
+bin/
+*.prg
+*.prg.debug.xml
+*.mbc
+*.mcgen
+
+# Compiler symbol dumps
+*.mir
+
+# Secrets — never commit signing keys
+developer_key.der
+developer_key.pem
+*.pem
+*.p12
+
+# Session exports / scratch bundles
+garmin-fr55-session-export/
+garmin-fr55-preview/
+
+# Editor/OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*~

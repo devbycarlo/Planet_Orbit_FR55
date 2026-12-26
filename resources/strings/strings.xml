@@ -1,0 +1,26 @@
+<strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">Planet Orbit</string>
+
+    <string id="ThemeTitle">Theme</string>
+    <string id="ThemeClassicLight">Light (Concept)</string>
+    <string id="ThemeEclipseDark">Dark</string>
+
+    <string id="ChapterStyleTitle">Chapter Ring Style</string>
+    <string id="ChapterConceptNums">Ticks + 5-Min Nums (Concept)</string>
+    <string id="ChapterMinimal">Minimal 60 Ticks</string>
+    <string id="ChapterCardinalNums">Ticks + 60/15/30/45</string>
+    <string id="ChapterBoldFive">Ticks + 5-Min Dots</string>
+
+    <string id="ShowOrbitTracksTitle">Show Dotted Orbit Paths</string>
+
+    <string id="SecondsModeTitle">Seconds Indicator (Awake)</string>
+    <string id="SecOff">Off (Pure 3-Dot)</string>
+    <string id="SecRimDot">Satellite Dot on Rim</string>
+
+    <string id="DataOverlayTitle">Minimal Data Overlay</string>
+    <string id="DataPure">Pure Orbit (None)</string>
+    <string id="DataDateBat">Date + Battery</string>
+    <string id="DataDateBatHr">Date + Battery + HR</string>
+
+    <string id="SleepBlackoutTitle">Blackout Screen in Sleep Mode</string>
+</strings>
