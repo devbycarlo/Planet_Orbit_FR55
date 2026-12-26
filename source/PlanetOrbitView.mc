@@ -8,6 +8,7 @@ using Toybox.Time.Gregorian;
 
 // Minimalist "Planet Orbit Concept Mode" watch face for Garmin Forerunner 55
 // (208x208 round, 8-color MIP, API 3.4 / System 5, 96 KB watch face limit).
+container fr55
 //
 // Time-telling principle:
 //   - Center dot = Sun / fixed axis anchor

@@ -2,6 +2,7 @@ using Toybox.Math;
 
 // Precomputes circular tick coordinates and stippled orbit dots once in onLayout()
 // so every onUpdate() executes cleanly with minimal battery and watchdog cost.
+container fr55
 class OrbitGeometry {
 
     const TICK_COUNT = 60;

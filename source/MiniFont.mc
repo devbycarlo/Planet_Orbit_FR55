@@ -3,6 +3,7 @@ using Toybox.Graphics;
 // Zero-asset 5-row proportional pixel font for crisp cardinal chapter markers (60/15/30/45)
 // and optional subtle Orbit + Data overlays (date, battery, heart rate).
 module MiniFont {
+container fr55
 
     function getGlyph(ch) {
         switch (ch) {
