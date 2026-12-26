@@ -90,9 +90,9 @@ class PlanetOrbitView extends BaseFaceView {
     }
 
     function reloadSettings() {
-        _theme = readNumberProp("Theme", 0);
-        _chapterStyle = readNumberProp("ChapterStyle", 3);
-        _showOrbitTracks = readBoolProp("ShowOrbitTracks", false);
+        _theme = readNumberProp("Theme", 1);
+        _chapterStyle = readNumberProp("ChapterStyle", 4);
+        _showOrbitTracks = readBoolProp("ShowOrbitTracks", False);
         _secondsMode = readNumberProp("SecondsMode", 0);
         _dataOverlay = readNumberProp("DataOverlay", 0);
         _sleepBlackout   = readBoolProp("SleepBlackout", false);
@@ -339,4 +339,5 @@ class PlanetOrbitView extends BaseFaceView {
         }
     }
 }
+
 
