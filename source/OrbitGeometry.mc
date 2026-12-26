@@ -16,6 +16,8 @@ class OrbitGeometry {
     var rCardOut = 100;
     var rConceptMinorOut = 88;
     var rConceptMajorOut = 90;
+    var rConceptCardOut = 87;
+    var rHourNum = 91;
     var rFiveDot = 99;
     var rFiveNum = 97;
     var rHourOrbit = 42;
@@ -29,6 +31,12 @@ class OrbitGeometry {
     // Shorter outer endpoints for the concept ring (leaves room for 5-min numerals)
     var conceptTickX1;
     var conceptTickY1;
+    // Short cardinal tick endpoints for 12/3/6/9 when hour numerals are present
+    var cardTickX1;
+    var cardTickY1;
+    // Hour numeral centers at 12/3/6/9 (inner ring)
+    var hourNumX;
+    var hourNumY;
 
     // Outer 5-min accent dot positions (12 points)
     var fiveDotX;
@@ -54,6 +62,10 @@ class OrbitGeometry {
         tickY1 = new [TICK_COUNT];
         conceptTickX1 = new [TICK_COUNT];
         conceptTickY1 = new [TICK_COUNT];
+        cardTickX1 = new [TICK_COUNT];
+        cardTickY1 = new [TICK_COUNT];
+        hourNumX = new [12];
+        hourNumY = new [12];
 
         fiveDotX = new [12];
         fiveDotY = new [12];
@@ -89,6 +101,8 @@ class OrbitGeometry {
             tickY1[i] = Math.round(_cy + (sinA * rOut)).toNumber();
             conceptTickX1[i] = Math.round(_cx + (cosA * rConceptOut)).toNumber();
             conceptTickY1[i] = Math.round(_cy + (sinA * rConceptOut)).toNumber();
+            cardTickX1[i] = Math.round(_cx + (cosA * rConceptCardOut)).toNumber();
+            cardTickY1[i] = Math.round(_cy + (sinA * rConceptCardOut)).toNumber();
 
             if ((i % 5) == 0) {
                 var idx = i / 5;
@@ -96,6 +110,11 @@ class OrbitGeometry {
                 fiveDotY[idx] = Math.round(_cy + (sinA * rFiveDot)).toNumber();
                 fiveNumX[idx] = Math.round(_cx + (cosA * rFiveNum)).toNumber();
                 fiveNumY[idx] = Math.round(_cy + (sinA * rFiveNum)).toNumber();
+            }
+            if ((i % 15) == 0) {
+                var hIdx = i / 15;
+                hourNumX[hIdx] = Math.round(_cx + (cosA * rHourNum)).toNumber();
+                hourNumY[hIdx] = Math.round(_cy + (sinA * rHourNum)).toNumber();
             }
         }
 

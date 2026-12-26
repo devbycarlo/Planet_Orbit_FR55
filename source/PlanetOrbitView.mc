@@ -22,6 +22,8 @@ class PlanetOrbitView extends BaseFaceView {
     const R_CARD_OUT      = 100;
     const R_CONCEPT_MINOR = 88;
     const R_CONCEPT_MAJOR = 90;
+    const R_CONCEPT_CARD = 87;
+    const R_HOUR_NUM = 91;
     const R_FIVE_DOT      = 99;
     const R_FIVE_NUM      = 97;
     const R_HOUR_ORBIT    = 42;
@@ -78,6 +80,8 @@ class PlanetOrbitView extends BaseFaceView {
         _geo.rCardOut = R_CARD_OUT;
         _geo.rConceptMinorOut = R_CONCEPT_MINOR;
         _geo.rConceptMajorOut = R_CONCEPT_MAJOR;
+        _geo.rConceptCardOut = R_CONCEPT_CARD;
+        _geo.rHourNum = R_HOUR_NUM;
         _geo.rFiveDot = R_FIVE_DOT;
         _geo.rFiveNum = R_FIVE_NUM;
         _geo.rHourOrbit = R_HOUR_ORBIT;
@@ -266,12 +270,24 @@ class PlanetOrbitView extends BaseFaceView {
                 // Leave clean space for upright cardinal numerals 60/15/30/45
                 continue;
             }
-            dc.drawLine(_geo.tickX0[j], _geo.tickY0[j], tickEndX[j], tickEndY[j]);
+            var ex = tickEndX[j];
+            var ey = tickEndY[j];
+            if (useConcept && (j % 15) == 0) {
+                // Shorten cardinal ticks so the inner hour numerals 12/3/6/9 fit
+                ex = _geo.cardTickX1[j];
+                ey = _geo.cardTickY1[j];
+            }
+            dc.drawLine(_geo.tickX0[j], _geo.tickY0[j], ex, ey);
         }
         dc.setPenWidth(1);
 
         if (useConcept) {
             // Style 3: Full concept-watch outer minute markings (60, 5, 10, ..., 55)
+            // plus the inner hour ring numerals 12/3/6/9
+            MiniFont.drawCentered(dc, "12", _geo.hourNumX[0], _geo.hourNumY[0] - 2, 1, 1, _tickColor);
+            MiniFont.drawCentered(dc, "3", _geo.hourNumX[3], _geo.hourNumY[3] - 2, 1, 1, _tickColor);
+            MiniFont.drawCentered(dc, "6", _geo.hourNumX[6], _geo.hourNumY[6] - 2, 1, 1, _tickColor);
+            MiniFont.drawCentered(dc, "9", _geo.hourNumX[9], _geo.hourNumY[9] - 2, 1, 1, _tickColor);
             for (var n = 0; n < 12; n++) {
                 MiniFont.drawCentered(dc, _fiveLabels[n], _geo.fiveNumX[n], _geo.fiveNumY[n] - 2, 1, 1, _tickColor);
             }
