@@ -1,4 +1,4 @@
-﻿using Toybox.Application.Properties;
+using Toybox.Application.Properties;
 using Toybox.Graphics;
 using Toybox.Lang;
 using Toybox.Math;
@@ -92,7 +92,7 @@ class PlanetOrbitView extends BaseFaceView {
     function reloadSettings() {
         _theme = readNumberProp("Theme", 1);
         _chapterStyle = readNumberProp("ChapterStyle", 4);
-        _showOrbitTracks = readBoolProp("ShowOrbitTracks", False);
+        _showOrbitTracks = readBoolProp("ShowOrbitTracks", false);
         _secondsMode = readNumberProp("SecondsMode", 0);
         _dataOverlay = readNumberProp("DataOverlay", 0);
         _sleepBlackout   = readBoolProp("SleepBlackout", false);
