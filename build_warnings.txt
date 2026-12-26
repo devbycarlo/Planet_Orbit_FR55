@@ -1,0 +1,23 @@
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\MiniFont.mc:8,40: mismatched input '[' expecting {'{', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\MiniFont.mc:41,4: extraneous input '}' expecting {<EOF>, 'class', 'module', 'using', 'import', 'alias', 'typedef', 'public', 'const', 'native', 'var', 'enum', 'function', '('}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\MiniFont.mc:51,32: mismatched input '[' expecting ';'
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\MiniFont.mc:69,32: mismatched input '[' expecting ';'
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\MiniFont.mc:98: extraneous input '}' expecting {<EOF>, 'class', 'module', 'using', 'import', 'alias', 'typedef', 'public', 'const', 'native', 'var', 'enum', 'function', '('}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:28,29: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:29,29: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:30,29: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:31,29: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:33,36: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:34,36: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:36,33: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:37,33: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:39,31: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:40,31: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:43,31: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:44,31: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:47,31: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:48,31: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:51,33: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:52,33: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:53,32: mismatched input '[' expecting {',', ';'}
+ERROR: fr55: C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc:54,32: mismatched input '[' expecting {',', ';'}
