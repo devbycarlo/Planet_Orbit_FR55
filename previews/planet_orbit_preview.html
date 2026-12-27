@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    canvas.pixelated {
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+    .bezel-ring {
+      box-shadow:
+        inset 0 2px 6px rgba(255,255,255,0.14),
+        inset 0 -3px 8px rgba(0,0,0,0.85),
+        0 8px 24px rgba(0,0,0,0.35);
+    }
+  </style>
+</head>
+<body class="bg-transparent text-[var(--foreground)] antialiased p-0 m-0">
+  <div class="py-2 flex flex-col sm:flex-row items-center justify-center gap-5 min-w-0">
+    <!-- FR55 watch bezel + exact 208x208 canvas -->
+    <div class="flex flex-col items-center gap-2 shrink-0">
+      <div class="bezel-ring rounded-full p-3.5 bg-[#181a1f] border border-[#323640] relative flex items-center justify-center">
+        <span class="absolute -left-1.5 top-[22%] w-1.5 h-5 rounded-l bg-[#2d313a]"></span>
+        <span class="absolute -left-1.5 top-[46%] w-1.5 h-5 rounded-l bg-[#2d313a]"></span>
+        <span class="absolute -left-1.5 top-[70%] w-1.5 h-5 rounded-l bg-[#2d313a]"></span>
+        <span class="absolute -right-1.5 top-[25%] w-1.5 h-6 rounded-r bg-[#2d313a]"></span>
+        <span class="absolute -right-1.5 top-[66%] w-1.5 h-5 rounded-r bg-[#2d313a]"></span>
+        <div class="rounded-full overflow-hidden bg-black w-[228px] h-[228px] border border-[#0d0e11]">
+          <canvas id="watch" width="208" height="208" class="pixelated w-full h-full block"></canvas>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 text-xs font-mono text-[var(--muted-foreground)]">
+        <span id="timeReadout" class="text-[var(--foreground)] tabular-nums">03:10</span>
+        <span>&middot;</span>
+        <span>208&times;208 MIP</span>
+      </div>
+    </div>
+
+    <!-- Compact controls -->
+    <div class="flex flex-col gap-2.5 w-full max-w-[280px] text-xs min-w-0">
+      <!-- Theme swatches -->
+      <div class="flex flex-col gap-1.5 pb-2 border-b border-[var(--card-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-[var(--muted-foreground)] font-medium">Theme</span>
+          <span id="themeName" class="font-mono text-[var(--foreground)]">Light</span>
+        </div>
+        <div id="themeSwatches" class="flex items-center gap-2"></div>
+      </div>
+
+      <!-- Chapter & Overlay selectors -->
+      <div class="grid grid-cols-2 gap-1.5 pb-2 border-b border-[var(--card-border)]">
+        <button id="btnChapter" type="button" class="px-2 py-1 rounded border border-[var(--card-border)] bg-transparent text-[var(--foreground)] text-left truncate">Ring: Concept</button>
+        <button id="btnOverlay" type="button" class="px-2 py-1 rounded border border-[var(--card-border)] bg-transparent text-[var(--foreground)] text-left truncate">Data: Pure</button>
+        <button id="btnTracks" type="button" class="px-2 py-1 rounded border border-[var(--card-border)] bg-transparent text-[var(--foreground)] text-left truncate">Orbits: Off</button>
+        <button id="btnSeconds" type="button" class="px-2 py-1 rounded border border-[var(--card-border)] bg-transparent text-[var(--foreground)] text-left truncate">Sec Dot: Off</button>
+      </div>
+
+      <!-- Time mode & scrubber -->
+      <div class="flex flex-col gap-1.5">
+        <div class="flex items-center gap-1.5">
+          <button id="btnConcept" type="button" class="flex-1 px-2 py-1 rounded border border-[var(--card-border)] bg-[var(--primary)] text-[var(--primary-foreground)] font-medium">3:10 Concept</button>
+          <button id="btnLive" type="button" class="flex-1 px-2 py-1 rounded border border-[var(--card-border)] bg-transparent text-[var(--foreground)] font-medium">Live Clock</button>
+          <button id="btnAA" type="button" class="px-2 py-1 rounded border border-[var(--card-border)] bg-transparent text-[var(--foreground)] font-mono" title="Toggle crisp pixel vs smoothed rendering">AA</button>
+        </div>
+        <label class="flex flex-col gap-1 text-[var(--muted-foreground)]">
+          <div class="flex justify-between">
+            <span>Scrub Time</span>
+            <span id="scrubHint" class="font-mono text-[var(--foreground)]">Hour 3 &middot; Min 10</span>
+          </div>
+          <input id="timeSlider" type="range" min="0" max="719" step="1" value="190" class="w-full accent-[var(--primary)]" />
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const canvas = document.getElementById('watch');
+    const ctx = canvas.getContext('2d');
+
+    const CX = 104, CY = 104;
+    const R_DIAL = 84, R_MINOR_OUT = 93, R_MAJOR_OUT = 97, R_CARD_OUT = 100;
+    const R_CONCEPT_MINOR = 88, R_CONCEPT_MAJOR = 90, R_FIVE_DOT = 99, R_FIVE_NUM = 97;
+    const R_HOUR_ORBIT = 42, R_MIN_ORBIT = 73, R_SEC_DOT = 84;
+    const SUN_R = 8, HOUR_R = 8, MIN_R = 5, SEC_R = 2;
+
+    const THEMES = [
+      { id: 0, name: 'Light', swatch: '#FFFFFF', ring: '#000000', chapterBg: '#000000', dialBg: '#FFFFFF', tick: '#FFFFFF', sun: '#000000', hour: '#000000', min: '#000000', sec: '#FF0000', rimRing: false },
+      { id: 1, name: 'Dark',  swatch: '#000000', ring: '#FFFFFF', chapterBg: '#000000', dialBg: '#000000', tick: '#FFFFFF', sun: '#FFFFFF', hour: '#FFFFFF', min: '#FFFFFF', sec: '#00FFFF', rimRing: true  }
+    ];
+
+    const GLYPHS = {
+      '0': [3, 7, 5, 5, 5, 7], '1': [3, 2, 6, 2, 2, 7], '2': [3, 7, 1, 7, 4, 7],
+      '3': [3, 7, 1, 7, 1, 7], '4': [3, 5, 5, 7, 1, 1], '5': [3, 7, 4, 7, 1, 7],
+      '6': [3, 7, 4, 7, 5, 7], '7': [3, 7, 1, 1, 2, 2], '8': [3, 7, 5, 7, 5, 7],
+      '9': [3, 7, 5, 7, 1, 7],
+      'A': [3, 2, 5, 7, 5, 5], 'B': [3, 6, 5, 6, 5, 6], 'E': [3, 7, 4, 6, 4, 7],
+      'F': [3, 7, 4, 6, 4, 4], 'H': [3, 5, 5, 7, 5, 5], 'M': [5, 17, 27, 21, 17, 17],
+      'O': [3, 7, 5, 5, 5, 7], 'P': [3, 7, 5, 7, 4, 4], 'R': [3, 6, 5, 6, 5, 5],
+      'S': [3, 7, 4, 7, 1, 7], 'T': [3, 7, 2, 2, 2, 2], 'U': [3, 5, 5, 5, 5, 7],
+      'W': [5, 17, 17, 21, 27, 17],
+      '.': [1, 0, 0, 0, 0, 1], '-': [3, 0, 0, 7, 0, 0], '%': [3, 5, 1, 2, 4, 5],
+      ' ': [2, 0, 0, 0, 0, 0]
+    };
+
+    const DAY_CODES = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'];
+    const FIVE_LABELS = ['60', '5', '10', '15', '20', '25', '30', '35', '40', '45', '50', '55'];
+    const CHAPTER_ORDER = [3, 0, 1, 2];
+    const CHAPTER_LABELS = { 0: 'Ticks', 1: '60/15/30/45', 2: '5m Dots', 3: 'Concept' };
+    const OVERLAY_LABELS = ['Pure', 'Date+Bat', '+HR'];
+
+    const state = {
+      themeIdx: 0,
+      chapterOrderIdx: 0,
+      chapterStyle: 3,
+      dataOverlay: 0,
+      showTracks: false,
+      secondsMode: 0,
+      live: false,
+      manualMinutes: 190, // 3:10 concept reference shot
+      antiAlias: true
+    };
+
+    function measureWidth(text, scale, gap) {
+      let total = 0;
+      for (let i = 0; i < text.length; i++) {
+        const g = GLYPHS[text[i]] || GLYPHS[' '];
+        total += g[0] * scale + (i < text.length - 1 ? gap : 0);
+      }
+      return total;
+    }
+
+    function drawCenteredText(text, cx, y, scale, gap, color) {
+      const w = measureWidth(text, scale, gap);
+      let cursorX = Math.floor(cx - w / 2);
+      ctx.fillStyle = color;
+      for (let i = 0; i < text.length; i++) {
+        const g = GLYPHS[text[i]] || GLYPHS[' '];
+        const gw = g[0];
+        for (let r = 0; r < 5; r++) {
+          const bits = g[r + 1];
+          for (let c = 0; c < gw; c++) {
+            if ((bits & (1 << (gw - 1 - c))) !== 0) {
+              ctx.fillRect(cursorX + c * scale, y + r * scale, scale, scale);
+            }
+          }
+        }
+        cursorX += gw * scale + gap;
+      }
+    }
+
+    function fillCircle(x, y, r, color) {
+      ctx.fillStyle = color;
+      if (state.antiAlias) {
+        ctx.beginPath();
+        ctx.arc(x, y, r, 0, Math.PI * 2);
+        ctx.fill();
+      } else {
+        // Hard-edged pixel-binned circle resembling non-AA FR55 MIP
+        const r2 = r * r;
+        const ix = Math.round(x), iy = Math.round(y);
+        for (let dy = -r; dy <= r; dy++) {
+          for (let dx = -r; dx <= r; dx++) {
+            if (dx * dx + dy * dy <= r2 + 0.35) {
+              ctx.fillRect(ix + dx, iy + dy, 1, 1);
+            }
+          }
+        }
+      }
+    }
+
+    function draw() {
+      const t = THEMES[state.themeIdx];
+      let hour, min, sec;
+      if (state.live) {
+        const now = new Date();
+        hour = now.getHours() % 12;
+        min = now.getMinutes();
+        sec = now.getSeconds();
+      } else {
+        hour = Math.floor(state.manualMinutes / 60) % 12;
+        min = state.manualMinutes % 60;
+        sec = 18;
+      }
+
+      const dispHr = hour === 0 ? 12 : hour;
+      document.getElementById('timeReadout').textContent =
+        `${String(dispHr).padStart(2, '0')}:${String(min).padStart(2, '0')}`;
+      document.getElementById('scrubHint').textContent =
+        `Hour ${dispHr} \u00B7 Min ${String(min).padStart(2, '0')}`;
+
+      // 1. Chapter background
+      ctx.fillStyle = t.chapterBg;
+      ctx.fillRect(0, 0, 208, 208);
+
+      // 2. 60-tick outer chapter ring
+      ctx.strokeStyle = t.tick;
+      const useConcept = (state.chapterStyle === 3);
+      for (let i = 0; i < 60; i++) {
+        const rad = (i * Math.PI / 30) - Math.PI / 2;
+        const isCard = (i % 15 === 0);
+        const isMaj = (i % 5 === 0);
+        if (state.chapterStyle === 1 && isCard) continue;
+
+        const rOut = useConcept
+          ? (isMaj ? R_CONCEPT_MAJOR : R_CONCEPT_MINOR)
+          : (isCard ? R_CARD_OUT : (isMaj ? R_MAJOR_OUT : R_MINOR_OUT));
+        ctx.lineWidth = isMaj ? 2 : 1;
+        ctx.beginPath();
+        ctx.moveTo(Math.round(CX + Math.cos(rad) * R_DIAL), Math.round(CY + Math.sin(rad) * R_DIAL));
+        ctx.lineTo(Math.round(CX + Math.cos(rad) * rOut), Math.round(CY + Math.sin(rad) * rOut));
+        ctx.stroke();
+
+        if (state.chapterStyle === 2 && isMaj) {
+          fillCircle(
+            Math.round(CX + Math.cos(rad) * R_FIVE_DOT),
+            Math.round(CY + Math.sin(rad) * R_FIVE_DOT),
+            1.4,
+            t.id === 0 ? t.tick : t.min
+          );
+        }
+      }
+
+      if (useConcept) {
+        for (let n = 0; n < 12; n++) {
+          const rad = (n * 5 * Math.PI / 30) - Math.PI / 2;
+          const nx = Math.round(CX + Math.cos(rad) * R_FIVE_NUM);
+          const ny = Math.round(CY + Math.sin(rad) * R_FIVE_NUM);
+          drawCenteredText(FIVE_LABELS[n], nx, ny - 2, 1, 1, t.tick);
+        }
+      } else if (state.chapterStyle === 1) {
+        [0, 3, 6, 9].forEach((n) => {
+          const rad = (n * 5 * Math.PI / 30) - Math.PI / 2;
+          const nx = Math.round(CX + Math.cos(rad) * R_FIVE_NUM);
+          const ny = Math.round(CY + Math.sin(rad) * R_FIVE_NUM);
+          drawCenteredText(FIVE_LABELS[n], nx, ny - 2, 1, 1, t.tick);
+        });
+      }
+
+      // 3. Inner dial disc
+      fillCircle(CX, CY, R_DIAL, t.dialBg);
+      if (t.rimRing) {
+        ctx.strokeStyle = t.tick;
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.arc(CX, CY, R_DIAL, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      // 4. Optional stippled orbit tracks
+      if (state.showTracks) {
+        ctx.fillStyle = t.hour;
+        for (let h = 0; h < 36; h++) {
+          const a = (h * Math.PI / 18) - Math.PI / 2;
+          ctx.fillRect(Math.round(CX + Math.cos(a) * R_HOUR_ORBIT), Math.round(CY + Math.sin(a) * R_HOUR_ORBIT), 1, 1);
+        }
+        ctx.fillStyle = t.min;
+        for (let m = 0; m < 60; m++) {
+          const a = (m * Math.PI / 30) - Math.PI / 2;
+          ctx.fillRect(Math.round(CX + Math.cos(a) * R_MIN_ORBIT), Math.round(CY + Math.sin(a) * R_MIN_ORBIT), 1, 1);
+        }
+      }
+
+      // 5. Optional minimal data overlay (planets eclipse cleanly on top)
+      if (state.dataOverlay > 0) {
+        const now = new Date();
+        const textCol = t.dialBg === '#FFFFFF' ? '#000000' : '#FFFFFF';
+        const dateStr = `${DAY_CODES[now.getDay()]} ${String(now.getDate()).padStart(2, '0')}`;
+        drawCenteredText(dateStr, CX, 79, 1, 1, textCol);
+        drawCenteredText('84%', CX, 124, 1, 1, textCol);
+        if (state.dataOverlay === 2) {
+          drawCenteredText('64', CX, 160, 1, 1, textCol);
+        }
+      }
+
+      // 6. Smooth planetary positions
+      const hourFrac = hour + min / 60;
+      const minFrac = state.secondsMode > 0 && state.live ? min + sec / 60 : min;
+      const hourAngle = (hourFrac / 12) * Math.PI * 2 - Math.PI / 2;
+      const minAngle = (minFrac / 60) * Math.PI * 2 - Math.PI / 2;
+
+      const hx = Math.round(CX + Math.cos(hourAngle) * R_HOUR_ORBIT);
+      const hy = Math.round(CY + Math.sin(hourAngle) * R_HOUR_ORBIT);
+      const mx = Math.round(CX + Math.cos(minAngle) * R_MIN_ORBIT);
+      const my = Math.round(CY + Math.sin(minAngle) * R_MIN_ORBIT);
+
+      const halo = state.showTracks || state.dataOverlay > 0;
+
+      // Center Sun
+      if (halo) fillCircle(CX, CY, SUN_R + 2, t.dialBg);
+      fillCircle(CX, CY, SUN_R, t.sun);
+
+      // Inner Hour Planet
+      if (halo) fillCircle(hx, hy, HOUR_R + 2, t.dialBg);
+      fillCircle(hx, hy, HOUR_R, t.hour);
+
+      // Outer Minute Planet
+      if (halo) fillCircle(mx, my, MIN_R + 2, t.dialBg);
+      fillCircle(mx, my, MIN_R, t.min);
+
+      // Optional awake Seconds Satellite Dot riding the chapter border
+      if (state.secondsMode === 1) {
+        const secAngle = (sec / 60) * Math.PI * 2 - Math.PI / 2;
+        const sx = Math.round(CX + Math.cos(secAngle) * R_SEC_DOT);
+        const sy = Math.round(CY + Math.sin(secAngle) * R_SEC_DOT);
+        fillCircle(sx, sy, SEC_R + 1, t.dialBg);
+        fillCircle(sx, sy, SEC_R, t.sec);
+      }
+    }
+
+    // Build theme swatches
+    const swatchEl = document.getElementById('themeSwatches');
+    THEMES.forEach((th, idx) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.title = th.name;
+      btn.style.backgroundColor = th.swatch;
+      btn.style.boxShadow = `inset 0 0 0 1px ${th.ring}`;
+      btn.className = 'w-6 h-6 rounded-full border-2 transition-transform hover:scale-110 ' +
+        (idx === state.themeIdx ? 'border-[var(--primary)] scale-110' : 'border-transparent');
+      btn.onclick = () => {
+        state.themeIdx = idx;
+        document.getElementById('themeName').textContent = th.name;
+        Array.from(swatchEl.children).forEach((c, i) => {
+          c.className = 'w-6 h-6 rounded-full border-2 transition-transform hover:scale-110 ' +
+            (i === state.themeIdx ? 'border-[var(--primary)] scale-110' : 'border-transparent');
+        });
+        draw();
+      };
+      swatchEl.appendChild(btn);
+    });
+
+    document.getElementById('btnChapter').onclick = (e) => {
+      state.chapterOrderIdx = (state.chapterOrderIdx + 1) % CHAPTER_ORDER.length;
+      state.chapterStyle = CHAPTER_ORDER[state.chapterOrderIdx];
+      e.target.textContent = `Ring: ${CHAPTER_LABELS[state.chapterStyle]}`;
+      draw();
+    };
+    document.getElementById('btnOverlay').onclick = (e) => {
+      state.dataOverlay = (state.dataOverlay + 1) % 3;
+      e.target.textContent = `Data: ${OVERLAY_LABELS[state.dataOverlay]}`;
+      draw();
+    };
+    document.getElementById('btnTracks').onclick = (e) => {
+      state.showTracks = !state.showTracks;
+      e.target.textContent = `Orbits: ${state.showTracks ? 'On' : 'Off'}`;
+      draw();
+    };
+    document.getElementById('btnSeconds').onclick = (e) => {
+      state.secondsMode = state.secondsMode ? 0 : 1;
+      e.target.textContent = `Sec Dot: ${state.secondsMode ? 'On' : 'Off'}`;
+      draw();
+    };
+
+    const btnConcept = document.getElementById('btnConcept');
+    const btnLive = document.getElementById('btnLive');
+    const slider = document.getElementById('timeSlider');
+    const btnAA = document.getElementById('btnAA');
+
+    function syncModeButtons() {
+      btnConcept.className = 'flex-1 px-2 py-1 rounded border border-[var(--card-border)] font-medium ' +
+        (!state.live ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'bg-transparent text-[var(--foreground)]');
+      btnLive.className = 'flex-1 px-2 py-1 rounded border border-[var(--card-border)] font-medium ' +
+        (state.live ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'bg-transparent text-[var(--foreground)]');
+    }
+
+    btnConcept.onclick = () => {
+      state.live = false;
+      state.manualMinutes = 190;
+      slider.value = 190;
+      syncModeButtons();
+      draw();
+    };
+    btnLive.onclick = () => {
+      state.live = true;
+      const now = new Date();
+      slider.value = (now.getHours() % 12) * 60 + now.getMinutes();
+      syncModeButtons();
+      draw();
+    };
+    btnAA.onclick = () => {
+      state.antiAlias = !state.antiAlias;
+      btnAA.className = 'px-2 py-1 rounded border border-[var(--card-border)] font-mono ' +
+        (!state.antiAlias ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'bg-transparent text-[var(--foreground)]');
+      draw();
+    };
+    slider.oninput = (e) => {
+      state.live = false;
+      state.manualMinutes = parseInt(e.target.value, 10);
+      syncModeButtons();
+      draw();
+    };
+
+    try { const saved = JSON.parse(localStorage.getItem('planet_orbit_state') || 'null'); if (saved) Object.assign(state, saved); } catch (e) {}
+    const __draw = draw;
+    draw = function () { __draw(); try { localStorage.setItem('planet_orbit_state', JSON.stringify(state)); } catch (e) {} };
+    draw();
+    setInterval(() => { if (state.live) draw(); }, 1000);
+  </script>
+</body>
+</html>

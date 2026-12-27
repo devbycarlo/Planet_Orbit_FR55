@@ -1,8 +1,12 @@
-﻿{
-    "device":  "fr55",
-    "key":  "developer_key.der",
-    "warn":  true,
-    "output":  "bin/PlanetOrbitFace.prg",
-    "lastBuilt":  "2026-12-26 23:13",
-    "sizeBytes":  114780
+{
+  "project": "Planet Orbit",
+  "device": "fr55",
+  "manifest": "manifest.xml",
+  "jungle": "monkey.jungle",
+  "output": "bin/PlanetOrbitFace.prg",
+  "command": "monkeyc -f monkey.jungle -o bin/PlanetOrbitFace.prg -d fr55 -y developer_key.der -w",
+  "developerKey": "developer_key.der",
+  "simulator": {
+    "command": "monkeydo bin/PlanetOrbitFace.prg fr55"
+  }
 }

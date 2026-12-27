@@ -6,7 +6,7 @@
         name="@Strings.AppName"
         entry="PlanetOrbitApp"
         launcherIcon="@Drawables.LauncherIcon"
-        minApiLevel="1.4.0"
+        minApiLevel="3.3.0"
         version="1.0.0">
         <iq:products>
             <iq:product id="fr55"/>

@@ -8,7 +8,6 @@ using Toybox.Time.Gregorian;
 
 // Minimalist "Planet Orbit Concept Mode" watch face for Garmin Forerunner 55
 // (208x208 round, 8-color MIP, API 3.4 / System 5, 96 KB watch face limit).
-container fr55
 //
 // Time-telling principle:
 //   - Center dot = Sun / fixed axis anchor
@@ -23,8 +22,6 @@ class PlanetOrbitView extends BaseFaceView {
     const R_CARD_OUT      = 100;
     const R_CONCEPT_MINOR = 88;
     const R_CONCEPT_MAJOR = 90;
-    const R_CONCEPT_CARD = 87;
-    const R_HOUR_NUM = 91;
     const R_FIVE_DOT      = 99;
     const R_FIVE_NUM      = 97;
     const R_HOUR_ORBIT    = 42;
@@ -48,8 +45,8 @@ class PlanetOrbitView extends BaseFaceView {
     var _fiveLabels = ["60", "5", "10", "15", "20", "25", "30", "35", "40", "45", "50", "55"];
 
     // Active settings
-    var _theme           = 1;
-    var _chapterStyle    = 1;
+    var _theme           = 0;
+    var _chapterStyle    = 3;
     var _showOrbitTracks = false;
     var _secondsMode     = 0;
     var _dataOverlay     = 0;
@@ -73,29 +70,21 @@ class PlanetOrbitView extends BaseFaceView {
     function onLayout(dc) {
         _cx = dc.getWidth() / 2;
         _cy = dc.getHeight() / 2;
-        _geo = new OrbitGeometry();
-        _geo.setup(_cx, _cy);
-        _geo.rDial = R_DIAL;
-        _geo.rMinorOut = R_MINOR_OUT;
-        _geo.rMajorOut = R_MAJOR_OUT;
-        _geo.rCardOut = R_CARD_OUT;
-        _geo.rConceptMinorOut = R_CONCEPT_MINOR;
-        _geo.rConceptMajorOut = R_CONCEPT_MAJOR;
-        _geo.rConceptCardOut = R_CONCEPT_CARD;
-        _geo.rHourNum = R_HOUR_NUM;
-        _geo.rFiveDot = R_FIVE_DOT;
-        _geo.rFiveNum = R_FIVE_NUM;
-        _geo.rHourOrbit = R_HOUR_ORBIT;
-        _geo.rMinOrbit = R_MIN_ORBIT;
-        _geo.computeAll();
+        _geo = new OrbitGeometry(
+            _cx, _cy,
+            R_DIAL, R_MINOR_OUT, R_MAJOR_OUT, R_CARD_OUT,
+            R_CONCEPT_MINOR, R_CONCEPT_MAJOR,
+            R_FIVE_DOT, R_FIVE_NUM,
+            R_HOUR_ORBIT, R_MIN_ORBIT
+        );
     }
 
     function reloadSettings() {
-        _theme = readNumberProp("Theme", 1);
-        _chapterStyle = readNumberProp("ChapterStyle", 4);
+        _theme           = readNumberProp("Theme", 0);
+        _chapterStyle    = readNumberProp("ChapterStyle", 3);
         _showOrbitTracks = readBoolProp("ShowOrbitTracks", false);
-        _secondsMode = readNumberProp("SecondsMode", 0);
-        _dataOverlay = readNumberProp("DataOverlay", 0);
+        _secondsMode     = readNumberProp("SecondsMode", 0);
+        _dataOverlay     = readNumberProp("DataOverlay", 0);
         _sleepBlackout   = readBoolProp("SleepBlackout", false);
         applyTheme(_theme);
         invalidateCache();
@@ -271,24 +260,12 @@ class PlanetOrbitView extends BaseFaceView {
                 // Leave clean space for upright cardinal numerals 60/15/30/45
                 continue;
             }
-            var ex = tickEndX[j];
-            var ey = tickEndY[j];
-            if (useConcept && (j % 15) == 0) {
-                // Shorten cardinal ticks so the inner hour numerals 12/3/6/9 fit
-                ex = _geo.cardTickX1[j];
-                ey = _geo.cardTickY1[j];
-            }
-            dc.drawLine(_geo.tickX0[j], _geo.tickY0[j], ex, ey);
+            dc.drawLine(_geo.tickX0[j], _geo.tickY0[j], tickEndX[j], tickEndY[j]);
         }
         dc.setPenWidth(1);
 
         if (useConcept) {
             // Style 3: Full concept-watch outer minute markings (60, 5, 10, ..., 55)
-            // plus the inner hour ring numerals 12/3/6/9
-            MiniFont.drawCentered(dc, "12", _geo.hourNumX[0], _geo.hourNumY[0] - 2, 1, 1, _tickColor);
-            MiniFont.drawCentered(dc, "3", _geo.hourNumX[3], _geo.hourNumY[3] - 2, 1, 1, _tickColor);
-            MiniFont.drawCentered(dc, "6", _geo.hourNumX[6], _geo.hourNumY[6] - 2, 1, 1, _tickColor);
-            MiniFont.drawCentered(dc, "9", _geo.hourNumX[9], _geo.hourNumY[9] - 2, 1, 1, _tickColor);
             for (var n = 0; n < 12; n++) {
                 MiniFont.drawCentered(dc, _fiveLabels[n], _geo.fiveNumX[n], _geo.fiveNumY[n] - 2, 1, 1, _tickColor);
             }
@@ -340,5 +317,3 @@ class PlanetOrbitView extends BaseFaceView {
         }
     }
 }
-
-
