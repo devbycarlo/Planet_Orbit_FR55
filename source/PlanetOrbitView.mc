@@ -86,11 +86,11 @@ class PlanetOrbitView extends BaseFaceView {
 
     function reloadSettings() {
         _theme           = readNumberProp("Theme", 1);
-        _chapterStyle    = 0;
-        _showOrbitTracks = false;
-        _secondsMode     = 0;
-        _dataOverlay     = 0;
-        _sleepBlackout   = false;
+        _chapterStyle    = readNumberProp("ChapterStyle", 0);
+        _showOrbitTracks = readBoolProp("ShowOrbitTracks", false);
+        _secondsMode     = readNumberProp("SecondsMode", 0);
+        _dataOverlay     = readNumberProp("DataOverlay", 0);
+        _sleepBlackout   = readBoolProp("SleepBlackout", false);
         applyTheme(_theme);
         invalidateCache();
     }

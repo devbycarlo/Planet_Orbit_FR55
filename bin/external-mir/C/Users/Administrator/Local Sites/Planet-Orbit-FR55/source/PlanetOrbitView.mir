@@ -264,37 +264,62 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_8
         symbol [ _theme ? 88 8 14 ];
         putv self :_theme %tmp.5;
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 89 8 ]
-        %tmp.6 = 0;
-        symbol [ _chapterStyle ? 89 8 21 ];
-        putv self :_chapterStyle %tmp.6;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 90 8 ]
-        %tmp.7 = false;
-        symbol [ _showOrbitTracks ? 90 8 24 ];
-        putv self :_showOrbitTracks %tmp.7;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 91 8 ]
-        %tmp.8 = 0;
-        symbol [ _secondsMode ? 91 8 20 ];
-        putv self :_secondsMode %tmp.8;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 92 8 ]
+        %tmp.6 = self;
+        symbol [ readNumberProp %tmp.7 89 27 41 ];
+        %tmp.7 = getv function %tmp.6 :readNumberProp;
+        %tmp.8 = "ChapterStyle";
         %tmp.9 = 0;
-        symbol [ _dataOverlay ? 92 8 20 ];
-        putv self :_dataOverlay %tmp.9;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 93 8 ]
-        %tmp.10 = false;
-        symbol [ _sleepBlackout ? 93 8 22 ];
-        putv self :_sleepBlackout %tmp.10;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 94 8 ]
+        %tmp.10 = invoke %tmp.6 %tmp.7(%tmp.8, %tmp.9);
+        symbol [ _chapterStyle ? 89 8 21 ];
+        putv self :_chapterStyle %tmp.10;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 90 8 ]
         %tmp.11 = self;
-        symbol [ applyTheme %tmp.12 94 8 18 ];
-        %tmp.12 = getv function %tmp.11 :applyTheme;
-        symbol [ _theme %tmp.14 94 19 25 ];
-        %tmp.14 = getv ? :_theme;
-        invoke %tmp.11 %tmp.12(%tmp.14);
+        symbol [ readBoolProp %tmp.12 90 27 39 ];
+        %tmp.12 = getv function %tmp.11 :readBoolProp;
+        %tmp.13 = "ShowOrbitTracks";
+        %tmp.14 = false;
+        %tmp.15 = invoke %tmp.11 %tmp.12(%tmp.13, %tmp.14);
+        symbol [ _showOrbitTracks ? 90 8 24 ];
+        putv self :_showOrbitTracks %tmp.15;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 91 8 ]
+        %tmp.16 = self;
+        symbol [ readNumberProp %tmp.17 91 27 41 ];
+        %tmp.17 = getv function %tmp.16 :readNumberProp;
+        %tmp.18 = "SecondsMode";
+        %tmp.19 = 0;
+        %tmp.20 = invoke %tmp.16 %tmp.17(%tmp.18, %tmp.19);
+        symbol [ _secondsMode ? 91 8 20 ];
+        putv self :_secondsMode %tmp.20;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 92 8 ]
+        %tmp.21 = self;
+        symbol [ readNumberProp %tmp.22 92 27 41 ];
+        %tmp.22 = getv function %tmp.21 :readNumberProp;
+        %tmp.23 = "DataOverlay";
+        %tmp.24 = 0;
+        %tmp.25 = invoke %tmp.21 %tmp.22(%tmp.23, %tmp.24);
+        symbol [ _dataOverlay ? 92 8 20 ];
+        putv self :_dataOverlay %tmp.25;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 93 8 ]
+        %tmp.26 = self;
+        symbol [ readBoolProp %tmp.27 93 27 39 ];
+        %tmp.27 = getv function %tmp.26 :readBoolProp;
+        %tmp.28 = "SleepBlackout";
+        %tmp.29 = false;
+        %tmp.30 = invoke %tmp.26 %tmp.27(%tmp.28, %tmp.29);
+        symbol [ _sleepBlackout ? 93 8 22 ];
+        putv self :_sleepBlackout %tmp.30;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 94 8 ]
+        %tmp.31 = self;
+        symbol [ applyTheme %tmp.32 94 8 18 ];
+        %tmp.32 = getv function %tmp.31 :applyTheme;
+        symbol [ _theme %tmp.34 94 19 25 ];
+        %tmp.34 = getv ? :_theme;
+        invoke %tmp.31 %tmp.32(%tmp.34);
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 95 8 ]
-        %tmp.15 = self;
-        symbol [ invalidateCache %tmp.16 95 8 23 ];
-        %tmp.16 = getv function %tmp.15 :invalidateCache;
-        invoke %tmp.15 %tmp.16();
+        %tmp.35 = self;
+        symbol [ invalidateCache %tmp.36 95 8 23 ];
+        %tmp.36 = getv function %tmp.35 :invalidateCache;
+        invoke %tmp.35 %tmp.36();
 C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_87_30_96_4_stop:
     }
     [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc"; @line = 98; @symbol_functiondef = [applyTheme,98,13,23]; @symbol_param<0> = [themeId,98,24,31]; ]
