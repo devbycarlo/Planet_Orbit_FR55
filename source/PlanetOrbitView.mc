@@ -106,7 +106,7 @@ class PlanetOrbitView extends BaseFaceView {
             _hourColor  = C_WHITE;
             _minColor   = C_WHITE;
             _secColor   = C_CYAN;
-            _useRimRing = true;
+            _useRimRing = false;
         } else {
             // 0 = Light (faithful match to attached concept photos)
             _chapterBg  = C_BLACK;
@@ -249,44 +249,22 @@ class PlanetOrbitView extends BaseFaceView {
         var tickEndX = useConcept ? _geo.conceptTickX1 : _geo.tickX1;
         var tickEndY = useConcept ? _geo.conceptTickY1 : _geo.tickY1;
 
-        // 48 minor 1-minute ticks (1px)
-        dc.setPenWidth(1);
-        for (var i = 0; i < 60; i++) {
-            if ((i % 5) == 0) {
-                continue;
-            }
-            dc.drawLine(_geo.tickX0[i], _geo.tickY0[i], tickEndX[i], tickEndY[i]);
-        }
-
-        // 12 major 5-minute ticks (2px)
+        // 12 major 5-minute ticks (2px) — small ticks removed
         dc.setPenWidth(2);
         for (var j = 0; j < 60; j += 5) {
-            if (_chapterStyle == 1 && (j % 15) == 0) {
-                // Leave clean space for upright cardinal numerals 60/15/30/45
-                continue;
+            if (j == 0 || j == 15 || j == 30 || j == 45) {
+                continue; // leave space for hour numerals
             }
             dc.drawLine(_geo.tickX0[j], _geo.tickY0[j], tickEndX[j], tickEndY[j]);
         }
         dc.setPenWidth(1);
 
-        if (useConcept) {
-            // Style 3: Full concept-watch outer minute markings (60, 5, 10, ..., 55)
-            for (var n = 0; n < 12; n++) {
-                MiniFont.drawCentered(dc, _fiveLabels[n], _geo.fiveNumX[n], _geo.fiveNumY[n] - 2, 1, 1, _tickColor);
-            }
-        } else if (_chapterStyle == 1) {
-            // Style 1: Upright crisp micro numerals at 12, 3, 6, 9
-            MiniFont.drawCentered(dc, "60", _geo.fiveNumX[0], _geo.fiveNumY[0] - 2, 1, 1, _tickColor);
-            MiniFont.drawCentered(dc, "15", _geo.fiveNumX[3], _geo.fiveNumY[3] - 2, 1, 1, _tickColor);
-            MiniFont.drawCentered(dc, "30", _geo.fiveNumX[6], _geo.fiveNumY[6] - 2, 1, 1, _tickColor);
-            MiniFont.drawCentered(dc, "45", _geo.fiveNumX[9], _geo.fiveNumY[9] - 2, 1, 1, _tickColor);
-        } else if (_chapterStyle == 2) {
-            // Style 2: Accent dots at every 5-minute mark on the outer rim
-            var dotColor = (_theme == 0) ? _tickColor : _minColor;
-            dc.setColor(dotColor, dotColor);
-            for (var k = 0; k < 12; k++) {
-                dc.fillCircle(_geo.fiveDotX[k], _geo.fiveDotY[k], 1);
-            }
+        // Hour numerals 12, 3, 6, 9 on the cardinal large ticks
+        var hourLabels = ["12", "3", "6", "9"];
+        var idxs = [0, 3, 6, 9];
+        for (var h = 0; h < 4; h++) {
+            var n = idxs[h];
+            MiniFont.drawCentered(dc, hourLabels[h], _geo.fiveNumX[n], _geo.fiveNumY[n] - 2, 3, 1, _tickColor);
         }
     }
 
