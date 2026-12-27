@@ -8,6 +8,16 @@ class OrbitGeometry {
 
     var _cx = 104;
     var _cy = 104;
+    var _rDial;
+    var _rMinorOut;
+    var _rMajorOut;
+    var _rCardOut;
+    var _rConceptMinorOut;
+    var _rConceptMajorOut;
+    var _rFiveDot;
+    var _rFiveNum;
+    var _rHourOrbit;
+    var _rMinOrbit;
 
     // 60 chapter-ring tick line endpoints
     var tickX0;
@@ -32,10 +42,25 @@ class OrbitGeometry {
     var minTrackX;
     var minTrackY;
 
-    function initialize(cx, cy, rDial, rMinorOut, rMajorOut, rCardOut, rConceptMinorOut, rConceptMajorOut, rFiveDot, rFiveNum, rHourOrbit, rMinOrbit) {
+    function setup(cx, cy, rDial, rMinorOut, rMajorOut, rCardOut, rConceptMinorOut, rConceptMajorOut, rFiveDot) {
         _cx = cx;
         _cy = cy;
+        _rDial = rDial;
+        _rMinorOut = rMinorOut;
+        _rMajorOut = _rMajorOut;
+        _rCardOut = rCardOut;
+        _rConceptMinorOut = rConceptMinorOut;
+        _rConceptMajorOut = rConceptMajorOut;
+        _rFiveDot = rFiveDot;
+    }
 
+    function initialize2(rFiveNum, rHourOrbit, rMinOrbit) {
+        _rFiveNum = rFiveNum;
+        _rHourOrbit = rHourOrbit;
+        _rMinOrbit = rMinOrbit;
+    }
+
+    function compute() {
         tickX0 = new [TICK_COUNT];
         tickY0 = new [TICK_COUNT];
         tickX1 = new [TICK_COUNT];
@@ -53,29 +78,29 @@ class OrbitGeometry {
             var cosA = Math.cos(rad);
             var sinA = Math.sin(rad);
 
-            var rOut = rMinorOut;
-            var rConceptOut = rConceptMinorOut;
+            var rOut = _rMinorOut;
+            var rConceptOut = _rConceptMinorOut;
             if ((i % 15) == 0) {
-                rOut = rCardOut;
-                rConceptOut = rConceptMajorOut;
+                rOut = _rCardOut;
+                rConceptOut = _rConceptMajorOut;
             } else if ((i % 5) == 0) {
-                rOut = rMajorOut;
-                rConceptOut = rConceptMajorOut;
+                rOut = _rMajorOut;
+                rConceptOut = _rConceptMajorOut;
             }
 
-            tickX0[i] = Math.round(cx + (cosA * rDial)).toNumber();
-            tickY0[i] = Math.round(cy + (sinA * rDial)).toNumber();
-            tickX1[i] = Math.round(cx + (cosA * rOut)).toNumber();
-            tickY1[i] = Math.round(cy + (sinA * rOut)).toNumber();
-            conceptTickX1[i] = Math.round(cx + (cosA * rConceptOut)).toNumber();
-            conceptTickY1[i] = Math.round(cy + (sinA * rConceptOut)).toNumber();
+            tickX0[i] = Math.round(_cx + (cosA * _rDial)).toNumber();
+            tickY0[i] = Math.round(_cy + (sinA * _rDial)).toNumber();
+            tickX1[i] = Math.round(_cx + (cosA * rOut)).toNumber();
+            tickY1[i] = Math.round(_cy + (sinA * rOut)).toNumber();
+            conceptTickX1[i] = Math.round(_cx + (cosA * rConceptOut)).toNumber();
+            conceptTickY1[i] = Math.round(_cy + (sinA * rConceptOut)).toNumber();
 
             if ((i % 5) == 0) {
                 var idx = i / 5;
-                fiveDotX[idx] = Math.round(cx + (cosA * rFiveDot)).toNumber();
-                fiveDotY[idx] = Math.round(cy + (sinA * rFiveDot)).toNumber();
-                fiveNumX[idx] = Math.round(cx + (cosA * rFiveNum)).toNumber();
-                fiveNumY[idx] = Math.round(cy + (sinA * rFiveNum)).toNumber();
+                fiveDotX[idx] = Math.round(_cx + (cosA * _rFiveDot)).toNumber();
+                fiveDotY[idx] = Math.round(_cy + (sinA * _rFiveDot)).toNumber();
+                fiveNumX[idx] = Math.round(_cx + (cosA * _rFiveNum)).toNumber();
+                fiveNumY[idx] = Math.round(_cy + (sinA * _rFiveNum)).toNumber();
             }
         }
 
@@ -84,8 +109,8 @@ class OrbitGeometry {
         hourTrackY = new [36];
         for (var h = 0; h < 36; h++) {
             var hRad = (h * Math.PI / 18.0) - (Math.PI / 2.0);
-            hourTrackX[h] = Math.round(cx + (Math.cos(hRad) * rHourOrbit)).toNumber();
-            hourTrackY[h] = Math.round(cy + (Math.sin(hRad) * rHourOrbit)).toNumber();
+            hourTrackX[h] = Math.round(_cx + (Math.cos(hRad) * _rHourOrbit)).toNumber();
+            hourTrackY[h] = Math.round(_cy + (Math.sin(hRad) * _rHourOrbit)).toNumber();
         }
 
         // Precompute stippled minute track (60 points)
@@ -93,8 +118,8 @@ class OrbitGeometry {
         minTrackY = new [60];
         for (var m = 0; m < 60; m++) {
             var mRad = (m * Math.PI / 30.0) - (Math.PI / 2.0);
-            minTrackX[m] = Math.round(cx + (Math.cos(mRad) * rMinOrbit)).toNumber();
-            minTrackY[m] = Math.round(cy + (Math.sin(mRad) * rMinOrbit)).toNumber();
+            minTrackX[m] = Math.round(_cx + (Math.cos(mRad) * _rMinOrbit)).toNumber();
+            minTrackY[m] = Math.round(_cy + (Math.sin(mRad) * _rMinOrbit)).toNumber();
         }
     }
 

@@ -70,13 +70,18 @@ class PlanetOrbitView extends BaseFaceView {
     function onLayout(dc) {
         _cx = dc.getWidth() / 2;
         _cy = dc.getHeight() / 2;
-        _geo = new OrbitGeometry(
+        _geo = new OrbitGeometry();
+        _geo.setup(
             _cx, _cy,
             R_DIAL, R_MINOR_OUT, R_MAJOR_OUT, R_CARD_OUT,
             R_CONCEPT_MINOR, R_CONCEPT_MAJOR,
-            R_FIVE_DOT, R_FIVE_NUM,
+            R_FIVE_DOT
+        );
+        _geo.initialize2(
+            R_FIVE_NUM,
             R_HOUR_ORBIT, R_MIN_ORBIT
         );
+        _geo.compute();
     }
 
     function reloadSettings() {

@@ -1,0 +1,363 @@
+[ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [Activity,1,13,21]; ]
+using Toybox.Activity;
+[ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [System,2,13,19]; ]
+using Toybox.System;
+[ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [Time,3,13,17]; ]
+using Toybox.Time;
+[ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Time,4,13,17]; @symbol_usingdef<2> = [Gregorian,4,18,27]; ]
+using Toybox.Time.Gregorian;
+[ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [WatchUi,5,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 10; @symbol_classdef = [BaseFaceView,10,6,18]; @symbol_extends<0> = [WatchUi,10,27,34]; @symbol_extends<1> = [WatchFace,10,35,44]; ]
+class BaseFaceView extends WatchUi.WatchFace {
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 10; ]
+    <init> {
+    }
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 10; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 12; @position = 8; @symbol_vardef = [isSleeping,12,8,18]; ]
+    var isSleeping = false;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 15; @position = 8; @symbol_vardef = [lastMinuteKey,15,8,21]; ]
+    var lastMinuteKey = -1;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 16; @position = 8; @symbol_vardef = [lastBatteryPct,16,8,22]; ]
+    var lastBatteryPct = -1;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 17; @position = 8; @symbol_vardef = [batteryMinute,17,8,21]; ]
+    var batteryMinute = -1;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 19; @symbol_functiondef = [initialize,19,13,23]; ]
+    function initialize() as Void {
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_19_26_21_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 20 8 ]
+        symbol [ WatchFace %tmp.2 20 8 17 ];
+        %tmp.2 = getv ? :WatchFace;
+        symbol [ initialize %tmp.3 20 18 28 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_19_26_21_4_stop:
+    }
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 23; @symbol_functiondef = [onShow,23,13,19]; ]
+    function onShow() {
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_23_22_25_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 24 8 ]
+        %tmp.1 = self;
+        symbol [ invalidateCache %tmp.2 24 8 23 ];
+        %tmp.2 = getv function %tmp.1 :invalidateCache;
+        invoke %tmp.1 %tmp.2();
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_23_22_25_4_stop:
+    }
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 27; @symbol_functiondef = [onEnterSleep,27,13,25]; ]
+    function onEnterSleep() {
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_27_28_31_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 28 8 ]
+        %tmp.1 = true;
+        symbol [ isSleeping ? 28 8 18 ];
+        putv self :isSleeping %tmp.1;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 29 8 ]
+        %tmp.2 = self;
+        symbol [ invalidateCache %tmp.3 29 8 23 ];
+        %tmp.3 = getv function %tmp.2 :invalidateCache;
+        invoke %tmp.2 %tmp.3();
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 30 8 ]
+        symbol [ WatchUi %tmp.4 30 8 15 ];
+        %tmp.4 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.5 30 16 29 ];
+        %tmp.5 = getv function %tmp.4 :requestUpdate;
+        invoke %tmp.4 %tmp.5();
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_27_28_31_4_stop:
+    }
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 33; @symbol_functiondef = [onExitSleep,33,13,24]; ]
+    function onExitSleep() {
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_33_27_37_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 34 8 ]
+        %tmp.1 = false;
+        symbol [ isSleeping ? 34 8 18 ];
+        putv self :isSleeping %tmp.1;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 35 8 ]
+        %tmp.2 = self;
+        symbol [ invalidateCache %tmp.3 35 8 23 ];
+        %tmp.3 = getv function %tmp.2 :invalidateCache;
+        invoke %tmp.2 %tmp.3();
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 36 8 ]
+        symbol [ WatchUi %tmp.4 36 8 15 ];
+        %tmp.4 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.5 36 16 29 ];
+        %tmp.5 = getv function %tmp.4 :requestUpdate;
+        invoke %tmp.4 %tmp.5();
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_33_27_37_4_stop:
+    }
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 39; @symbol_functiondef = [onHide,39,13,19]; ]
+    function onHide() {
+    }
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 42; @symbol_functiondef = [invalidateCache,42,13,28]; ]
+    function invalidateCache() {
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_42_31_46_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 43 8 ]
+        %tmp.1 = -1;
+        symbol [ lastMinuteKey ? 43 8 21 ];
+        putv self :lastMinuteKey %tmp.1;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 44 8 ]
+        %tmp.2 = -1;
+        symbol [ lastBatteryPct ? 44 8 22 ];
+        putv self :lastBatteryPct %tmp.2;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 45 8 ]
+        %tmp.3 = -1;
+        symbol [ batteryMinute ? 45 8 21 ];
+        putv self :batteryMinute %tmp.3;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_42_31_46_4_stop:
+    }
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 49; @symbol_functiondef = [getDayCode,49,13,23]; @symbol_param<0> = [dow,49,24,27]; ]
+    function getDayCode(dow) {
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_49_29_57_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 50 8 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_50_8_56_28_if_stmt:
+        %tmp.1 = lgetv %dow;
+        symbol [ dow %tmp.1 50 12 15 ];
+        %tmp.2 = 1;
+        %tmp.3 = eq %tmp.1 %tmp.2;
+        bf %tmp.3 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_50_8_56_28_if_false;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_50_8_56_28_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_50_22_50_37_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 50 24 ]
+        %tmp.4 = "SU";
+        ret %tmp.4;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_50_22_50_37_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_50_8_56_28_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_50_8_56_28_if_false:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 51 13 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_51_13_56_28_if_stmt:
+        %tmp.5 = lgetv %dow;
+        symbol [ dow %tmp.5 51 17 20 ];
+        %tmp.6 = 2;
+        %tmp.7 = eq %tmp.5 %tmp.6;
+        bf %tmp.7 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_51_13_56_28_if_false;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_51_13_56_28_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_51_27_51_42_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 51 29 ]
+        %tmp.8 = "MO";
+        ret %tmp.8;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_51_27_51_42_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_51_13_56_28_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_51_13_56_28_if_false:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 52 13 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_52_13_56_28_if_stmt:
+        %tmp.9 = lgetv %dow;
+        symbol [ dow %tmp.9 52 17 20 ];
+        %tmp.10 = 3;
+        %tmp.11 = eq %tmp.9 %tmp.10;
+        bf %tmp.11 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_52_13_56_28_if_false;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_52_13_56_28_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_52_27_52_42_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 52 29 ]
+        %tmp.12 = "TU";
+        ret %tmp.12;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_52_27_52_42_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_52_13_56_28_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_52_13_56_28_if_false:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 53 13 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_53_13_56_28_if_stmt:
+        %tmp.13 = lgetv %dow;
+        symbol [ dow %tmp.13 53 17 20 ];
+        %tmp.14 = 4;
+        %tmp.15 = eq %tmp.13 %tmp.14;
+        bf %tmp.15 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_53_13_56_28_if_false;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_53_13_56_28_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_53_27_53_42_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 53 29 ]
+        %tmp.16 = "WE";
+        ret %tmp.16;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_53_27_53_42_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_53_13_56_28_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_53_13_56_28_if_false:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 54 13 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_54_13_56_28_if_stmt:
+        %tmp.17 = lgetv %dow;
+        symbol [ dow %tmp.17 54 17 20 ];
+        %tmp.18 = 5;
+        %tmp.19 = eq %tmp.17 %tmp.18;
+        bf %tmp.19 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_54_13_56_28_if_false;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_54_13_56_28_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_54_27_54_42_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 54 29 ]
+        %tmp.20 = "TH";
+        ret %tmp.20;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_54_27_54_42_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_54_13_56_28_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_54_13_56_28_if_false:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 55 13 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_55_13_56_28_if_stmt:
+        %tmp.21 = lgetv %dow;
+        symbol [ dow %tmp.21 55 17 20 ];
+        %tmp.22 = 6;
+        %tmp.23 = eq %tmp.21 %tmp.22;
+        bf %tmp.23 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_55_13_56_28_if_else_false;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_55_13_56_28_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_55_27_55_42_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 55 29 ]
+        %tmp.24 = "FR";
+        ret %tmp.24;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_55_27_55_42_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_55_13_56_28_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_55_13_56_28_if_else_false:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_56_13_56_28_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 56 15 ]
+        %tmp.25 = "SA";
+        ret %tmp.25;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_56_13_56_28_stop:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_55_13_56_28_if_end:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_54_13_56_28_if_end:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_53_13_56_28_if_end:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_52_13_56_28_if_end:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_51_13_56_28_if_end:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_50_8_56_28_if_end:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_49_29_57_4_stop:
+    }
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 60; @symbol_functiondef = [readBatteryPct,60,13,27]; @symbol_param<0> = [currentMinute,60,28,41]; ]
+    function readBatteryPct(currentMinute) {
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_60_43_69_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 61 8 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_8_67_8_if_stmt:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_12_61_51_begin:
+        symbol [ lastBatteryPct %tmp.2 61 12 26 ];
+        %tmp.2 = getv ? :lastBatteryPct;
+        %tmp.3 = 0;
+        %tmp.4 = lt %tmp.2 %tmp.3;
+        bt %tmp.4 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_8_67_8_if_true;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_34_61_51_false:
+        %tmp.5 = lgetv %currentMinute;
+        symbol [ currentMinute %tmp.5 61 34 47 ];
+        symbol [ batteryMinute %tmp.7 61 51 64 ];
+        %tmp.7 = getv ? :batteryMinute;
+        %tmp.8 = ne %tmp.5 %tmp.7;
+        push %tmp.8;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_34_61_51_end:
+        %tmp.9 = phi [%tmp.4 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_12_61_51_begin] [%tmp.8 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_34_61_51_false] [%tmp.9 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_34_61_51_end];
+        bf %tmp.9 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_8_67_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_8_67_8_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_66_67_8_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 62 12 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_66_67_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_66_67_8_stop" ]
+        %pct.1 = local;
+        symbol [ pct %pct.1 62 16 19 ];
+        symbol [ System %tmp.10 62 22 28 ];
+        %tmp.10 = getm $.Toybox.System;
+        symbol [ getSystemStats %tmp.11 62 29 43 ];
+        %tmp.11 = getv function %tmp.10 :getSystemStats;
+        %tmp.12 = invoke %tmp.10 %tmp.11();
+        symbol [ battery %tmp.13 62 46 53 ];
+        %tmp.13 = getv %tmp.12 :battery;
+        symbol [ toNumber %tmp.14 62 54 62 ];
+        %tmp.14 = getv function %tmp.13 :toNumber;
+        %tmp.15 = invoke %tmp.13 %tmp.14();
+        lputv %pct.1 %tmp.15;
+        symbol [ pct %pct.1 62 16 19 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 63 12 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_63_12_63_36_if_stmt:
+        %tmp.16 = lgetv %pct.1;
+        symbol [ pct %tmp.16 63 16 19 ];
+        %tmp.17 = 0;
+        %tmp.18 = lt %tmp.16 %tmp.17;
+        bf %tmp.18 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_63_12_63_36_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_63_12_63_36_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_63_25_63_36_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 63 27 ]
+        %tmp.19 = 0;
+        lputv %pct.1 %tmp.19;
+        symbol [ pct %pct.1 63 27 30 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_63_25_63_36_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_63_12_63_36_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_63_12_63_36_if_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 64 12 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_64_12_64_40_if_stmt:
+        %tmp.20 = lgetv %pct.1;
+        symbol [ pct %tmp.20 64 16 19 ];
+        %tmp.21 = 100;
+        %tmp.22 = gt %tmp.20 %tmp.21;
+        bf %tmp.22 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_64_12_64_40_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_64_12_64_40_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_64_27_64_40_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 64 29 ]
+        %tmp.23 = 100;
+        lputv %pct.1 %tmp.23;
+        symbol [ pct %pct.1 64 29 32 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_64_27_64_40_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_64_12_64_40_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_64_12_64_40_if_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 65 12 ]
+        %tmp.24 = lgetv %pct.1;
+        symbol [ pct %tmp.24 65 29 32 ];
+        symbol [ lastBatteryPct ? 65 12 26 ];
+        putv self :lastBatteryPct %tmp.24;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 66 12 ]
+        %tmp.25 = lgetv %currentMinute;
+        symbol [ currentMinute %tmp.25 66 28 41 ];
+        symbol [ batteryMinute ? 66 12 25 ];
+        putv self :batteryMinute %tmp.25;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_66_67_8_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_8_67_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_61_8_67_8_if_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 68 8 ]
+        symbol [ lastBatteryPct %tmp.27 68 15 29 ];
+        %tmp.27 = getv ? :lastBatteryPct;
+        ret %tmp.27;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_60_43_69_4_stop:
+    }
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 72; @symbol_functiondef = [readHeartRateString,72,13,32]; ]
+    function readHeartRateString() {
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_72_35_78_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 73 8 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_72_35_78_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_72_35_78_4_stop" ]
+        %info.1 = local;
+        symbol [ info %info.1 73 12 16 ];
+        symbol [ Activity %tmp.1 73 19 27 ];
+        %tmp.1 = getm $.Toybox.Activity;
+        symbol [ getActivityInfo %tmp.2 73 28 43 ];
+        %tmp.2 = getv function %tmp.1 :getActivityInfo;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %info.1 %tmp.3;
+        symbol [ info %info.1 73 12 16 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 74 8 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_8_76_8_if_stmt:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_12_74_53_begin:
+        %tmp.4 = lgetv %info.1;
+        symbol [ info %tmp.4 74 12 16 ];
+        %tmp.5 = null;
+        %tmp.6 = ne %tmp.4 %tmp.5;
+        bf %tmp.6 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_8_76_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_28_74_53_true:
+        %tmp.7 = lgetv %info.1;
+        symbol [ info %tmp.7 74 28 32 ];
+        %tmp.8 = as %tmp.7 { (!Null) };
+        symbol [ currentHeartRate %tmp.9 74 33 49 ];
+        %tmp.9 = getv %tmp.8 :currentHeartRate;
+        %tmp.10 = null;
+        %tmp.11 = ne %tmp.9 %tmp.10;
+        push %tmp.11;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_28_74_53_end:
+        %tmp.12 = phi [%tmp.6 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_12_74_53_begin] [%tmp.11 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_28_74_53_true] [%tmp.12 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_28_74_53_end];
+        bf %tmp.12 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_8_76_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_8_76_8_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_59_76_8_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 75 12 ]
+        %tmp.13 = lgetv %info.1;
+        symbol [ info %tmp.13 75 19 23 ];
+        %tmp.14 = as %tmp.13 { (!Null) };
+        symbol [ currentHeartRate %tmp.15 75 24 40 ];
+        %tmp.15 = getv %tmp.14 :currentHeartRate;
+        symbol [ format %tmp.16 75 41 47 ];
+        %tmp.16 = getv function %tmp.15 :format;
+        %tmp.17 = "%d";
+        %tmp.18 = invoke %tmp.15 %tmp.16(%tmp.17);
+        ret %tmp.18;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_59_76_8_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_8_76_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_74_8_76_8_if_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc" 77 8 ]
+        %tmp.19 = "--";
+        ret %tmp.19;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_BaseFaceView_mc_72_35_78_4_stop:
+    }
+}
+[ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\BaseFaceView.mc"; @line = 1; ]
+<init> {
+}
