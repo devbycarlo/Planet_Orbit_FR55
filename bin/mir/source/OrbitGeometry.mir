@@ -15,769 +15,849 @@ class OrbitGeometry {
     var _cx = 104;
     [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 10; @position = 8; @symbol_vardef = [_cy,10,8,11]; ]
     var _cy = 104;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 13; @position = 8; @symbol_vardef = [tickX0,13,8,14]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 11; @position = 8; @symbol_vardef = [_rDial,11,8,14]; ]
+    var _rDial;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 12; @position = 8; @symbol_vardef = [_rMinorOut,12,8,18]; ]
+    var _rMinorOut;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 13; @position = 8; @symbol_vardef = [_rMajorOut,13,8,18]; ]
+    var _rMajorOut;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 14; @position = 8; @symbol_vardef = [_rCardOut,14,8,17]; ]
+    var _rCardOut;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 15; @position = 8; @symbol_vardef = [_rConceptMinorOut,15,8,25]; ]
+    var _rConceptMinorOut;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 16; @position = 8; @symbol_vardef = [_rConceptMajorOut,16,8,25]; ]
+    var _rConceptMajorOut;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 17; @position = 8; @symbol_vardef = [_rFiveDot,17,8,17]; ]
+    var _rFiveDot;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 18; @position = 8; @symbol_vardef = [_rFiveNum,18,8,17]; ]
+    var _rFiveNum;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 19; @position = 8; @symbol_vardef = [_rHourOrbit,19,8,19]; ]
+    var _rHourOrbit;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 20; @position = 8; @symbol_vardef = [_rMinOrbit,20,8,18]; ]
+    var _rMinOrbit;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 23; @position = 8; @symbol_vardef = [tickX0,23,8,14]; ]
     var tickX0;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 14; @position = 8; @symbol_vardef = [tickY0,14,8,14]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 24; @position = 8; @symbol_vardef = [tickY0,24,8,14]; ]
     var tickY0;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 15; @position = 8; @symbol_vardef = [tickX1,15,8,14]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 25; @position = 8; @symbol_vardef = [tickX1,25,8,14]; ]
     var tickX1;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 16; @position = 8; @symbol_vardef = [tickY1,16,8,14]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 26; @position = 8; @symbol_vardef = [tickY1,26,8,14]; ]
     var tickY1;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 18; @position = 8; @symbol_vardef = [conceptTickX1,18,8,21]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 28; @position = 8; @symbol_vardef = [conceptTickX1,28,8,21]; ]
     var conceptTickX1;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 19; @position = 8; @symbol_vardef = [conceptTickY1,19,8,21]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 29; @position = 8; @symbol_vardef = [conceptTickY1,29,8,21]; ]
     var conceptTickY1;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 22; @position = 8; @symbol_vardef = [fiveDotX,22,8,16]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 32; @position = 8; @symbol_vardef = [fiveDotX,32,8,16]; ]
     var fiveDotX;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 23; @position = 8; @symbol_vardef = [fiveDotY,23,8,16]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 33; @position = 8; @symbol_vardef = [fiveDotY,33,8,16]; ]
     var fiveDotY;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 26; @position = 8; @symbol_vardef = [fiveNumX,26,8,16]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 36; @position = 8; @symbol_vardef = [fiveNumX,36,8,16]; ]
     var fiveNumX;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 27; @position = 8; @symbol_vardef = [fiveNumY,27,8,16]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 37; @position = 8; @symbol_vardef = [fiveNumY,37,8,16]; ]
     var fiveNumY;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 30; @position = 8; @symbol_vardef = [hourTrackX,30,8,18]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 40; @position = 8; @symbol_vardef = [hourTrackX,40,8,18]; ]
     var hourTrackX;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 31; @position = 8; @symbol_vardef = [hourTrackY,31,8,18]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 41; @position = 8; @symbol_vardef = [hourTrackY,41,8,18]; ]
     var hourTrackY;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 32; @position = 8; @symbol_vardef = [minTrackX,32,8,17]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 42; @position = 8; @symbol_vardef = [minTrackX,42,8,17]; ]
     var minTrackX;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 33; @position = 8; @symbol_vardef = [minTrackY,33,8,17]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 43; @position = 8; @symbol_vardef = [minTrackY,43,8,17]; ]
     var minTrackY;
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 35; @symbol_functiondef = [initialize,35,13,23]; @symbol_param<0> = [cx,35,24,26]; @symbol_param<1> = [cy,35,28,30]; @symbol_param<2> = [rDial,35,32,37]; @symbol_param<3> = [rMinorOut,35,39,48]; @symbol_param<4> = [rMajorOut,35,50,59]; @symbol_param<5> = [rCardOut,35,61,69]; @symbol_param<6> = [rConceptMinorOut,35,71,87]; @symbol_param<7> = [rConceptMajorOut,35,89,105]; @symbol_param<8> = [rFiveDot,35,107,115]; @symbol_param<9> = [rFiveNum,35,117,125]; @symbol_param<10> = [rHourOrbit,35,127,137]; @symbol_param<11> = [rMinOrbit,35,139,148]; ]
-    function initialize(cx, cy, rDial, rMinorOut, rMajorOut, rCardOut, rConceptMinorOut, rConceptMajorOut, rFiveDot, rFiveNum, rHourOrbit, rMinOrbit) as Void {
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_35_150_99_4_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 36 8 ]
-        %tmp.1 = lgetv %cx;
-        symbol [ cx %tmp.1 36 14 16 ];
-        symbol [ _cx ? 36 8 11 ];
-        putv self :_cx %tmp.1;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 37 8 ]
-        %tmp.2 = lgetv %cy;
-        symbol [ cy %tmp.2 37 14 16 ];
-        symbol [ _cy ? 37 8 11 ];
-        putv self :_cy %tmp.2;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 39 8 ]
-        symbol [ TICK_COUNT %tmp.5 39 22 32 ];
-        %tmp.5 = getv ? :TICK_COUNT;
-        %tmp.3 = newa %tmp.5;
-        symbol [ tickX0 ? 39 8 14 ];
-        putv self :tickX0 %tmp.3;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 40 8 ]
-        symbol [ TICK_COUNT %tmp.8 40 22 32 ];
-        %tmp.8 = getv ? :TICK_COUNT;
-        %tmp.6 = newa %tmp.8;
-        symbol [ tickY0 ? 40 8 14 ];
-        putv self :tickY0 %tmp.6;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 41 8 ]
-        symbol [ TICK_COUNT %tmp.11 41 22 32 ];
-        %tmp.11 = getv ? :TICK_COUNT;
-        %tmp.9 = newa %tmp.11;
-        symbol [ tickX1 ? 41 8 14 ];
-        putv self :tickX1 %tmp.9;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 42 8 ]
-        symbol [ TICK_COUNT %tmp.14 42 22 32 ];
-        %tmp.14 = getv ? :TICK_COUNT;
-        %tmp.12 = newa %tmp.14;
-        symbol [ tickY1 ? 42 8 14 ];
-        putv self :tickY1 %tmp.12;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 43 8 ]
-        symbol [ TICK_COUNT %tmp.17 43 29 39 ];
-        %tmp.17 = getv ? :TICK_COUNT;
-        %tmp.15 = newa %tmp.17;
-        symbol [ conceptTickX1 ? 43 8 21 ];
-        putv self :conceptTickX1 %tmp.15;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 44 8 ]
-        symbol [ TICK_COUNT %tmp.20 44 29 39 ];
-        %tmp.20 = getv ? :TICK_COUNT;
-        %tmp.18 = newa %tmp.20;
-        symbol [ conceptTickY1 ? 44 8 21 ];
-        putv self :conceptTickY1 %tmp.18;
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 45; @symbol_functiondef = [setup,45,13,18]; @symbol_param<0> = [cx,45,19,21]; @symbol_param<1> = [cy,45,23,25]; @symbol_param<2> = [rDial,45,27,32]; @symbol_param<3> = [rMinorOut,45,34,43]; @symbol_param<4> = [rMajorOut,45,45,54]; @symbol_param<5> = [rCardOut,45,56,64]; @symbol_param<6> = [rConceptMinorOut,45,66,82]; @symbol_param<7> = [rConceptMajorOut,45,84,100]; @symbol_param<8> = [rFiveDot,45,102,110]; ]
+    function setup(cx, cy, rDial, rMinorOut, rMajorOut, rCardOut, rConceptMinorOut, rConceptMajorOut, rFiveDot) {
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_45_112_55_4_start:
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 46 8 ]
+        %tmp.1 = lgetv %cx;
+        symbol [ cx %tmp.1 46 14 16 ];
+        symbol [ _cx ? 46 8 11 ];
+        putv self :_cx %tmp.1;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 47 8 ]
+        %tmp.2 = lgetv %cy;
+        symbol [ cy %tmp.2 47 14 16 ];
+        symbol [ _cy ? 47 8 11 ];
+        putv self :_cy %tmp.2;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 48 8 ]
+        %tmp.3 = lgetv %rDial;
+        symbol [ rDial %tmp.3 48 17 22 ];
+        symbol [ _rDial ? 48 8 14 ];
+        putv self :_rDial %tmp.3;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 49 8 ]
+        %tmp.4 = lgetv %rMinorOut;
+        symbol [ rMinorOut %tmp.4 49 21 30 ];
+        symbol [ _rMinorOut ? 49 8 18 ];
+        putv self :_rMinorOut %tmp.4;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 50 8 ]
+        %tmp.5 = lgetv %rMajorOut;
+        symbol [ rMajorOut %tmp.5 50 21 30 ];
+        symbol [ _rMajorOut ? 50 8 18 ];
+        putv self :_rMajorOut %tmp.5;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 51 8 ]
+        %tmp.6 = lgetv %rCardOut;
+        symbol [ rCardOut %tmp.6 51 20 28 ];
+        symbol [ _rCardOut ? 51 8 17 ];
+        putv self :_rCardOut %tmp.6;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 52 8 ]
+        %tmp.7 = lgetv %rConceptMinorOut;
+        symbol [ rConceptMinorOut %tmp.7 52 28 44 ];
+        symbol [ _rConceptMinorOut ? 52 8 25 ];
+        putv self :_rConceptMinorOut %tmp.7;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 53 8 ]
+        %tmp.8 = lgetv %rConceptMajorOut;
+        symbol [ rConceptMajorOut %tmp.8 53 28 44 ];
+        symbol [ _rConceptMajorOut ? 53 8 25 ];
+        putv self :_rConceptMajorOut %tmp.8;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 54 8 ]
+        %tmp.9 = lgetv %rFiveDot;
+        symbol [ rFiveDot %tmp.9 54 20 28 ];
+        symbol [ _rFiveDot ? 54 8 17 ];
+        putv self :_rFiveDot %tmp.9;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_45_112_55_4_stop:
+    }
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 57; @symbol_functiondef = [initialize2,57,13,24]; @symbol_param<0> = [rFiveNum,57,25,33]; @symbol_param<1> = [rHourOrbit,57,35,45]; @symbol_param<2> = [rMinOrbit,57,47,56]; ]
+    function initialize2(rFiveNum, rHourOrbit, rMinOrbit) {
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_57_58_61_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 58 8 ]
+        %tmp.1 = lgetv %rFiveNum;
+        symbol [ rFiveNum %tmp.1 58 20 28 ];
+        symbol [ _rFiveNum ? 58 8 17 ];
+        putv self :_rFiveNum %tmp.1;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 59 8 ]
+        %tmp.2 = lgetv %rHourOrbit;
+        symbol [ rHourOrbit %tmp.2 59 22 32 ];
+        symbol [ _rHourOrbit ? 59 8 19 ];
+        putv self :_rHourOrbit %tmp.2;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 60 8 ]
+        %tmp.3 = lgetv %rMinOrbit;
+        symbol [ rMinOrbit %tmp.3 60 21 30 ];
+        symbol [ _rMinOrbit ? 60 8 18 ];
+        putv self :_rMinOrbit %tmp.3;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_57_58_61_4_stop:
+    }
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 63; @symbol_functiondef = [compute,63,13,20]; ]
+    function compute() {
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_63_23_124_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 64 8 ]
+        symbol [ TICK_COUNT %tmp.3 64 22 32 ];
+        %tmp.3 = getv ? :TICK_COUNT;
+        %tmp.1 = newa %tmp.3;
+        symbol [ tickX0 ? 64 8 14 ];
+        putv self :tickX0 %tmp.1;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 65 8 ]
+        symbol [ TICK_COUNT %tmp.6 65 22 32 ];
+        %tmp.6 = getv ? :TICK_COUNT;
+        %tmp.4 = newa %tmp.6;
+        symbol [ tickY0 ? 65 8 14 ];
+        putv self :tickY0 %tmp.4;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 66 8 ]
+        symbol [ TICK_COUNT %tmp.9 66 22 32 ];
+        %tmp.9 = getv ? :TICK_COUNT;
+        %tmp.7 = newa %tmp.9;
+        symbol [ tickX1 ? 66 8 14 ];
+        putv self :tickX1 %tmp.7;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 67 8 ]
+        symbol [ TICK_COUNT %tmp.12 67 22 32 ];
+        %tmp.12 = getv ? :TICK_COUNT;
+        %tmp.10 = newa %tmp.12;
+        symbol [ tickY1 ? 67 8 14 ];
+        putv self :tickY1 %tmp.10;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 68 8 ]
+        symbol [ TICK_COUNT %tmp.15 68 29 39 ];
+        %tmp.15 = getv ? :TICK_COUNT;
+        %tmp.13 = newa %tmp.15;
+        symbol [ conceptTickX1 ? 68 8 21 ];
+        putv self :conceptTickX1 %tmp.13;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 69 8 ]
+        symbol [ TICK_COUNT %tmp.18 69 29 39 ];
+        %tmp.18 = getv ? :TICK_COUNT;
+        %tmp.16 = newa %tmp.18;
+        symbol [ conceptTickY1 ? 69 8 21 ];
+        putv self :conceptTickY1 %tmp.16;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 71 8 ]
+        %tmp.20 = 12;
+        %tmp.19 = newa %tmp.20;
+        symbol [ fiveDotX ? 71 8 16 ];
+        putv self :fiveDotX %tmp.19;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 72 8 ]
         %tmp.22 = 12;
         %tmp.21 = newa %tmp.22;
-        symbol [ fiveDotX ? 46 8 16 ];
-        putv self :fiveDotX %tmp.21;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 47 8 ]
+        symbol [ fiveDotY ? 72 8 16 ];
+        putv self :fiveDotY %tmp.21;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 73 8 ]
         %tmp.24 = 12;
         %tmp.23 = newa %tmp.24;
-        symbol [ fiveDotY ? 47 8 16 ];
-        putv self :fiveDotY %tmp.23;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 48 8 ]
+        symbol [ fiveNumX ? 73 8 16 ];
+        putv self :fiveNumX %tmp.23;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 74 8 ]
         %tmp.26 = 12;
         %tmp.25 = newa %tmp.26;
-        symbol [ fiveNumX ? 48 8 16 ];
-        putv self :fiveNumX %tmp.25;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 49 8 ]
-        %tmp.28 = 12;
-        %tmp.27 = newa %tmp.28;
-        symbol [ fiveNumY ? 49 8 16 ];
-        putv self :fiveNumY %tmp.27;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 51 8 ]
-        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_8_80_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_8_80_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_8_80_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_8_80_8_for_init:
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_8_80_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_8_80_8_for_end" ]
+        symbol [ fiveNumY ? 74 8 16 ];
+        putv self :fiveNumY %tmp.25;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 76 8 ]
+        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_8_105_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_8_105_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_8_105_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_8_105_8_for_init:
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_8_105_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_8_105_8_for_end" ]
         %i.1 = local;
-        symbol [ i %i.1 51 17 18 ];
-        %tmp.29 = 0;
-        lputv %i.1 %tmp.29;
-        symbol [ i %i.1 51 17 18 ];
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_8_80_8_for_test:
-        %tmp.30 = lgetv %i.1;
-        symbol [ i %tmp.30 51 24 25 ];
-        symbol [ TICK_COUNT %tmp.32 51 28 38 ];
-        %tmp.32 = getv ? :TICK_COUNT;
-        %tmp.33 = lt %tmp.30 %tmp.32;
-        bf %tmp.33 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_8_80_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_8_80_8_for_begin:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_45_80_8_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 52 12 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_45_80_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_45_80_8_stop" ]
+        symbol [ i %i.1 76 17 18 ];
+        %tmp.27 = 0;
+        lputv %i.1 %tmp.27;
+        symbol [ i %i.1 76 17 18 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_8_105_8_for_test:
+        %tmp.28 = lgetv %i.1;
+        symbol [ i %tmp.28 76 24 25 ];
+        symbol [ TICK_COUNT %tmp.30 76 28 38 ];
+        %tmp.30 = getv ? :TICK_COUNT;
+        %tmp.31 = lt %tmp.28 %tmp.30;
+        bf %tmp.31 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_8_105_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_8_105_8_for_begin:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_45_105_8_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 77 12 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_45_105_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_45_105_8_stop" ]
         %rad.2 = local;
-        symbol [ rad %rad.2 52 16 19 ];
-        %tmp.34 = lgetv %i.1;
-        symbol [ i %tmp.34 52 23 24 ];
-        symbol [ Math %tmp.35 52 27 31 ];
-        %tmp.35 = getm $.Toybox.Math;
-        symbol [ PI %tmp.36 52 32 34 ];
-        %tmp.36 = getv %tmp.35 :PI;
-        %tmp.37 = mul %tmp.34 %tmp.36;
-        %tmp.38 = 30.0;
-        %tmp.39 = div %tmp.37 %tmp.38;
-        symbol [ Math %tmp.40 52 46 50 ];
-        %tmp.40 = getm $.Toybox.Math;
-        symbol [ PI %tmp.41 52 51 53 ];
-        %tmp.41 = getv %tmp.40 :PI;
-        %tmp.42 = 2.0;
-        %tmp.43 = div %tmp.41 %tmp.42;
-        %tmp.44 = sub %tmp.39 %tmp.43;
-        lputv %rad.2 %tmp.44;
-        symbol [ rad %rad.2 52 16 19 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 53 12 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_45_80_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_45_80_8_stop" ]
+        symbol [ rad %rad.2 77 16 19 ];
+        %tmp.32 = lgetv %i.1;
+        symbol [ i %tmp.32 77 23 24 ];
+        symbol [ Math %tmp.33 77 27 31 ];
+        %tmp.33 = getm $.Toybox.Math;
+        symbol [ PI %tmp.34 77 32 34 ];
+        %tmp.34 = getv %tmp.33 :PI;
+        %tmp.35 = mul %tmp.32 %tmp.34;
+        %tmp.36 = 30.0;
+        %tmp.37 = div %tmp.35 %tmp.36;
+        symbol [ Math %tmp.38 77 46 50 ];
+        %tmp.38 = getm $.Toybox.Math;
+        symbol [ PI %tmp.39 77 51 53 ];
+        %tmp.39 = getv %tmp.38 :PI;
+        %tmp.40 = 2.0;
+        %tmp.41 = div %tmp.39 %tmp.40;
+        %tmp.42 = sub %tmp.37 %tmp.41;
+        lputv %rad.2 %tmp.42;
+        symbol [ rad %rad.2 77 16 19 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 78 12 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_45_105_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_45_105_8_stop" ]
         %cosA.3 = local;
-        symbol [ cosA %cosA.3 53 16 20 ];
-        symbol [ Math %tmp.45 53 23 27 ];
-        %tmp.45 = getm $.Toybox.Math;
-        symbol [ cos %tmp.46 53 28 31 ];
-        %tmp.46 = getv function %tmp.45 :cos;
-        %tmp.47 = lgetv %rad.2;
-        symbol [ rad %tmp.47 53 32 35 ];
-        %tmp.48 = invoke %tmp.45 %tmp.46(%tmp.47);
-        lputv %cosA.3 %tmp.48;
-        symbol [ cosA %cosA.3 53 16 20 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 54 12 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_45_80_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_45_80_8_stop" ]
+        symbol [ cosA %cosA.3 78 16 20 ];
+        symbol [ Math %tmp.43 78 23 27 ];
+        %tmp.43 = getm $.Toybox.Math;
+        symbol [ cos %tmp.44 78 28 31 ];
+        %tmp.44 = getv function %tmp.43 :cos;
+        %tmp.45 = lgetv %rad.2;
+        symbol [ rad %tmp.45 78 32 35 ];
+        %tmp.46 = invoke %tmp.43 %tmp.44(%tmp.45);
+        lputv %cosA.3 %tmp.46;
+        symbol [ cosA %cosA.3 78 16 20 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 79 12 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_45_105_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_45_105_8_stop" ]
         %sinA.4 = local;
-        symbol [ sinA %sinA.4 54 16 20 ];
-        symbol [ Math %tmp.49 54 23 27 ];
-        %tmp.49 = getm $.Toybox.Math;
-        symbol [ sin %tmp.50 54 28 31 ];
-        %tmp.50 = getv function %tmp.49 :sin;
-        %tmp.51 = lgetv %rad.2;
-        symbol [ rad %tmp.51 54 32 35 ];
-        %tmp.52 = invoke %tmp.49 %tmp.50(%tmp.51);
-        lputv %sinA.4 %tmp.52;
-        symbol [ sinA %sinA.4 54 16 20 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 56 12 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_45_80_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_45_80_8_stop" ]
+        symbol [ sinA %sinA.4 79 16 20 ];
+        symbol [ Math %tmp.47 79 23 27 ];
+        %tmp.47 = getm $.Toybox.Math;
+        symbol [ sin %tmp.48 79 28 31 ];
+        %tmp.48 = getv function %tmp.47 :sin;
+        %tmp.49 = lgetv %rad.2;
+        symbol [ rad %tmp.49 79 32 35 ];
+        %tmp.50 = invoke %tmp.47 %tmp.48(%tmp.49);
+        lputv %sinA.4 %tmp.50;
+        symbol [ sinA %sinA.4 79 16 20 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 81 12 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_45_105_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_45_105_8_stop" ]
         %rOut.5 = local;
-        symbol [ rOut %rOut.5 56 16 20 ];
-        %tmp.53 = lgetv %rMinorOut;
-        symbol [ rMinorOut %tmp.53 56 23 32 ];
-        lputv %rOut.5 %tmp.53;
-        symbol [ rOut %rOut.5 56 16 20 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 57 12 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_45_80_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_45_80_8_stop" ]
+        symbol [ rOut %rOut.5 81 16 20 ];
+        symbol [ _rMinorOut %tmp.52 81 23 33 ];
+        %tmp.52 = getv ? :_rMinorOut;
+        lputv %rOut.5 %tmp.52;
+        symbol [ rOut %rOut.5 81 16 20 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 82 12 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_45_105_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_45_105_8_stop" ]
         %rConceptOut.6 = local;
-        symbol [ rConceptOut %rConceptOut.6 57 16 27 ];
-        %tmp.54 = lgetv %rConceptMinorOut;
-        symbol [ rConceptMinorOut %tmp.54 57 30 46 ];
+        symbol [ rConceptOut %rConceptOut.6 82 16 27 ];
+        symbol [ _rConceptMinorOut %tmp.54 82 30 47 ];
+        %tmp.54 = getv ? :_rConceptMinorOut;
         lputv %rConceptOut.6 %tmp.54;
-        symbol [ rConceptOut %rConceptOut.6 57 16 27 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 58 12 ]
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_58_12_64_12_if_stmt:
+        symbol [ rConceptOut %rConceptOut.6 82 16 27 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 83 12 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_83_12_89_12_if_stmt:
         %tmp.55 = lgetv %i.1;
-        symbol [ i %tmp.55 58 17 18 ];
+        symbol [ i %tmp.55 83 17 18 ];
         %tmp.56 = 15;
         %tmp.57 = mod %tmp.55 %tmp.56;
         %tmp.58 = 0;
         %tmp.59 = eq %tmp.57 %tmp.58;
-        bf %tmp.59 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_58_12_64_12_if_false;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_58_12_64_12_if_true:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_58_31_61_12_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 59 16 ]
-        %tmp.60 = lgetv %rCardOut;
-        symbol [ rCardOut %tmp.60 59 23 31 ];
-        lputv %rOut.5 %tmp.60;
-        symbol [ rOut %rOut.5 59 16 20 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 60 16 ]
-        %tmp.61 = lgetv %rConceptMajorOut;
-        symbol [ rConceptMajorOut %tmp.61 60 30 46 ];
-        lputv %rConceptOut.6 %tmp.61;
-        symbol [ rConceptOut %rConceptOut.6 60 16 27 ];
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_58_31_61_12_stop:
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_58_12_64_12_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_58_12_64_12_if_false:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 61 19 ]
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_61_19_64_12_if_stmt:
-        %tmp.62 = lgetv %i.1;
-        symbol [ i %tmp.62 61 24 25 ];
-        %tmp.63 = 5;
-        %tmp.64 = mod %tmp.62 %tmp.63;
-        %tmp.65 = 0;
-        %tmp.66 = eq %tmp.64 %tmp.65;
-        bf %tmp.66 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_61_19_64_12_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_61_19_64_12_if_true:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_61_37_64_12_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 62 16 ]
-        %tmp.67 = lgetv %rMajorOut;
-        symbol [ rMajorOut %tmp.67 62 23 32 ];
-        lputv %rOut.5 %tmp.67;
-        symbol [ rOut %rOut.5 62 16 20 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 63 16 ]
-        %tmp.68 = lgetv %rConceptMajorOut;
-        symbol [ rConceptMajorOut %tmp.68 63 30 46 ];
-        lputv %rConceptOut.6 %tmp.68;
-        symbol [ rConceptOut %rConceptOut.6 63 16 27 ];
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_61_37_64_12_stop:
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_61_19_64_12_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_61_19_64_12_if_end:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_58_12_64_12_if_end:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 66 12 ]
-        symbol [ tickX0 %tmp.69 66 12 18 ];
-        %tmp.69 = getv self :tickX0;
-        symbol [ Math %tmp.70 66 24 28 ];
-        %tmp.70 = getm $.Toybox.Math;
-        symbol [ round %tmp.71 66 29 34 ];
-        %tmp.71 = getv function %tmp.70 :round;
-        %tmp.72 = lgetv %cx;
-        symbol [ cx %tmp.72 66 35 37 ];
-        %tmp.73 = lgetv %cosA.3;
-        symbol [ cosA %tmp.73 66 41 45 ];
-        %tmp.74 = lgetv %rDial;
-        symbol [ rDial %tmp.74 66 48 53 ];
-        %tmp.75 = mul %tmp.73 %tmp.74;
-        %tmp.76 = add %tmp.72 %tmp.75;
-        %tmp.77 = invoke %tmp.70 %tmp.71(%tmp.76);
-        symbol [ toNumber %tmp.78 66 56 64 ];
-        %tmp.78 = getv function %tmp.77 :toNumber;
-        %tmp.79 = invoke %tmp.77 %tmp.78();
-        %tmp.80 = lgetv %i.1;
-        symbol [ i %tmp.80 66 19 20 ];
-        aputv %tmp.69 %tmp.80 %tmp.79;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 67 12 ]
-        symbol [ tickY0 %tmp.81 67 12 18 ];
-        %tmp.81 = getv self :tickY0;
-        symbol [ Math %tmp.82 67 24 28 ];
-        %tmp.82 = getm $.Toybox.Math;
-        symbol [ round %tmp.83 67 29 34 ];
-        %tmp.83 = getv function %tmp.82 :round;
-        %tmp.84 = lgetv %cy;
-        symbol [ cy %tmp.84 67 35 37 ];
-        %tmp.85 = lgetv %sinA.4;
-        symbol [ sinA %tmp.85 67 41 45 ];
-        %tmp.86 = lgetv %rDial;
-        symbol [ rDial %tmp.86 67 48 53 ];
-        %tmp.87 = mul %tmp.85 %tmp.86;
-        %tmp.88 = add %tmp.84 %tmp.87;
-        %tmp.89 = invoke %tmp.82 %tmp.83(%tmp.88);
-        symbol [ toNumber %tmp.90 67 56 64 ];
-        %tmp.90 = getv function %tmp.89 :toNumber;
-        %tmp.91 = invoke %tmp.89 %tmp.90();
-        %tmp.92 = lgetv %i.1;
-        symbol [ i %tmp.92 67 19 20 ];
-        aputv %tmp.81 %tmp.92 %tmp.91;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 68 12 ]
-        symbol [ tickX1 %tmp.93 68 12 18 ];
-        %tmp.93 = getv self :tickX1;
-        symbol [ Math %tmp.94 68 24 28 ];
-        %tmp.94 = getm $.Toybox.Math;
-        symbol [ round %tmp.95 68 29 34 ];
-        %tmp.95 = getv function %tmp.94 :round;
-        %tmp.96 = lgetv %cx;
-        symbol [ cx %tmp.96 68 35 37 ];
-        %tmp.97 = lgetv %cosA.3;
-        symbol [ cosA %tmp.97 68 41 45 ];
-        %tmp.98 = lgetv %rOut.5;
-        symbol [ rOut %tmp.98 68 48 52 ];
-        %tmp.99 = mul %tmp.97 %tmp.98;
-        %tmp.100 = add %tmp.96 %tmp.99;
-        %tmp.101 = invoke %tmp.94 %tmp.95(%tmp.100);
-        symbol [ toNumber %tmp.102 68 55 63 ];
-        %tmp.102 = getv function %tmp.101 :toNumber;
-        %tmp.103 = invoke %tmp.101 %tmp.102();
-        %tmp.104 = lgetv %i.1;
-        symbol [ i %tmp.104 68 19 20 ];
-        aputv %tmp.93 %tmp.104 %tmp.103;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 69 12 ]
-        symbol [ tickY1 %tmp.105 69 12 18 ];
-        %tmp.105 = getv self :tickY1;
-        symbol [ Math %tmp.106 69 24 28 ];
-        %tmp.106 = getm $.Toybox.Math;
-        symbol [ round %tmp.107 69 29 34 ];
-        %tmp.107 = getv function %tmp.106 :round;
-        %tmp.108 = lgetv %cy;
-        symbol [ cy %tmp.108 69 35 37 ];
-        %tmp.109 = lgetv %sinA.4;
-        symbol [ sinA %tmp.109 69 41 45 ];
-        %tmp.110 = lgetv %rOut.5;
-        symbol [ rOut %tmp.110 69 48 52 ];
-        %tmp.111 = mul %tmp.109 %tmp.110;
-        %tmp.112 = add %tmp.108 %tmp.111;
-        %tmp.113 = invoke %tmp.106 %tmp.107(%tmp.112);
-        symbol [ toNumber %tmp.114 69 55 63 ];
-        %tmp.114 = getv function %tmp.113 :toNumber;
-        %tmp.115 = invoke %tmp.113 %tmp.114();
-        %tmp.116 = lgetv %i.1;
-        symbol [ i %tmp.116 69 19 20 ];
-        aputv %tmp.105 %tmp.116 %tmp.115;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 70 12 ]
-        symbol [ conceptTickX1 %tmp.117 70 12 25 ];
-        %tmp.117 = getv self :conceptTickX1;
-        symbol [ Math %tmp.118 70 31 35 ];
-        %tmp.118 = getm $.Toybox.Math;
-        symbol [ round %tmp.119 70 36 41 ];
-        %tmp.119 = getv function %tmp.118 :round;
-        %tmp.120 = lgetv %cx;
-        symbol [ cx %tmp.120 70 42 44 ];
-        %tmp.121 = lgetv %cosA.3;
-        symbol [ cosA %tmp.121 70 48 52 ];
-        %tmp.122 = lgetv %rConceptOut.6;
-        symbol [ rConceptOut %tmp.122 70 55 66 ];
-        %tmp.123 = mul %tmp.121 %tmp.122;
-        %tmp.124 = add %tmp.120 %tmp.123;
-        %tmp.125 = invoke %tmp.118 %tmp.119(%tmp.124);
-        symbol [ toNumber %tmp.126 70 69 77 ];
-        %tmp.126 = getv function %tmp.125 :toNumber;
-        %tmp.127 = invoke %tmp.125 %tmp.126();
-        %tmp.128 = lgetv %i.1;
-        symbol [ i %tmp.128 70 26 27 ];
-        aputv %tmp.117 %tmp.128 %tmp.127;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 71 12 ]
-        symbol [ conceptTickY1 %tmp.129 71 12 25 ];
-        %tmp.129 = getv self :conceptTickY1;
-        symbol [ Math %tmp.130 71 31 35 ];
-        %tmp.130 = getm $.Toybox.Math;
-        symbol [ round %tmp.131 71 36 41 ];
-        %tmp.131 = getv function %tmp.130 :round;
-        %tmp.132 = lgetv %cy;
-        symbol [ cy %tmp.132 71 42 44 ];
-        %tmp.133 = lgetv %sinA.4;
-        symbol [ sinA %tmp.133 71 48 52 ];
-        %tmp.134 = lgetv %rConceptOut.6;
-        symbol [ rConceptOut %tmp.134 71 55 66 ];
-        %tmp.135 = mul %tmp.133 %tmp.134;
-        %tmp.136 = add %tmp.132 %tmp.135;
-        %tmp.137 = invoke %tmp.130 %tmp.131(%tmp.136);
-        symbol [ toNumber %tmp.138 71 69 77 ];
-        %tmp.138 = getv function %tmp.137 :toNumber;
-        %tmp.139 = invoke %tmp.137 %tmp.138();
-        %tmp.140 = lgetv %i.1;
-        symbol [ i %tmp.140 71 26 27 ];
-        aputv %tmp.129 %tmp.140 %tmp.139;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 73 12 ]
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_73_12_79_12_if_stmt:
-        %tmp.141 = lgetv %i.1;
-        symbol [ i %tmp.141 73 17 18 ];
-        %tmp.142 = 5;
-        %tmp.143 = mod %tmp.141 %tmp.142;
-        %tmp.144 = 0;
-        %tmp.145 = eq %tmp.143 %tmp.144;
-        bf %tmp.145 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_73_12_79_12_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_73_12_79_12_if_true:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_73_30_79_12_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 74 16 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_73_30_79_12_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_73_30_79_12_stop" ]
-        %idx.7 = local;
-        symbol [ idx %idx.7 74 20 23 ];
-        %tmp.146 = lgetv %i.1;
-        symbol [ i %tmp.146 74 26 27 ];
-        %tmp.147 = 5;
-        %tmp.148 = div %tmp.146 %tmp.147;
-        lputv %idx.7 %tmp.148;
-        symbol [ idx %idx.7 74 20 23 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 75 16 ]
-        symbol [ fiveDotX %tmp.149 75 16 24 ];
-        %tmp.149 = getv self :fiveDotX;
-        symbol [ Math %tmp.150 75 32 36 ];
-        %tmp.150 = getm $.Toybox.Math;
-        symbol [ round %tmp.151 75 37 42 ];
-        %tmp.151 = getv function %tmp.150 :round;
-        %tmp.152 = lgetv %cx;
-        symbol [ cx %tmp.152 75 43 45 ];
-        %tmp.153 = lgetv %cosA.3;
-        symbol [ cosA %tmp.153 75 49 53 ];
-        %tmp.154 = lgetv %rFiveDot;
-        symbol [ rFiveDot %tmp.154 75 56 64 ];
-        %tmp.155 = mul %tmp.153 %tmp.154;
-        %tmp.156 = add %tmp.152 %tmp.155;
-        %tmp.157 = invoke %tmp.150 %tmp.151(%tmp.156);
-        symbol [ toNumber %tmp.158 75 67 75 ];
-        %tmp.158 = getv function %tmp.157 :toNumber;
-        %tmp.159 = invoke %tmp.157 %tmp.158();
-        %tmp.160 = lgetv %idx.7;
-        symbol [ idx %tmp.160 75 25 28 ];
-        aputv %tmp.149 %tmp.160 %tmp.159;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 76 16 ]
-        symbol [ fiveDotY %tmp.161 76 16 24 ];
-        %tmp.161 = getv self :fiveDotY;
-        symbol [ Math %tmp.162 76 32 36 ];
-        %tmp.162 = getm $.Toybox.Math;
-        symbol [ round %tmp.163 76 37 42 ];
-        %tmp.163 = getv function %tmp.162 :round;
-        %tmp.164 = lgetv %cy;
-        symbol [ cy %tmp.164 76 43 45 ];
-        %tmp.165 = lgetv %sinA.4;
-        symbol [ sinA %tmp.165 76 49 53 ];
-        %tmp.166 = lgetv %rFiveDot;
-        symbol [ rFiveDot %tmp.166 76 56 64 ];
-        %tmp.167 = mul %tmp.165 %tmp.166;
-        %tmp.168 = add %tmp.164 %tmp.167;
-        %tmp.169 = invoke %tmp.162 %tmp.163(%tmp.168);
-        symbol [ toNumber %tmp.170 76 67 75 ];
-        %tmp.170 = getv function %tmp.169 :toNumber;
-        %tmp.171 = invoke %tmp.169 %tmp.170();
-        %tmp.172 = lgetv %idx.7;
-        symbol [ idx %tmp.172 76 25 28 ];
-        aputv %tmp.161 %tmp.172 %tmp.171;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 77 16 ]
-        symbol [ fiveNumX %tmp.173 77 16 24 ];
-        %tmp.173 = getv self :fiveNumX;
-        symbol [ Math %tmp.174 77 32 36 ];
-        %tmp.174 = getm $.Toybox.Math;
-        symbol [ round %tmp.175 77 37 42 ];
-        %tmp.175 = getv function %tmp.174 :round;
-        %tmp.176 = lgetv %cx;
-        symbol [ cx %tmp.176 77 43 45 ];
-        %tmp.177 = lgetv %cosA.3;
-        symbol [ cosA %tmp.177 77 49 53 ];
-        %tmp.178 = lgetv %rFiveNum;
-        symbol [ rFiveNum %tmp.178 77 56 64 ];
-        %tmp.179 = mul %tmp.177 %tmp.178;
-        %tmp.180 = add %tmp.176 %tmp.179;
-        %tmp.181 = invoke %tmp.174 %tmp.175(%tmp.180);
-        symbol [ toNumber %tmp.182 77 67 75 ];
-        %tmp.182 = getv function %tmp.181 :toNumber;
-        %tmp.183 = invoke %tmp.181 %tmp.182();
-        %tmp.184 = lgetv %idx.7;
-        symbol [ idx %tmp.184 77 25 28 ];
-        aputv %tmp.173 %tmp.184 %tmp.183;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 78 16 ]
-        symbol [ fiveNumY %tmp.185 78 16 24 ];
-        %tmp.185 = getv self :fiveNumY;
-        symbol [ Math %tmp.186 78 32 36 ];
-        %tmp.186 = getm $.Toybox.Math;
-        symbol [ round %tmp.187 78 37 42 ];
-        %tmp.187 = getv function %tmp.186 :round;
-        %tmp.188 = lgetv %cy;
-        symbol [ cy %tmp.188 78 43 45 ];
-        %tmp.189 = lgetv %sinA.4;
-        symbol [ sinA %tmp.189 78 49 53 ];
-        %tmp.190 = lgetv %rFiveNum;
-        symbol [ rFiveNum %tmp.190 78 56 64 ];
-        %tmp.191 = mul %tmp.189 %tmp.190;
-        %tmp.192 = add %tmp.188 %tmp.191;
-        %tmp.193 = invoke %tmp.186 %tmp.187(%tmp.192);
-        symbol [ toNumber %tmp.194 78 67 75 ];
-        %tmp.194 = getv function %tmp.193 :toNumber;
-        %tmp.195 = invoke %tmp.193 %tmp.194();
-        %tmp.196 = lgetv %idx.7;
-        symbol [ idx %tmp.196 78 25 28 ];
-        aputv %tmp.185 %tmp.196 %tmp.195;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_73_30_79_12_stop:
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_73_12_79_12_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_73_12_79_12_if_end:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_45_80_8_stop:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_8_80_8_for_incr:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 51 ]
-        %tmp.199 = lgetv %i.1;
-        symbol [ i %tmp.199 51 40 41 ];
-        %tmp.200 = add %tmp.199 1;
-        lputv %i.1 %tmp.200;
-        symbol [ i %i.1 51 40 41 ];
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_8_80_8_for_test;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_51_8_80_8_for_end:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 83 8 ]
-        %tmp.202 = 36;
-        %tmp.201 = newa %tmp.202;
-        symbol [ hourTrackX ? 83 8 18 ];
-        putv self :hourTrackX %tmp.201;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 84 8 ]
-        %tmp.204 = 36;
-        %tmp.203 = newa %tmp.204;
-        symbol [ hourTrackY ? 84 8 18 ];
-        putv self :hourTrackY %tmp.203;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 85 8 ]
-        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_8_89_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_8_89_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_8_89_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_8_89_8_for_init:
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_8_89_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_8_89_8_for_end" ]
-        %h.8 = local;
-        symbol [ h %h.8 85 17 18 ];
-        %tmp.205 = 0;
-        lputv %h.8 %tmp.205;
-        symbol [ h %h.8 85 17 18 ];
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_8_89_8_for_test:
-        %tmp.206 = lgetv %h.8;
-        symbol [ h %tmp.206 85 24 25 ];
-        %tmp.207 = 36;
-        %tmp.208 = lt %tmp.206 %tmp.207;
-        bf %tmp.208 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_8_89_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_8_89_8_for_begin:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_37_89_8_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 86 12 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_37_89_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_37_89_8_stop" ]
-        %hRad.9 = local;
-        symbol [ hRad %hRad.9 86 16 20 ];
-        %tmp.209 = lgetv %h.8;
-        symbol [ h %tmp.209 86 24 25 ];
-        symbol [ Math %tmp.210 86 28 32 ];
-        %tmp.210 = getm $.Toybox.Math;
-        symbol [ PI %tmp.211 86 33 35 ];
-        %tmp.211 = getv %tmp.210 :PI;
-        %tmp.212 = mul %tmp.209 %tmp.211;
-        %tmp.213 = 18.0;
-        %tmp.214 = div %tmp.212 %tmp.213;
-        symbol [ Math %tmp.215 86 47 51 ];
-        %tmp.215 = getm $.Toybox.Math;
-        symbol [ PI %tmp.216 86 52 54 ];
-        %tmp.216 = getv %tmp.215 :PI;
-        %tmp.217 = 2.0;
-        %tmp.218 = div %tmp.216 %tmp.217;
-        %tmp.219 = sub %tmp.214 %tmp.218;
-        lputv %hRad.9 %tmp.219;
-        symbol [ hRad %hRad.9 86 16 20 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 87 12 ]
-        symbol [ hourTrackX %tmp.220 87 12 22 ];
-        %tmp.220 = getv self :hourTrackX;
-        symbol [ Math %tmp.221 87 28 32 ];
-        %tmp.221 = getm $.Toybox.Math;
-        symbol [ round %tmp.222 87 33 38 ];
-        %tmp.222 = getv function %tmp.221 :round;
-        %tmp.223 = lgetv %cx;
-        symbol [ cx %tmp.223 87 39 41 ];
-        symbol [ Math %tmp.224 87 45 49 ];
-        %tmp.224 = getm $.Toybox.Math;
-        symbol [ cos %tmp.225 87 50 53 ];
-        %tmp.225 = getv function %tmp.224 :cos;
-        %tmp.226 = lgetv %hRad.9;
-        symbol [ hRad %tmp.226 87 54 58 ];
-        %tmp.227 = invoke %tmp.224 %tmp.225(%tmp.226);
-        %tmp.228 = lgetv %rHourOrbit;
-        symbol [ rHourOrbit %tmp.228 87 62 72 ];
-        %tmp.229 = mul %tmp.227 %tmp.228;
-        %tmp.230 = add %tmp.223 %tmp.229;
-        %tmp.231 = invoke %tmp.221 %tmp.222(%tmp.230);
-        symbol [ toNumber %tmp.232 87 75 83 ];
-        %tmp.232 = getv function %tmp.231 :toNumber;
-        %tmp.233 = invoke %tmp.231 %tmp.232();
-        %tmp.234 = lgetv %h.8;
-        symbol [ h %tmp.234 87 23 24 ];
-        aputv %tmp.220 %tmp.234 %tmp.233;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 88 12 ]
-        symbol [ hourTrackY %tmp.235 88 12 22 ];
-        %tmp.235 = getv self :hourTrackY;
-        symbol [ Math %tmp.236 88 28 32 ];
-        %tmp.236 = getm $.Toybox.Math;
-        symbol [ round %tmp.237 88 33 38 ];
-        %tmp.237 = getv function %tmp.236 :round;
-        %tmp.238 = lgetv %cy;
-        symbol [ cy %tmp.238 88 39 41 ];
-        symbol [ Math %tmp.239 88 45 49 ];
-        %tmp.239 = getm $.Toybox.Math;
-        symbol [ sin %tmp.240 88 50 53 ];
-        %tmp.240 = getv function %tmp.239 :sin;
-        %tmp.241 = lgetv %hRad.9;
-        symbol [ hRad %tmp.241 88 54 58 ];
-        %tmp.242 = invoke %tmp.239 %tmp.240(%tmp.241);
-        %tmp.243 = lgetv %rHourOrbit;
-        symbol [ rHourOrbit %tmp.243 88 62 72 ];
-        %tmp.244 = mul %tmp.242 %tmp.243;
-        %tmp.245 = add %tmp.238 %tmp.244;
-        %tmp.246 = invoke %tmp.236 %tmp.237(%tmp.245);
-        symbol [ toNumber %tmp.247 88 75 83 ];
-        %tmp.247 = getv function %tmp.246 :toNumber;
-        %tmp.248 = invoke %tmp.246 %tmp.247();
-        %tmp.249 = lgetv %h.8;
-        symbol [ h %tmp.249 88 23 24 ];
-        aputv %tmp.235 %tmp.249 %tmp.248;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_37_89_8_stop:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_8_89_8_for_incr:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 85 ]
-        %tmp.252 = lgetv %h.8;
-        symbol [ h %tmp.252 85 32 33 ];
-        %tmp.253 = add %tmp.252 1;
-        lputv %h.8 %tmp.253;
-        symbol [ h %h.8 85 32 33 ];
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_8_89_8_for_test;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_85_8_89_8_for_end:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 92 8 ]
-        %tmp.255 = 60;
-        %tmp.254 = newa %tmp.255;
-        symbol [ minTrackX ? 92 8 17 ];
-        putv self :minTrackX %tmp.254;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 93 8 ]
-        %tmp.257 = 60;
-        %tmp.256 = newa %tmp.257;
-        symbol [ minTrackY ? 93 8 17 ];
-        putv self :minTrackY %tmp.256;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 94 8 ]
-        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_8_98_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_8_98_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_8_98_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_8_98_8_for_init:
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_8_98_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_8_98_8_for_end" ]
-        %m.10 = local;
-        symbol [ m %m.10 94 17 18 ];
-        %tmp.258 = 0;
-        lputv %m.10 %tmp.258;
-        symbol [ m %m.10 94 17 18 ];
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_8_98_8_for_test:
-        %tmp.259 = lgetv %m.10;
-        symbol [ m %tmp.259 94 24 25 ];
-        %tmp.260 = 60;
-        %tmp.261 = lt %tmp.259 %tmp.260;
-        bf %tmp.261 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_8_98_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_8_98_8_for_begin:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_37_98_8_start:
+        bf %tmp.59 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_83_12_89_12_if_false;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_83_12_89_12_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_83_31_86_12_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 84 16 ]
+        symbol [ _rCardOut %tmp.61 84 23 32 ];
+        %tmp.61 = getv ? :_rCardOut;
+        lputv %rOut.5 %tmp.61;
+        symbol [ rOut %rOut.5 84 16 20 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 85 16 ]
+        symbol [ _rConceptMajorOut %tmp.63 85 30 47 ];
+        %tmp.63 = getv ? :_rConceptMajorOut;
+        lputv %rConceptOut.6 %tmp.63;
+        symbol [ rConceptOut %rConceptOut.6 85 16 27 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_83_31_86_12_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_83_12_89_12_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_83_12_89_12_if_false:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 86 19 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_86_19_89_12_if_stmt:
+        %tmp.64 = lgetv %i.1;
+        symbol [ i %tmp.64 86 24 25 ];
+        %tmp.65 = 5;
+        %tmp.66 = mod %tmp.64 %tmp.65;
+        %tmp.67 = 0;
+        %tmp.68 = eq %tmp.66 %tmp.67;
+        bf %tmp.68 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_86_19_89_12_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_86_19_89_12_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_86_37_89_12_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 87 16 ]
+        symbol [ _rMajorOut %tmp.70 87 23 33 ];
+        %tmp.70 = getv ? :_rMajorOut;
+        lputv %rOut.5 %tmp.70;
+        symbol [ rOut %rOut.5 87 16 20 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 88 16 ]
+        symbol [ _rConceptMajorOut %tmp.72 88 30 47 ];
+        %tmp.72 = getv ? :_rConceptMajorOut;
+        lputv %rConceptOut.6 %tmp.72;
+        symbol [ rConceptOut %rConceptOut.6 88 16 27 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_86_37_89_12_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_86_19_89_12_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_86_19_89_12_if_end:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_83_12_89_12_if_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 91 12 ]
+        symbol [ tickX0 %tmp.73 91 12 18 ];
+        %tmp.73 = getv self :tickX0;
+        symbol [ Math %tmp.74 91 24 28 ];
+        %tmp.74 = getm $.Toybox.Math;
+        symbol [ round %tmp.75 91 29 34 ];
+        %tmp.75 = getv function %tmp.74 :round;
+        symbol [ _cx %tmp.77 91 35 38 ];
+        %tmp.77 = getv ? :_cx;
+        %tmp.78 = lgetv %cosA.3;
+        symbol [ cosA %tmp.78 91 42 46 ];
+        symbol [ _rDial %tmp.80 91 49 55 ];
+        %tmp.80 = getv ? :_rDial;
+        %tmp.81 = mul %tmp.78 %tmp.80;
+        %tmp.82 = add %tmp.77 %tmp.81;
+        %tmp.83 = invoke %tmp.74 %tmp.75(%tmp.82);
+        symbol [ toNumber %tmp.84 91 58 66 ];
+        %tmp.84 = getv function %tmp.83 :toNumber;
+        %tmp.85 = invoke %tmp.83 %tmp.84();
+        %tmp.86 = lgetv %i.1;
+        symbol [ i %tmp.86 91 19 20 ];
+        aputv %tmp.73 %tmp.86 %tmp.85;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 92 12 ]
+        symbol [ tickY0 %tmp.87 92 12 18 ];
+        %tmp.87 = getv self :tickY0;
+        symbol [ Math %tmp.88 92 24 28 ];
+        %tmp.88 = getm $.Toybox.Math;
+        symbol [ round %tmp.89 92 29 34 ];
+        %tmp.89 = getv function %tmp.88 :round;
+        symbol [ _cy %tmp.91 92 35 38 ];
+        %tmp.91 = getv ? :_cy;
+        %tmp.92 = lgetv %sinA.4;
+        symbol [ sinA %tmp.92 92 42 46 ];
+        symbol [ _rDial %tmp.94 92 49 55 ];
+        %tmp.94 = getv ? :_rDial;
+        %tmp.95 = mul %tmp.92 %tmp.94;
+        %tmp.96 = add %tmp.91 %tmp.95;
+        %tmp.97 = invoke %tmp.88 %tmp.89(%tmp.96);
+        symbol [ toNumber %tmp.98 92 58 66 ];
+        %tmp.98 = getv function %tmp.97 :toNumber;
+        %tmp.99 = invoke %tmp.97 %tmp.98();
+        %tmp.100 = lgetv %i.1;
+        symbol [ i %tmp.100 92 19 20 ];
+        aputv %tmp.87 %tmp.100 %tmp.99;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 93 12 ]
+        symbol [ tickX1 %tmp.101 93 12 18 ];
+        %tmp.101 = getv self :tickX1;
+        symbol [ Math %tmp.102 93 24 28 ];
+        %tmp.102 = getm $.Toybox.Math;
+        symbol [ round %tmp.103 93 29 34 ];
+        %tmp.103 = getv function %tmp.102 :round;
+        symbol [ _cx %tmp.105 93 35 38 ];
+        %tmp.105 = getv ? :_cx;
+        %tmp.106 = lgetv %cosA.3;
+        symbol [ cosA %tmp.106 93 42 46 ];
+        %tmp.107 = lgetv %rOut.5;
+        symbol [ rOut %tmp.107 93 49 53 ];
+        %tmp.108 = mul %tmp.106 %tmp.107;
+        %tmp.109 = add %tmp.105 %tmp.108;
+        %tmp.110 = invoke %tmp.102 %tmp.103(%tmp.109);
+        symbol [ toNumber %tmp.111 93 56 64 ];
+        %tmp.111 = getv function %tmp.110 :toNumber;
+        %tmp.112 = invoke %tmp.110 %tmp.111();
+        %tmp.113 = lgetv %i.1;
+        symbol [ i %tmp.113 93 19 20 ];
+        aputv %tmp.101 %tmp.113 %tmp.112;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 94 12 ]
+        symbol [ tickY1 %tmp.114 94 12 18 ];
+        %tmp.114 = getv self :tickY1;
+        symbol [ Math %tmp.115 94 24 28 ];
+        %tmp.115 = getm $.Toybox.Math;
+        symbol [ round %tmp.116 94 29 34 ];
+        %tmp.116 = getv function %tmp.115 :round;
+        symbol [ _cy %tmp.118 94 35 38 ];
+        %tmp.118 = getv ? :_cy;
+        %tmp.119 = lgetv %sinA.4;
+        symbol [ sinA %tmp.119 94 42 46 ];
+        %tmp.120 = lgetv %rOut.5;
+        symbol [ rOut %tmp.120 94 49 53 ];
+        %tmp.121 = mul %tmp.119 %tmp.120;
+        %tmp.122 = add %tmp.118 %tmp.121;
+        %tmp.123 = invoke %tmp.115 %tmp.116(%tmp.122);
+        symbol [ toNumber %tmp.124 94 56 64 ];
+        %tmp.124 = getv function %tmp.123 :toNumber;
+        %tmp.125 = invoke %tmp.123 %tmp.124();
+        %tmp.126 = lgetv %i.1;
+        symbol [ i %tmp.126 94 19 20 ];
+        aputv %tmp.114 %tmp.126 %tmp.125;
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 95 12 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_37_98_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_37_98_8_stop" ]
-        %mRad.11 = local;
-        symbol [ mRad %mRad.11 95 16 20 ];
-        %tmp.262 = lgetv %m.10;
-        symbol [ m %tmp.262 95 24 25 ];
-        symbol [ Math %tmp.263 95 28 32 ];
-        %tmp.263 = getm $.Toybox.Math;
-        symbol [ PI %tmp.264 95 33 35 ];
-        %tmp.264 = getv %tmp.263 :PI;
-        %tmp.265 = mul %tmp.262 %tmp.264;
-        %tmp.266 = 30.0;
-        %tmp.267 = div %tmp.265 %tmp.266;
-        symbol [ Math %tmp.268 95 47 51 ];
-        %tmp.268 = getm $.Toybox.Math;
-        symbol [ PI %tmp.269 95 52 54 ];
-        %tmp.269 = getv %tmp.268 :PI;
-        %tmp.270 = 2.0;
-        %tmp.271 = div %tmp.269 %tmp.270;
-        %tmp.272 = sub %tmp.267 %tmp.271;
-        lputv %mRad.11 %tmp.272;
-        symbol [ mRad %mRad.11 95 16 20 ];
+        symbol [ conceptTickX1 %tmp.127 95 12 25 ];
+        %tmp.127 = getv self :conceptTickX1;
+        symbol [ Math %tmp.128 95 31 35 ];
+        %tmp.128 = getm $.Toybox.Math;
+        symbol [ round %tmp.129 95 36 41 ];
+        %tmp.129 = getv function %tmp.128 :round;
+        symbol [ _cx %tmp.131 95 42 45 ];
+        %tmp.131 = getv ? :_cx;
+        %tmp.132 = lgetv %cosA.3;
+        symbol [ cosA %tmp.132 95 49 53 ];
+        %tmp.133 = lgetv %rConceptOut.6;
+        symbol [ rConceptOut %tmp.133 95 56 67 ];
+        %tmp.134 = mul %tmp.132 %tmp.133;
+        %tmp.135 = add %tmp.131 %tmp.134;
+        %tmp.136 = invoke %tmp.128 %tmp.129(%tmp.135);
+        symbol [ toNumber %tmp.137 95 70 78 ];
+        %tmp.137 = getv function %tmp.136 :toNumber;
+        %tmp.138 = invoke %tmp.136 %tmp.137();
+        %tmp.139 = lgetv %i.1;
+        symbol [ i %tmp.139 95 26 27 ];
+        aputv %tmp.127 %tmp.139 %tmp.138;
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 96 12 ]
-        symbol [ minTrackX %tmp.273 96 12 21 ];
-        %tmp.273 = getv self :minTrackX;
-        symbol [ Math %tmp.274 96 27 31 ];
-        %tmp.274 = getm $.Toybox.Math;
-        symbol [ round %tmp.275 96 32 37 ];
-        %tmp.275 = getv function %tmp.274 :round;
-        %tmp.276 = lgetv %cx;
-        symbol [ cx %tmp.276 96 38 40 ];
-        symbol [ Math %tmp.277 96 44 48 ];
-        %tmp.277 = getm $.Toybox.Math;
-        symbol [ cos %tmp.278 96 49 52 ];
-        %tmp.278 = getv function %tmp.277 :cos;
-        %tmp.279 = lgetv %mRad.11;
-        symbol [ mRad %tmp.279 96 53 57 ];
-        %tmp.280 = invoke %tmp.277 %tmp.278(%tmp.279);
-        %tmp.281 = lgetv %rMinOrbit;
-        symbol [ rMinOrbit %tmp.281 96 61 70 ];
-        %tmp.282 = mul %tmp.280 %tmp.281;
-        %tmp.283 = add %tmp.276 %tmp.282;
-        %tmp.284 = invoke %tmp.274 %tmp.275(%tmp.283);
-        symbol [ toNumber %tmp.285 96 73 81 ];
-        %tmp.285 = getv function %tmp.284 :toNumber;
-        %tmp.286 = invoke %tmp.284 %tmp.285();
-        %tmp.287 = lgetv %m.10;
-        symbol [ m %tmp.287 96 22 23 ];
-        aputv %tmp.273 %tmp.287 %tmp.286;
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 97 12 ]
-        symbol [ minTrackY %tmp.288 97 12 21 ];
-        %tmp.288 = getv self :minTrackY;
-        symbol [ Math %tmp.289 97 27 31 ];
-        %tmp.289 = getm $.Toybox.Math;
-        symbol [ round %tmp.290 97 32 37 ];
-        %tmp.290 = getv function %tmp.289 :round;
-        %tmp.291 = lgetv %cy;
-        symbol [ cy %tmp.291 97 38 40 ];
-        symbol [ Math %tmp.292 97 44 48 ];
+        symbol [ conceptTickY1 %tmp.140 96 12 25 ];
+        %tmp.140 = getv self :conceptTickY1;
+        symbol [ Math %tmp.141 96 31 35 ];
+        %tmp.141 = getm $.Toybox.Math;
+        symbol [ round %tmp.142 96 36 41 ];
+        %tmp.142 = getv function %tmp.141 :round;
+        symbol [ _cy %tmp.144 96 42 45 ];
+        %tmp.144 = getv ? :_cy;
+        %tmp.145 = lgetv %sinA.4;
+        symbol [ sinA %tmp.145 96 49 53 ];
+        %tmp.146 = lgetv %rConceptOut.6;
+        symbol [ rConceptOut %tmp.146 96 56 67 ];
+        %tmp.147 = mul %tmp.145 %tmp.146;
+        %tmp.148 = add %tmp.144 %tmp.147;
+        %tmp.149 = invoke %tmp.141 %tmp.142(%tmp.148);
+        symbol [ toNumber %tmp.150 96 70 78 ];
+        %tmp.150 = getv function %tmp.149 :toNumber;
+        %tmp.151 = invoke %tmp.149 %tmp.150();
+        %tmp.152 = lgetv %i.1;
+        symbol [ i %tmp.152 96 26 27 ];
+        aputv %tmp.140 %tmp.152 %tmp.151;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 98 12 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_98_12_104_12_if_stmt:
+        %tmp.153 = lgetv %i.1;
+        symbol [ i %tmp.153 98 17 18 ];
+        %tmp.154 = 5;
+        %tmp.155 = mod %tmp.153 %tmp.154;
+        %tmp.156 = 0;
+        %tmp.157 = eq %tmp.155 %tmp.156;
+        bf %tmp.157 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_98_12_104_12_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_98_12_104_12_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_98_30_104_12_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 99 16 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_98_30_104_12_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_98_30_104_12_stop" ]
+        %idx.7 = local;
+        symbol [ idx %idx.7 99 20 23 ];
+        %tmp.158 = lgetv %i.1;
+        symbol [ i %tmp.158 99 26 27 ];
+        %tmp.159 = 5;
+        %tmp.160 = div %tmp.158 %tmp.159;
+        lputv %idx.7 %tmp.160;
+        symbol [ idx %idx.7 99 20 23 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 100 16 ]
+        symbol [ fiveDotX %tmp.161 100 16 24 ];
+        %tmp.161 = getv self :fiveDotX;
+        symbol [ Math %tmp.162 100 32 36 ];
+        %tmp.162 = getm $.Toybox.Math;
+        symbol [ round %tmp.163 100 37 42 ];
+        %tmp.163 = getv function %tmp.162 :round;
+        symbol [ _cx %tmp.165 100 43 46 ];
+        %tmp.165 = getv ? :_cx;
+        %tmp.166 = lgetv %cosA.3;
+        symbol [ cosA %tmp.166 100 50 54 ];
+        symbol [ _rFiveDot %tmp.168 100 57 66 ];
+        %tmp.168 = getv ? :_rFiveDot;
+        %tmp.169 = mul %tmp.166 %tmp.168;
+        %tmp.170 = add %tmp.165 %tmp.169;
+        %tmp.171 = invoke %tmp.162 %tmp.163(%tmp.170);
+        symbol [ toNumber %tmp.172 100 69 77 ];
+        %tmp.172 = getv function %tmp.171 :toNumber;
+        %tmp.173 = invoke %tmp.171 %tmp.172();
+        %tmp.174 = lgetv %idx.7;
+        symbol [ idx %tmp.174 100 25 28 ];
+        aputv %tmp.161 %tmp.174 %tmp.173;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 101 16 ]
+        symbol [ fiveDotY %tmp.175 101 16 24 ];
+        %tmp.175 = getv self :fiveDotY;
+        symbol [ Math %tmp.176 101 32 36 ];
+        %tmp.176 = getm $.Toybox.Math;
+        symbol [ round %tmp.177 101 37 42 ];
+        %tmp.177 = getv function %tmp.176 :round;
+        symbol [ _cy %tmp.179 101 43 46 ];
+        %tmp.179 = getv ? :_cy;
+        %tmp.180 = lgetv %sinA.4;
+        symbol [ sinA %tmp.180 101 50 54 ];
+        symbol [ _rFiveDot %tmp.182 101 57 66 ];
+        %tmp.182 = getv ? :_rFiveDot;
+        %tmp.183 = mul %tmp.180 %tmp.182;
+        %tmp.184 = add %tmp.179 %tmp.183;
+        %tmp.185 = invoke %tmp.176 %tmp.177(%tmp.184);
+        symbol [ toNumber %tmp.186 101 69 77 ];
+        %tmp.186 = getv function %tmp.185 :toNumber;
+        %tmp.187 = invoke %tmp.185 %tmp.186();
+        %tmp.188 = lgetv %idx.7;
+        symbol [ idx %tmp.188 101 25 28 ];
+        aputv %tmp.175 %tmp.188 %tmp.187;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 102 16 ]
+        symbol [ fiveNumX %tmp.189 102 16 24 ];
+        %tmp.189 = getv self :fiveNumX;
+        symbol [ Math %tmp.190 102 32 36 ];
+        %tmp.190 = getm $.Toybox.Math;
+        symbol [ round %tmp.191 102 37 42 ];
+        %tmp.191 = getv function %tmp.190 :round;
+        symbol [ _cx %tmp.193 102 43 46 ];
+        %tmp.193 = getv ? :_cx;
+        %tmp.194 = lgetv %cosA.3;
+        symbol [ cosA %tmp.194 102 50 54 ];
+        symbol [ _rFiveNum %tmp.196 102 57 66 ];
+        %tmp.196 = getv ? :_rFiveNum;
+        %tmp.197 = mul %tmp.194 %tmp.196;
+        %tmp.198 = add %tmp.193 %tmp.197;
+        %tmp.199 = invoke %tmp.190 %tmp.191(%tmp.198);
+        symbol [ toNumber %tmp.200 102 69 77 ];
+        %tmp.200 = getv function %tmp.199 :toNumber;
+        %tmp.201 = invoke %tmp.199 %tmp.200();
+        %tmp.202 = lgetv %idx.7;
+        symbol [ idx %tmp.202 102 25 28 ];
+        aputv %tmp.189 %tmp.202 %tmp.201;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 103 16 ]
+        symbol [ fiveNumY %tmp.203 103 16 24 ];
+        %tmp.203 = getv self :fiveNumY;
+        symbol [ Math %tmp.204 103 32 36 ];
+        %tmp.204 = getm $.Toybox.Math;
+        symbol [ round %tmp.205 103 37 42 ];
+        %tmp.205 = getv function %tmp.204 :round;
+        symbol [ _cy %tmp.207 103 43 46 ];
+        %tmp.207 = getv ? :_cy;
+        %tmp.208 = lgetv %sinA.4;
+        symbol [ sinA %tmp.208 103 50 54 ];
+        symbol [ _rFiveNum %tmp.210 103 57 66 ];
+        %tmp.210 = getv ? :_rFiveNum;
+        %tmp.211 = mul %tmp.208 %tmp.210;
+        %tmp.212 = add %tmp.207 %tmp.211;
+        %tmp.213 = invoke %tmp.204 %tmp.205(%tmp.212);
+        symbol [ toNumber %tmp.214 103 69 77 ];
+        %tmp.214 = getv function %tmp.213 :toNumber;
+        %tmp.215 = invoke %tmp.213 %tmp.214();
+        %tmp.216 = lgetv %idx.7;
+        symbol [ idx %tmp.216 103 25 28 ];
+        aputv %tmp.203 %tmp.216 %tmp.215;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_98_30_104_12_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_98_12_104_12_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_98_12_104_12_if_end:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_45_105_8_stop:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_8_105_8_for_incr:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 76 ]
+        %tmp.219 = lgetv %i.1;
+        symbol [ i %tmp.219 76 40 41 ];
+        %tmp.220 = add %tmp.219 1;
+        lputv %i.1 %tmp.220;
+        symbol [ i %i.1 76 40 41 ];
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_8_105_8_for_test;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_76_8_105_8_for_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 108 8 ]
+        %tmp.222 = 36;
+        %tmp.221 = newa %tmp.222;
+        symbol [ hourTrackX ? 108 8 18 ];
+        putv self :hourTrackX %tmp.221;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 109 8 ]
+        %tmp.224 = 36;
+        %tmp.223 = newa %tmp.224;
+        symbol [ hourTrackY ? 109 8 18 ];
+        putv self :hourTrackY %tmp.223;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 110 8 ]
+        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_8_114_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_8_114_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_8_114_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_8_114_8_for_init:
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_8_114_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_8_114_8_for_end" ]
+        %h.8 = local;
+        symbol [ h %h.8 110 17 18 ];
+        %tmp.225 = 0;
+        lputv %h.8 %tmp.225;
+        symbol [ h %h.8 110 17 18 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_8_114_8_for_test:
+        %tmp.226 = lgetv %h.8;
+        symbol [ h %tmp.226 110 24 25 ];
+        %tmp.227 = 36;
+        %tmp.228 = lt %tmp.226 %tmp.227;
+        bf %tmp.228 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_8_114_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_8_114_8_for_begin:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_37_114_8_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 111 12 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_37_114_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_37_114_8_stop" ]
+        %hRad.9 = local;
+        symbol [ hRad %hRad.9 111 16 20 ];
+        %tmp.229 = lgetv %h.8;
+        symbol [ h %tmp.229 111 24 25 ];
+        symbol [ Math %tmp.230 111 28 32 ];
+        %tmp.230 = getm $.Toybox.Math;
+        symbol [ PI %tmp.231 111 33 35 ];
+        %tmp.231 = getv %tmp.230 :PI;
+        %tmp.232 = mul %tmp.229 %tmp.231;
+        %tmp.233 = 18.0;
+        %tmp.234 = div %tmp.232 %tmp.233;
+        symbol [ Math %tmp.235 111 47 51 ];
+        %tmp.235 = getm $.Toybox.Math;
+        symbol [ PI %tmp.236 111 52 54 ];
+        %tmp.236 = getv %tmp.235 :PI;
+        %tmp.237 = 2.0;
+        %tmp.238 = div %tmp.236 %tmp.237;
+        %tmp.239 = sub %tmp.234 %tmp.238;
+        lputv %hRad.9 %tmp.239;
+        symbol [ hRad %hRad.9 111 16 20 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 112 12 ]
+        symbol [ hourTrackX %tmp.240 112 12 22 ];
+        %tmp.240 = getv self :hourTrackX;
+        symbol [ Math %tmp.241 112 28 32 ];
+        %tmp.241 = getm $.Toybox.Math;
+        symbol [ round %tmp.242 112 33 38 ];
+        %tmp.242 = getv function %tmp.241 :round;
+        symbol [ _cx %tmp.244 112 39 42 ];
+        %tmp.244 = getv ? :_cx;
+        symbol [ Math %tmp.245 112 46 50 ];
+        %tmp.245 = getm $.Toybox.Math;
+        symbol [ cos %tmp.246 112 51 54 ];
+        %tmp.246 = getv function %tmp.245 :cos;
+        %tmp.247 = lgetv %hRad.9;
+        symbol [ hRad %tmp.247 112 55 59 ];
+        %tmp.248 = invoke %tmp.245 %tmp.246(%tmp.247);
+        symbol [ _rHourOrbit %tmp.250 112 63 74 ];
+        %tmp.250 = getv ? :_rHourOrbit;
+        %tmp.251 = mul %tmp.248 %tmp.250;
+        %tmp.252 = add %tmp.244 %tmp.251;
+        %tmp.253 = invoke %tmp.241 %tmp.242(%tmp.252);
+        symbol [ toNumber %tmp.254 112 77 85 ];
+        %tmp.254 = getv function %tmp.253 :toNumber;
+        %tmp.255 = invoke %tmp.253 %tmp.254();
+        %tmp.256 = lgetv %h.8;
+        symbol [ h %tmp.256 112 23 24 ];
+        aputv %tmp.240 %tmp.256 %tmp.255;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 113 12 ]
+        symbol [ hourTrackY %tmp.257 113 12 22 ];
+        %tmp.257 = getv self :hourTrackY;
+        symbol [ Math %tmp.258 113 28 32 ];
+        %tmp.258 = getm $.Toybox.Math;
+        symbol [ round %tmp.259 113 33 38 ];
+        %tmp.259 = getv function %tmp.258 :round;
+        symbol [ _cy %tmp.261 113 39 42 ];
+        %tmp.261 = getv ? :_cy;
+        symbol [ Math %tmp.262 113 46 50 ];
+        %tmp.262 = getm $.Toybox.Math;
+        symbol [ sin %tmp.263 113 51 54 ];
+        %tmp.263 = getv function %tmp.262 :sin;
+        %tmp.264 = lgetv %hRad.9;
+        symbol [ hRad %tmp.264 113 55 59 ];
+        %tmp.265 = invoke %tmp.262 %tmp.263(%tmp.264);
+        symbol [ _rHourOrbit %tmp.267 113 63 74 ];
+        %tmp.267 = getv ? :_rHourOrbit;
+        %tmp.268 = mul %tmp.265 %tmp.267;
+        %tmp.269 = add %tmp.261 %tmp.268;
+        %tmp.270 = invoke %tmp.258 %tmp.259(%tmp.269);
+        symbol [ toNumber %tmp.271 113 77 85 ];
+        %tmp.271 = getv function %tmp.270 :toNumber;
+        %tmp.272 = invoke %tmp.270 %tmp.271();
+        %tmp.273 = lgetv %h.8;
+        symbol [ h %tmp.273 113 23 24 ];
+        aputv %tmp.257 %tmp.273 %tmp.272;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_37_114_8_stop:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_8_114_8_for_incr:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 110 ]
+        %tmp.276 = lgetv %h.8;
+        symbol [ h %tmp.276 110 32 33 ];
+        %tmp.277 = add %tmp.276 1;
+        lputv %h.8 %tmp.277;
+        symbol [ h %h.8 110 32 33 ];
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_8_114_8_for_test;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_110_8_114_8_for_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 117 8 ]
+        %tmp.279 = 60;
+        %tmp.278 = newa %tmp.279;
+        symbol [ minTrackX ? 117 8 17 ];
+        putv self :minTrackX %tmp.278;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 118 8 ]
+        %tmp.281 = 60;
+        %tmp.280 = newa %tmp.281;
+        symbol [ minTrackY ? 118 8 17 ];
+        putv self :minTrackY %tmp.280;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 119 8 ]
+        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_8_123_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_8_123_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_8_123_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_8_123_8_for_init:
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_8_123_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_8_123_8_for_end" ]
+        %m.10 = local;
+        symbol [ m %m.10 119 17 18 ];
+        %tmp.282 = 0;
+        lputv %m.10 %tmp.282;
+        symbol [ m %m.10 119 17 18 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_8_123_8_for_test:
+        %tmp.283 = lgetv %m.10;
+        symbol [ m %tmp.283 119 24 25 ];
+        %tmp.284 = 60;
+        %tmp.285 = lt %tmp.283 %tmp.284;
+        bf %tmp.285 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_8_123_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_8_123_8_for_begin:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_37_123_8_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 120 12 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_37_123_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_37_123_8_stop" ]
+        %mRad.11 = local;
+        symbol [ mRad %mRad.11 120 16 20 ];
+        %tmp.286 = lgetv %m.10;
+        symbol [ m %tmp.286 120 24 25 ];
+        symbol [ Math %tmp.287 120 28 32 ];
+        %tmp.287 = getm $.Toybox.Math;
+        symbol [ PI %tmp.288 120 33 35 ];
+        %tmp.288 = getv %tmp.287 :PI;
+        %tmp.289 = mul %tmp.286 %tmp.288;
+        %tmp.290 = 30.0;
+        %tmp.291 = div %tmp.289 %tmp.290;
+        symbol [ Math %tmp.292 120 47 51 ];
         %tmp.292 = getm $.Toybox.Math;
-        symbol [ sin %tmp.293 97 49 52 ];
-        %tmp.293 = getv function %tmp.292 :sin;
-        %tmp.294 = lgetv %mRad.11;
-        symbol [ mRad %tmp.294 97 53 57 ];
-        %tmp.295 = invoke %tmp.292 %tmp.293(%tmp.294);
-        %tmp.296 = lgetv %rMinOrbit;
-        symbol [ rMinOrbit %tmp.296 97 61 70 ];
-        %tmp.297 = mul %tmp.295 %tmp.296;
-        %tmp.298 = add %tmp.291 %tmp.297;
-        %tmp.299 = invoke %tmp.289 %tmp.290(%tmp.298);
-        symbol [ toNumber %tmp.300 97 73 81 ];
-        %tmp.300 = getv function %tmp.299 :toNumber;
-        %tmp.301 = invoke %tmp.299 %tmp.300();
-        %tmp.302 = lgetv %m.10;
-        symbol [ m %tmp.302 97 22 23 ];
-        aputv %tmp.288 %tmp.302 %tmp.301;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_37_98_8_stop:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_8_98_8_for_incr:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 94 ]
-        %tmp.305 = lgetv %m.10;
-        symbol [ m %tmp.305 94 32 33 ];
-        %tmp.306 = add %tmp.305 1;
-        lputv %m.10 %tmp.306;
-        symbol [ m %m.10 94 32 33 ];
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_8_98_8_for_test;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_94_8_98_8_for_end:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_35_150_99_4_stop:
+        symbol [ PI %tmp.293 120 52 54 ];
+        %tmp.293 = getv %tmp.292 :PI;
+        %tmp.294 = 2.0;
+        %tmp.295 = div %tmp.293 %tmp.294;
+        %tmp.296 = sub %tmp.291 %tmp.295;
+        lputv %mRad.11 %tmp.296;
+        symbol [ mRad %mRad.11 120 16 20 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 121 12 ]
+        symbol [ minTrackX %tmp.297 121 12 21 ];
+        %tmp.297 = getv self :minTrackX;
+        symbol [ Math %tmp.298 121 27 31 ];
+        %tmp.298 = getm $.Toybox.Math;
+        symbol [ round %tmp.299 121 32 37 ];
+        %tmp.299 = getv function %tmp.298 :round;
+        symbol [ _cx %tmp.301 121 38 41 ];
+        %tmp.301 = getv ? :_cx;
+        symbol [ Math %tmp.302 121 45 49 ];
+        %tmp.302 = getm $.Toybox.Math;
+        symbol [ cos %tmp.303 121 50 53 ];
+        %tmp.303 = getv function %tmp.302 :cos;
+        %tmp.304 = lgetv %mRad.11;
+        symbol [ mRad %tmp.304 121 54 58 ];
+        %tmp.305 = invoke %tmp.302 %tmp.303(%tmp.304);
+        symbol [ _rMinOrbit %tmp.307 121 62 72 ];
+        %tmp.307 = getv ? :_rMinOrbit;
+        %tmp.308 = mul %tmp.305 %tmp.307;
+        %tmp.309 = add %tmp.301 %tmp.308;
+        %tmp.310 = invoke %tmp.298 %tmp.299(%tmp.309);
+        symbol [ toNumber %tmp.311 121 75 83 ];
+        %tmp.311 = getv function %tmp.310 :toNumber;
+        %tmp.312 = invoke %tmp.310 %tmp.311();
+        %tmp.313 = lgetv %m.10;
+        symbol [ m %tmp.313 121 22 23 ];
+        aputv %tmp.297 %tmp.313 %tmp.312;
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 122 12 ]
+        symbol [ minTrackY %tmp.314 122 12 21 ];
+        %tmp.314 = getv self :minTrackY;
+        symbol [ Math %tmp.315 122 27 31 ];
+        %tmp.315 = getm $.Toybox.Math;
+        symbol [ round %tmp.316 122 32 37 ];
+        %tmp.316 = getv function %tmp.315 :round;
+        symbol [ _cy %tmp.318 122 38 41 ];
+        %tmp.318 = getv ? :_cy;
+        symbol [ Math %tmp.319 122 45 49 ];
+        %tmp.319 = getm $.Toybox.Math;
+        symbol [ sin %tmp.320 122 50 53 ];
+        %tmp.320 = getv function %tmp.319 :sin;
+        %tmp.321 = lgetv %mRad.11;
+        symbol [ mRad %tmp.321 122 54 58 ];
+        %tmp.322 = invoke %tmp.319 %tmp.320(%tmp.321);
+        symbol [ _rMinOrbit %tmp.324 122 62 72 ];
+        %tmp.324 = getv ? :_rMinOrbit;
+        %tmp.325 = mul %tmp.322 %tmp.324;
+        %tmp.326 = add %tmp.318 %tmp.325;
+        %tmp.327 = invoke %tmp.315 %tmp.316(%tmp.326);
+        symbol [ toNumber %tmp.328 122 75 83 ];
+        %tmp.328 = getv function %tmp.327 :toNumber;
+        %tmp.329 = invoke %tmp.327 %tmp.328();
+        %tmp.330 = lgetv %m.10;
+        symbol [ m %tmp.330 122 22 23 ];
+        aputv %tmp.314 %tmp.330 %tmp.329;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_37_123_8_stop:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_8_123_8_for_incr:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 119 ]
+        %tmp.333 = lgetv %m.10;
+        symbol [ m %tmp.333 119 32 33 ];
+        %tmp.334 = add %tmp.333 1;
+        lputv %m.10 %tmp.334;
+        symbol [ m %m.10 119 32 33 ];
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_8_123_8_for_test;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_119_8_123_8_for_end:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_63_23_124_4_stop:
     }
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 101; @symbol_functiondef = [pointOnOrbit,101,13,25]; @symbol_param<0> = [radius,101,26,32]; @symbol_param<1> = [angleRad,101,34,42]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 126; @symbol_functiondef = [pointOnOrbit,126,13,25]; @symbol_param<0> = [radius,126,26,32]; @symbol_param<1> = [angleRad,126,34,42]; ]
     function pointOnOrbit(radius, angleRad) {
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_101_44_106_4_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 102 8 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_126_44_131_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 127 8 ]
         %tmp.1 = newa 2;
-        symbol [ Math %tmp.2 103 12 16 ];
+        symbol [ Math %tmp.2 128 12 16 ];
         %tmp.2 = getm $.Toybox.Math;
-        symbol [ round %tmp.3 103 17 22 ];
+        symbol [ round %tmp.3 128 17 22 ];
         %tmp.3 = getv function %tmp.2 :round;
-        symbol [ _cx %tmp.5 103 23 26 ];
+        symbol [ _cx %tmp.5 128 23 26 ];
         %tmp.5 = getv ? :_cx;
-        symbol [ Math %tmp.6 103 30 34 ];
+        symbol [ Math %tmp.6 128 30 34 ];
         %tmp.6 = getm $.Toybox.Math;
-        symbol [ cos %tmp.7 103 35 38 ];
+        symbol [ cos %tmp.7 128 35 38 ];
         %tmp.7 = getv function %tmp.6 :cos;
         %tmp.8 = lgetv %angleRad;
-        symbol [ angleRad %tmp.8 103 39 47 ];
+        symbol [ angleRad %tmp.8 128 39 47 ];
         %tmp.9 = invoke %tmp.6 %tmp.7(%tmp.8);
         %tmp.10 = lgetv %radius;
-        symbol [ radius %tmp.10 103 51 57 ];
+        symbol [ radius %tmp.10 128 51 57 ];
         %tmp.11 = mul %tmp.9 %tmp.10;
         %tmp.12 = add %tmp.5 %tmp.11;
         %tmp.13 = invoke %tmp.2 %tmp.3(%tmp.12);
-        symbol [ toNumber %tmp.14 103 60 68 ];
+        symbol [ toNumber %tmp.14 128 60 68 ];
         %tmp.14 = getv function %tmp.13 :toNumber;
         %tmp.15 = invoke %tmp.13 %tmp.14();
         %tmp.16 = dup %tmp.1;
         %tmp.17 = aputv %tmp.16 0 %tmp.15;
-        symbol [ Math %tmp.18 104 12 16 ];
+        symbol [ Math %tmp.18 129 12 16 ];
         %tmp.18 = getm $.Toybox.Math;
-        symbol [ round %tmp.19 104 17 22 ];
+        symbol [ round %tmp.19 129 17 22 ];
         %tmp.19 = getv function %tmp.18 :round;
-        symbol [ _cy %tmp.21 104 23 26 ];
+        symbol [ _cy %tmp.21 129 23 26 ];
         %tmp.21 = getv ? :_cy;
-        symbol [ Math %tmp.22 104 30 34 ];
+        symbol [ Math %tmp.22 129 30 34 ];
         %tmp.22 = getm $.Toybox.Math;
-        symbol [ sin %tmp.23 104 35 38 ];
+        symbol [ sin %tmp.23 129 35 38 ];
         %tmp.23 = getv function %tmp.22 :sin;
         %tmp.24 = lgetv %angleRad;
-        symbol [ angleRad %tmp.24 104 39 47 ];
+        symbol [ angleRad %tmp.24 129 39 47 ];
         %tmp.25 = invoke %tmp.22 %tmp.23(%tmp.24);
         %tmp.26 = lgetv %radius;
-        symbol [ radius %tmp.26 104 51 57 ];
+        symbol [ radius %tmp.26 129 51 57 ];
         %tmp.27 = mul %tmp.25 %tmp.26;
         %tmp.28 = add %tmp.21 %tmp.27;
         %tmp.29 = invoke %tmp.18 %tmp.19(%tmp.28);
-        symbol [ toNumber %tmp.30 104 60 68 ];
+        symbol [ toNumber %tmp.30 129 60 68 ];
         %tmp.30 = getv function %tmp.29 :toNumber;
         %tmp.31 = invoke %tmp.29 %tmp.30();
         %tmp.32 = dup %tmp.17;
         %tmp.33 = aputv %tmp.32 1 %tmp.31;
         ret %tmp.33;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_101_44_106_4_stop:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_126_44_131_4_stop:
     }
 }
 [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 1; ]

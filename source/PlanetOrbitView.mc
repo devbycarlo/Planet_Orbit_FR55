@@ -45,7 +45,7 @@ class PlanetOrbitView extends BaseFaceView {
     var _fiveLabels = ["60", "5", "10", "15", "20", "25", "30", "35", "40", "45", "50", "55"];
 
     // Active settings
-    var _theme           = 0;
+    var _theme           = 1;
     var _chapterStyle    = 0;
     var _showOrbitTracks = false;
     var _secondsMode     = 0;

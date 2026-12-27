@@ -63,6 +63,9 @@
           <button id="btnAA" type="button" class="px-2 py-1 rounded border border-[var(--card-border)] bg-transparent text-[var(--foreground)] font-mono" title="Toggle crisp pixel vs smoothed rendering">AA</button>
           <button id="btnSave" type="button" class="px-2 py-1 rounded border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold" title="Save config to Firebase">Save</button>
         </div>
+        <div class="flex items-center gap-1.5">
+          <button id="btnExport" type="button" class="px-2 py-1 rounded border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold w-full text-left" title="Export build-config.json">Export PRG Config</button>
+        </div>
         <label class="flex flex-col gap-1 text-[var(--muted-foreground)]">
           <div class="flex justify-between">
             <span>Scrub Time</span>
@@ -404,6 +407,7 @@
       draw();
     };
     document.getElementById('btnSave').onclick = () => saveState(true);
+    document.getElementById('btnExport').onclick = () => exportBuildConfig();
 
     const __draw = draw;
     const firebaseConfig = {
@@ -448,6 +452,43 @@
         .catch(() => {
           if (showMsg) alert('Save failed');
         });
+    }
+
+    function exportBuildConfig() {
+      const config = {
+        project: "Planet Orbit",
+        device: "fr55",
+        manifest: "manifest.xml",
+        jungle: "monkey.jungle",
+        output: "bin/PlanetOrbitFace.prg",
+        command: "monkeyc -f monkey.jungle -o bin/PlanetOrbitFace.prg -d fr55 -y developer_key.der -w",
+        developerKey: "developer_key.der",
+        settings: {
+          theme: state.themeIdx === 1 ? "Dark" : "Light",
+          ringStyle: CHAPTER_LABELS[state.chapterStyle],
+          dataOverlay: OVERLAY_LABELS[state.dataOverlay],
+          showOrbitTracks: state.showTracks,
+          secondsMode: state.secondsMode === 1 ? "On" : "Off",
+          liveClock: state.live,
+          smoothRendering: state.antiAlias
+        },
+        simulator: {
+          command: "monkeydo bin/PlanetOrbitFace.prg fr55"
+        }
+      };
+      const blob = new Blob([JSON.stringify(config, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = "build-config.json";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      const btn = document.getElementById('btnExport');
+      const oldText = btn.textContent;
+      btn.textContent = 'Exported!';
+      setTimeout(() => { btn.textContent = oldText; }, 1600);
     }
     draw = function () { __draw(); saveState(false); };
 

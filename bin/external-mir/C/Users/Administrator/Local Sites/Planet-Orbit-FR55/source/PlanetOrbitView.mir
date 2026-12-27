@@ -135,7 +135,7 @@ class PlanetOrbitView extends BaseFaceView {
     [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc"; @line = 45; @position = 8; @symbol_vardef = [_fiveLabels,45,8,19]; ]
     var _fiveLabels;
     [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc"; @line = 48; @position = 8; @symbol_vardef = [_theme,48,8,14]; ]
-    var _theme = 0;
+    var _theme = 1;
     [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc"; @line = 49; @position = 8; @symbol_vardef = [_chapterStyle,49,8,21]; ]
     var _chapterStyle = 0;
     [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc"; @line = 50; @position = 8; @symbol_vardef = [_showOrbitTracks,50,8,24]; ]
