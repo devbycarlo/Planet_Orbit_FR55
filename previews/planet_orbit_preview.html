@@ -195,10 +195,13 @@
       // 2. 60-tick outer chapter ring
       ctx.strokeStyle = t.tick;
       const useConcept = (state.chapterStyle === 3);
+      if (true) {
       for (let i = 0; i < 60; i++) {
         const rad = (i * Math.PI / 30) - Math.PI / 2;
         const isCard = (i % 15 === 0);
         const isMaj = (i % 5 === 0);
+        if (state.chapterStyle === 0 && isCard) continue;
+        if (state.chapterStyle === 0 && !isMaj) continue;
         if (state.chapterStyle === 1 && isCard) continue;
 
         const rOut = useConcept
@@ -219,6 +222,7 @@
           );
         }
       }
+      }
 
       if (useConcept) {
         for (let n = 0; n < 12; n++) {
@@ -234,11 +238,18 @@
           const ny = Math.round(CY + Math.sin(rad) * R_FIVE_NUM);
           drawCenteredText(FIVE_LABELS[n], nx, ny - 2, 1, 1, t.tick);
         });
+      } else if (state.chapterStyle === 0) {
+        [0, 3, 6, 9].forEach((n, idx) => {
+          const rad = (n * 5 * Math.PI / 30) - Math.PI / 2;
+          const nx = Math.round(CX + Math.cos(rad) * R_FIVE_NUM);
+          const ny = Math.round(CY + Math.sin(rad) * R_FIVE_NUM);
+          drawCenteredText(['12', '3', '6', '9'][idx], nx, ny - 2, 2, 1, t.tick);
+        });
       }
 
       // 3. Inner dial disc
       fillCircle(CX, CY, R_DIAL, t.dialBg);
-      if (t.rimRing) {
+      if (t.rimRing && state.chapterStyle !== 0) {
         ctx.strokeStyle = t.tick;
         ctx.lineWidth = 1;
         ctx.beginPath();
