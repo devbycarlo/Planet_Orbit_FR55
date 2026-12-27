@@ -2,7 +2,7 @@
   "settings" : [ {
     "key" : "Theme",
     "valueType" : "number",
-    "defaultValue" : 0,
+    "defaultValue" : 1,
     "configTitle" : "ThemeTitle",
     "configPrompt" : null,
     "configType" : "list",
@@ -23,7 +23,7 @@
   }, {
     "key" : "ChapterStyle",
     "valueType" : "number",
-    "defaultValue" : 3,
+    "defaultValue" : 0,
     "configTitle" : "ChapterStyleTitle",
     "configPrompt" : null,
     "configType" : "list",

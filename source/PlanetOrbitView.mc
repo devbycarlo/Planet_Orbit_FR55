@@ -46,7 +46,7 @@ class PlanetOrbitView extends BaseFaceView {
 
     // Active settings
     var _theme           = 0;
-    var _chapterStyle    = 3;
+    var _chapterStyle    = 0;
     var _showOrbitTracks = false;
     var _secondsMode     = 0;
     var _dataOverlay     = 0;
@@ -85,12 +85,12 @@ class PlanetOrbitView extends BaseFaceView {
     }
 
     function reloadSettings() {
-        _theme           = readNumberProp("Theme", 0);
-        _chapterStyle    = readNumberProp("ChapterStyle", 3);
-        _showOrbitTracks = readBoolProp("ShowOrbitTracks", false);
-        _secondsMode     = readNumberProp("SecondsMode", 0);
-        _dataOverlay     = readNumberProp("DataOverlay", 0);
-        _sleepBlackout   = readBoolProp("SleepBlackout", false);
+        _theme           = readNumberProp("Theme", 1);
+        _chapterStyle    = 0;
+        _showOrbitTracks = false;
+        _secondsMode     = 0;
+        _dataOverlay     = 0;
+        _sleepBlackout   = false;
         applyTheme(_theme);
         invalidateCache();
     }
@@ -297,7 +297,7 @@ class PlanetOrbitView extends BaseFaceView {
         }
         dc.setColor(_minColor, Graphics.COLOR_TRANSPARENT);
         for (var m = 0; m < 60; m++) {
-            dc.drawPoint(_geo.minTrackX[m], _geo.minTrackY[m]);
+            dc.drawPoint(_geo.minTrackX[m].toNumber(), _geo.minTrackY[m].toNumber());
         }
     }
 

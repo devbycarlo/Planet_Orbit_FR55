@@ -401,7 +401,6 @@
       draw();
     };
 
-    try { const saved = JSON.parse(localStorage.getItem('planet_orbit_state') || 'null'); if (saved) Object.assign(state, saved); } catch (e) {}
     const __draw = draw;
     draw = function () { __draw(); try { localStorage.setItem('planet_orbit_state', JSON.stringify(state)); } catch (e) {} };
     draw();

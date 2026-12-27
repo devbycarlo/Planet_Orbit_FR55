@@ -47,7 +47,7 @@ class OrbitGeometry {
         _cy = cy;
         _rDial = rDial;
         _rMinorOut = rMinorOut;
-        _rMajorOut = _rMajorOut;
+        _rMajorOut = rMajorOut;
         _rCardOut = rCardOut;
         _rConceptMinorOut = rConceptMinorOut;
         _rConceptMajorOut = rConceptMajorOut;

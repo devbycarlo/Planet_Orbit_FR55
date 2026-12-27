@@ -87,30 +87,30 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_45_
         symbol [ _rMinorOut ? 49 8 18 ];
         putv self :_rMinorOut %tmp.4;
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 50 8 ]
-        symbol [ _rMajorOut %tmp.6 50 21 31 ];
-        %tmp.6 = getv ? :_rMajorOut;
+        %tmp.5 = lgetv %rMajorOut;
+        symbol [ rMajorOut %tmp.5 50 21 30 ];
         symbol [ _rMajorOut ? 50 8 18 ];
-        putv self :_rMajorOut %tmp.6;
+        putv self :_rMajorOut %tmp.5;
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 51 8 ]
-        %tmp.7 = lgetv %rCardOut;
-        symbol [ rCardOut %tmp.7 51 20 28 ];
+        %tmp.6 = lgetv %rCardOut;
+        symbol [ rCardOut %tmp.6 51 20 28 ];
         symbol [ _rCardOut ? 51 8 17 ];
-        putv self :_rCardOut %tmp.7;
+        putv self :_rCardOut %tmp.6;
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 52 8 ]
-        %tmp.8 = lgetv %rConceptMinorOut;
-        symbol [ rConceptMinorOut %tmp.8 52 28 44 ];
+        %tmp.7 = lgetv %rConceptMinorOut;
+        symbol [ rConceptMinorOut %tmp.7 52 28 44 ];
         symbol [ _rConceptMinorOut ? 52 8 25 ];
-        putv self :_rConceptMinorOut %tmp.8;
+        putv self :_rConceptMinorOut %tmp.7;
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 53 8 ]
-        %tmp.9 = lgetv %rConceptMajorOut;
-        symbol [ rConceptMajorOut %tmp.9 53 28 44 ];
+        %tmp.8 = lgetv %rConceptMajorOut;
+        symbol [ rConceptMajorOut %tmp.8 53 28 44 ];
         symbol [ _rConceptMajorOut ? 53 8 25 ];
-        putv self :_rConceptMajorOut %tmp.9;
+        putv self :_rConceptMajorOut %tmp.8;
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc" 54 8 ]
-        %tmp.10 = lgetv %rFiveDot;
-        symbol [ rFiveDot %tmp.10 54 20 28 ];
+        %tmp.9 = lgetv %rFiveDot;
+        symbol [ rFiveDot %tmp.9 54 20 28 ];
         symbol [ _rFiveDot ? 54 8 17 ];
-        putv self :_rFiveDot %tmp.10;
+        putv self :_rFiveDot %tmp.9;
 C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_OrbitGeometry_mc_45_112_55_4_stop:
     }
     [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\OrbitGeometry.mc"; @line = 57; @symbol_functiondef = [initialize2,57,13,24]; @symbol_param<0> = [rFiveNum,57,25,33]; @symbol_param<1> = [rHourOrbit,57,35,45]; @symbol_param<2> = [rMinOrbit,57,47,56]; ]

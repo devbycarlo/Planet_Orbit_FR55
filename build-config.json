@@ -6,6 +6,15 @@
   "output": "bin/PlanetOrbitFace.prg",
   "command": "monkeyc -f monkey.jungle -o bin/PlanetOrbitFace.prg -d fr55 -y developer_key.der -w",
   "developerKey": "developer_key.der",
+  "settings": {
+    "theme": "Dark",
+    "ringStyle": "Ticks",
+    "dataOverlay": "Pure",
+    "showOrbitTracks": false,
+    "secondsMode": "Off",
+    "liveClock": true,
+    "smoothRendering": true
+  },
   "simulator": {
     "command": "monkeydo bin/PlanetOrbitFace.prg fr55"
   }
