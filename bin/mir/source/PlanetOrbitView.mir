@@ -586,7 +586,7 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_1
     }
     [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc"; @line = 145; @symbol_functiondef = [onUpdate,145,13,21]; @symbol_param<0> = [dc,145,22,24]; ]
     function onUpdate(dc) {
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_start:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_start:
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 146 8 ]
 C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_146_8_148_8_if_stmt:
         symbol [ _geo %tmp.2 146 12 16 ];
@@ -643,7 +643,7 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_1
         goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_151_8_155_8_if_end;
 C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_151_8_155_8_if_end:
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 157 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_stop" ]
         %clockTime.1 = local;
         symbol [ clockTime %clockTime.1 157 12 21 ];
         symbol [ System %tmp.21 157 24 30 ];
@@ -654,7 +654,7 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_1
         lputv %clockTime.1 %tmp.23;
         symbol [ clockTime %clockTime.1 157 12 21 ];
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 158 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_stop" ]
         %minuteKey.2 = local;
         symbol [ minuteKey %minuteKey.2 158 12 21 ];
         %tmp.24 = lgetv %clockTime.1;
@@ -818,7 +818,7 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_1
         goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_187_8_189_8_if_end;
 C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_187_8_189_8_if_end:
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 192 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_stop" ]
         %hourFrac.3 = local;
         symbol [ hourFrac %hourFrac.3 192 12 20 ];
         %tmp.97 = lgetv %clockTime.1;
@@ -837,7 +837,7 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_1
         lputv %hourFrac.3 %tmp.105;
         symbol [ hourFrac %hourFrac.3 192 12 20 ];
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 193 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_stop" ]
         %minFrac.4 = local;
         symbol [ minFrac %minFrac.4 193 12 19 ];
         %tmp.106 = lgetv %clockTime.1;
@@ -883,7 +883,7 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_1
         goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_194_8_197_8_if_end;
 C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_194_8_197_8_if_end:
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 199 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_stop" ]
         %hourAngle.5 = local;
         symbol [ hourAngle %hourAngle.5 199 12 21 ];
         %tmp.124 = lgetv %hourFrac.3;
@@ -907,7 +907,7 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_1
         lputv %hourAngle.5 %tmp.136;
         symbol [ hourAngle %hourAngle.5 199 12 21 ];
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 200 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_stop" ]
         %minAngle.6 = local;
         symbol [ minAngle %minAngle.6 200 12 20 ];
         %tmp.137 = lgetv %minFrac.4;
@@ -931,7 +931,7 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_1
         lputv %minAngle.6 %tmp.149;
         symbol [ minAngle %minAngle.6 200 12 20 ];
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 202 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_stop" ]
         %hourPt.7 = local;
         symbol [ hourPt %hourPt.7 202 12 18 ];
         symbol [ _geo %tmp.151 202 21 25 ];
@@ -946,7 +946,7 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_1
         lputv %hourPt.7 %tmp.156;
         symbol [ hourPt %hourPt.7 202 12 18 ];
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 203 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_stop" ]
         %minPt.8 = local;
         symbol [ minPt %minPt.8 203 12 17 ];
         symbol [ _geo %tmp.158 203 20 24 ];
@@ -961,7 +961,7 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_1
         lputv %minPt.8 %tmp.163;
         symbol [ minPt %minPt.8 203 12 17 ];
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 205 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_stop" ]
         %needHalo.9 = local;
         symbol [ needHalo %needHalo.9 205 12 20 ];
 C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_205_23_205_60_begin:
@@ -981,507 +981,521 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_2
         lputv %needHalo.9 %tmp.172;
         symbol [ needHalo %needHalo.9 205 12 20 ];
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 209 8 ]
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_209_8_212_8_if_stmt:
-        %tmp.173 = lgetv %needHalo.9;
-        symbol [ needHalo %tmp.173 209 12 20 ];
-        bf %tmp.173 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_209_8_212_8_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_209_8_212_8_if_true:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_209_22_212_8_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 210 12 ]
-        %tmp.174 = lgetv %dc;
-        symbol [ dc %tmp.174 210 12 14 ];
-        symbol [ setColor %tmp.175 210 15 23 ];
-        %tmp.175 = getv function %tmp.174 :setColor;
-        symbol [ _dialBg %tmp.177 210 24 31 ];
-        %tmp.177 = getv ? :_dialBg;
-        symbol [ _dialBg %tmp.179 210 33 40 ];
-        %tmp.179 = getv ? :_dialBg;
-        invoke %tmp.174 %tmp.175(%tmp.177, %tmp.179);
+        %tmp.173 = lgetv %dc;
+        symbol [ dc %tmp.173 209 8 10 ];
+        symbol [ setPenWidth %tmp.174 209 11 22 ];
+        %tmp.174 = getv function %tmp.173 :setPenWidth;
+        %tmp.175 = 3;
+        invoke %tmp.173 %tmp.174(%tmp.175);
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 210 8 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_210_8_213_8_if_stmt:
+        %tmp.176 = lgetv %needHalo.9;
+        symbol [ needHalo %tmp.176 210 12 20 ];
+        bf %tmp.176 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_210_8_213_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_210_8_213_8_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_210_22_213_8_start:
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 211 12 ]
-        %tmp.180 = lgetv %dc;
-        symbol [ dc %tmp.180 211 12 14 ];
-        symbol [ fillCircle %tmp.181 211 15 25 ];
-        %tmp.181 = getv function %tmp.180 :fillCircle;
-        symbol [ _cx %tmp.183 211 26 29 ];
-        %tmp.183 = getv ? :_cx;
-        symbol [ _cy %tmp.185 211 31 34 ];
-        %tmp.185 = getv ? :_cy;
-        symbol [ SUN_RADIUS %tmp.187 211 36 46 ];
-        %tmp.187 = getv ? :SUN_RADIUS;
-        %tmp.188 = 2;
-        %tmp.189 = add %tmp.187 %tmp.188;
-        invoke %tmp.180 %tmp.181(%tmp.183, %tmp.185, %tmp.189);
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_209_22_212_8_stop:
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_209_8_212_8_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_209_8_212_8_if_end:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 213 8 ]
-        %tmp.190 = lgetv %dc;
-        symbol [ dc %tmp.190 213 8 10 ];
-        symbol [ setColor %tmp.191 213 11 19 ];
-        %tmp.191 = getv function %tmp.190 :setColor;
-        symbol [ _sunColor %tmp.193 213 20 29 ];
-        %tmp.193 = getv ? :_sunColor;
-        symbol [ _sunColor %tmp.195 213 31 40 ];
-        %tmp.195 = getv ? :_sunColor;
-        invoke %tmp.190 %tmp.191(%tmp.193, %tmp.195);
+        %tmp.177 = lgetv %dc;
+        symbol [ dc %tmp.177 211 12 14 ];
+        symbol [ setColor %tmp.178 211 15 23 ];
+        %tmp.178 = getv function %tmp.177 :setColor;
+        symbol [ _dialBg %tmp.180 211 24 31 ];
+        %tmp.180 = getv ? :_dialBg;
+        symbol [ _dialBg %tmp.182 211 33 40 ];
+        %tmp.182 = getv ? :_dialBg;
+        invoke %tmp.177 %tmp.178(%tmp.180, %tmp.182);
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 212 12 ]
+        %tmp.183 = lgetv %dc;
+        symbol [ dc %tmp.183 212 12 14 ];
+        symbol [ drawCircle %tmp.184 212 15 25 ];
+        %tmp.184 = getv function %tmp.183 :drawCircle;
+        symbol [ _cx %tmp.186 212 26 29 ];
+        %tmp.186 = getv ? :_cx;
+        symbol [ _cy %tmp.188 212 31 34 ];
+        %tmp.188 = getv ? :_cy;
+        symbol [ SUN_RADIUS %tmp.190 212 36 46 ];
+        %tmp.190 = getv ? :SUN_RADIUS;
+        %tmp.191 = 2;
+        %tmp.192 = add %tmp.190 %tmp.191;
+        invoke %tmp.183 %tmp.184(%tmp.186, %tmp.188, %tmp.192);
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_210_22_213_8_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_210_8_213_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_210_8_213_8_if_end:
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 214 8 ]
-        %tmp.196 = lgetv %dc;
-        symbol [ dc %tmp.196 214 8 10 ];
-        symbol [ fillCircle %tmp.197 214 11 21 ];
-        %tmp.197 = getv function %tmp.196 :fillCircle;
-        symbol [ _cx %tmp.199 214 22 25 ];
-        %tmp.199 = getv ? :_cx;
-        symbol [ _cy %tmp.201 214 27 30 ];
-        %tmp.201 = getv ? :_cy;
-        symbol [ SUN_RADIUS %tmp.203 214 32 42 ];
-        %tmp.203 = getv ? :SUN_RADIUS;
-        invoke %tmp.196 %tmp.197(%tmp.199, %tmp.201, %tmp.203);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 217 8 ]
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_217_8_220_8_if_stmt:
-        %tmp.204 = lgetv %needHalo.9;
-        symbol [ needHalo %tmp.204 217 12 20 ];
-        bf %tmp.204 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_217_8_220_8_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_217_8_220_8_if_true:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_217_22_220_8_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 218 12 ]
-        %tmp.205 = lgetv %dc;
-        symbol [ dc %tmp.205 218 12 14 ];
-        symbol [ setColor %tmp.206 218 15 23 ];
-        %tmp.206 = getv function %tmp.205 :setColor;
-        symbol [ _dialBg %tmp.208 218 24 31 ];
-        %tmp.208 = getv ? :_dialBg;
-        symbol [ _dialBg %tmp.210 218 33 40 ];
-        %tmp.210 = getv ? :_dialBg;
-        invoke %tmp.205 %tmp.206(%tmp.208, %tmp.210);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 219 12 ]
+        %tmp.193 = lgetv %dc;
+        symbol [ dc %tmp.193 214 8 10 ];
+        symbol [ setColor %tmp.194 214 11 19 ];
+        %tmp.194 = getv function %tmp.193 :setColor;
+        symbol [ _sunColor %tmp.196 214 20 29 ];
+        %tmp.196 = getv ? :_sunColor;
+        symbol [ _sunColor %tmp.198 214 31 40 ];
+        %tmp.198 = getv ? :_sunColor;
+        invoke %tmp.193 %tmp.194(%tmp.196, %tmp.198);
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 215 8 ]
+        %tmp.199 = lgetv %dc;
+        symbol [ dc %tmp.199 215 8 10 ];
+        symbol [ drawCircle %tmp.200 215 11 21 ];
+        %tmp.200 = getv function %tmp.199 :drawCircle;
+        symbol [ _cx %tmp.202 215 22 25 ];
+        %tmp.202 = getv ? :_cx;
+        symbol [ _cy %tmp.204 215 27 30 ];
+        %tmp.204 = getv ? :_cy;
+        symbol [ SUN_RADIUS %tmp.206 215 32 42 ];
+        %tmp.206 = getv ? :SUN_RADIUS;
+        invoke %tmp.199 %tmp.200(%tmp.202, %tmp.204, %tmp.206);
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 216 8 ]
+        %tmp.207 = lgetv %dc;
+        symbol [ dc %tmp.207 216 8 10 ];
+        symbol [ setPenWidth %tmp.208 216 11 22 ];
+        %tmp.208 = getv function %tmp.207 :setPenWidth;
+        %tmp.209 = 1;
+        invoke %tmp.207 %tmp.208(%tmp.209);
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 219 8 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_219_8_222_8_if_stmt:
+        %tmp.210 = lgetv %needHalo.9;
+        symbol [ needHalo %tmp.210 219 12 20 ];
+        bf %tmp.210 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_219_8_222_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_219_8_222_8_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_219_22_222_8_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 220 12 ]
         %tmp.211 = lgetv %dc;
-        symbol [ dc %tmp.211 219 12 14 ];
-        symbol [ fillCircle %tmp.212 219 15 25 ];
-        %tmp.212 = getv function %tmp.211 :fillCircle;
-        %tmp.213 = lgetv %hourPt.7;
-        symbol [ hourPt %tmp.213 219 26 32 ];
-        %tmp.214 = 0;
-        %tmp.215 = agetv %tmp.213 %tmp.214;
-        %tmp.216 = lgetv %hourPt.7;
-        symbol [ hourPt %tmp.216 219 37 43 ];
-        %tmp.217 = 1;
-        %tmp.218 = agetv %tmp.216 %tmp.217;
-        symbol [ HOUR_RADIUS %tmp.220 219 48 59 ];
-        %tmp.220 = getv ? :HOUR_RADIUS;
-        %tmp.221 = 2;
-        %tmp.222 = add %tmp.220 %tmp.221;
-        invoke %tmp.211 %tmp.212(%tmp.215, %tmp.218, %tmp.222);
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_217_22_220_8_stop:
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_217_8_220_8_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_217_8_220_8_if_end:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 221 8 ]
-        %tmp.223 = lgetv %dc;
-        symbol [ dc %tmp.223 221 8 10 ];
-        symbol [ setColor %tmp.224 221 11 19 ];
-        %tmp.224 = getv function %tmp.223 :setColor;
-        symbol [ _hourColor %tmp.226 221 20 30 ];
-        %tmp.226 = getv ? :_hourColor;
-        symbol [ _hourColor %tmp.228 221 32 42 ];
-        %tmp.228 = getv ? :_hourColor;
-        invoke %tmp.223 %tmp.224(%tmp.226, %tmp.228);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 222 8 ]
+        symbol [ dc %tmp.211 220 12 14 ];
+        symbol [ setColor %tmp.212 220 15 23 ];
+        %tmp.212 = getv function %tmp.211 :setColor;
+        symbol [ _dialBg %tmp.214 220 24 31 ];
+        %tmp.214 = getv ? :_dialBg;
+        symbol [ _dialBg %tmp.216 220 33 40 ];
+        %tmp.216 = getv ? :_dialBg;
+        invoke %tmp.211 %tmp.212(%tmp.214, %tmp.216);
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 221 12 ]
+        %tmp.217 = lgetv %dc;
+        symbol [ dc %tmp.217 221 12 14 ];
+        symbol [ fillCircle %tmp.218 221 15 25 ];
+        %tmp.218 = getv function %tmp.217 :fillCircle;
+        %tmp.219 = lgetv %hourPt.7;
+        symbol [ hourPt %tmp.219 221 26 32 ];
+        %tmp.220 = 0;
+        %tmp.221 = agetv %tmp.219 %tmp.220;
+        %tmp.222 = lgetv %hourPt.7;
+        symbol [ hourPt %tmp.222 221 37 43 ];
+        %tmp.223 = 1;
+        %tmp.224 = agetv %tmp.222 %tmp.223;
+        symbol [ HOUR_RADIUS %tmp.226 221 48 59 ];
+        %tmp.226 = getv ? :HOUR_RADIUS;
+        %tmp.227 = 2;
+        %tmp.228 = add %tmp.226 %tmp.227;
+        invoke %tmp.217 %tmp.218(%tmp.221, %tmp.224, %tmp.228);
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_219_22_222_8_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_219_8_222_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_219_8_222_8_if_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 223 8 ]
         %tmp.229 = lgetv %dc;
-        symbol [ dc %tmp.229 222 8 10 ];
-        symbol [ fillCircle %tmp.230 222 11 21 ];
-        %tmp.230 = getv function %tmp.229 :fillCircle;
-        %tmp.231 = lgetv %hourPt.7;
-        symbol [ hourPt %tmp.231 222 22 28 ];
-        %tmp.232 = 0;
-        %tmp.233 = agetv %tmp.231 %tmp.232;
-        %tmp.234 = lgetv %hourPt.7;
-        symbol [ hourPt %tmp.234 222 33 39 ];
-        %tmp.235 = 1;
-        %tmp.236 = agetv %tmp.234 %tmp.235;
-        symbol [ HOUR_RADIUS %tmp.238 222 44 55 ];
-        %tmp.238 = getv ? :HOUR_RADIUS;
-        invoke %tmp.229 %tmp.230(%tmp.233, %tmp.236, %tmp.238);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 225 8 ]
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_225_8_228_8_if_stmt:
-        %tmp.239 = lgetv %needHalo.9;
-        symbol [ needHalo %tmp.239 225 12 20 ];
-        bf %tmp.239 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_225_8_228_8_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_225_8_228_8_if_true:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_225_22_228_8_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 226 12 ]
-        %tmp.240 = lgetv %dc;
-        symbol [ dc %tmp.240 226 12 14 ];
-        symbol [ setColor %tmp.241 226 15 23 ];
-        %tmp.241 = getv function %tmp.240 :setColor;
-        symbol [ _dialBg %tmp.243 226 24 31 ];
-        %tmp.243 = getv ? :_dialBg;
-        symbol [ _dialBg %tmp.245 226 33 40 ];
-        %tmp.245 = getv ? :_dialBg;
-        invoke %tmp.240 %tmp.241(%tmp.243, %tmp.245);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 227 12 ]
+        symbol [ dc %tmp.229 223 8 10 ];
+        symbol [ setColor %tmp.230 223 11 19 ];
+        %tmp.230 = getv function %tmp.229 :setColor;
+        symbol [ _hourColor %tmp.232 223 20 30 ];
+        %tmp.232 = getv ? :_hourColor;
+        symbol [ _hourColor %tmp.234 223 32 42 ];
+        %tmp.234 = getv ? :_hourColor;
+        invoke %tmp.229 %tmp.230(%tmp.232, %tmp.234);
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 224 8 ]
+        %tmp.235 = lgetv %dc;
+        symbol [ dc %tmp.235 224 8 10 ];
+        symbol [ fillCircle %tmp.236 224 11 21 ];
+        %tmp.236 = getv function %tmp.235 :fillCircle;
+        %tmp.237 = lgetv %hourPt.7;
+        symbol [ hourPt %tmp.237 224 22 28 ];
+        %tmp.238 = 0;
+        %tmp.239 = agetv %tmp.237 %tmp.238;
+        %tmp.240 = lgetv %hourPt.7;
+        symbol [ hourPt %tmp.240 224 33 39 ];
+        %tmp.241 = 1;
+        %tmp.242 = agetv %tmp.240 %tmp.241;
+        symbol [ HOUR_RADIUS %tmp.244 224 44 55 ];
+        %tmp.244 = getv ? :HOUR_RADIUS;
+        invoke %tmp.235 %tmp.236(%tmp.239, %tmp.242, %tmp.244);
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 227 8 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_227_8_230_8_if_stmt:
+        %tmp.245 = lgetv %needHalo.9;
+        symbol [ needHalo %tmp.245 227 12 20 ];
+        bf %tmp.245 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_227_8_230_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_227_8_230_8_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_227_22_230_8_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 228 12 ]
         %tmp.246 = lgetv %dc;
-        symbol [ dc %tmp.246 227 12 14 ];
-        symbol [ fillCircle %tmp.247 227 15 25 ];
-        %tmp.247 = getv function %tmp.246 :fillCircle;
-        %tmp.248 = lgetv %minPt.8;
-        symbol [ minPt %tmp.248 227 26 31 ];
-        %tmp.249 = 0;
-        %tmp.250 = agetv %tmp.248 %tmp.249;
-        %tmp.251 = lgetv %minPt.8;
-        symbol [ minPt %tmp.251 227 36 41 ];
-        %tmp.252 = 1;
-        %tmp.253 = agetv %tmp.251 %tmp.252;
-        symbol [ MIN_RADIUS %tmp.255 227 46 56 ];
-        %tmp.255 = getv ? :MIN_RADIUS;
-        %tmp.256 = 2;
-        %tmp.257 = add %tmp.255 %tmp.256;
-        invoke %tmp.246 %tmp.247(%tmp.250, %tmp.253, %tmp.257);
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_225_22_228_8_stop:
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_225_8_228_8_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_225_8_228_8_if_end:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 229 8 ]
-        %tmp.258 = lgetv %dc;
-        symbol [ dc %tmp.258 229 8 10 ];
-        symbol [ setColor %tmp.259 229 11 19 ];
-        %tmp.259 = getv function %tmp.258 :setColor;
-        symbol [ _minColor %tmp.261 229 20 29 ];
-        %tmp.261 = getv ? :_minColor;
-        symbol [ _minColor %tmp.263 229 31 40 ];
-        %tmp.263 = getv ? :_minColor;
-        invoke %tmp.258 %tmp.259(%tmp.261, %tmp.263);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 230 8 ]
+        symbol [ dc %tmp.246 228 12 14 ];
+        symbol [ setColor %tmp.247 228 15 23 ];
+        %tmp.247 = getv function %tmp.246 :setColor;
+        symbol [ _dialBg %tmp.249 228 24 31 ];
+        %tmp.249 = getv ? :_dialBg;
+        symbol [ _dialBg %tmp.251 228 33 40 ];
+        %tmp.251 = getv ? :_dialBg;
+        invoke %tmp.246 %tmp.247(%tmp.249, %tmp.251);
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 229 12 ]
+        %tmp.252 = lgetv %dc;
+        symbol [ dc %tmp.252 229 12 14 ];
+        symbol [ fillCircle %tmp.253 229 15 25 ];
+        %tmp.253 = getv function %tmp.252 :fillCircle;
+        %tmp.254 = lgetv %minPt.8;
+        symbol [ minPt %tmp.254 229 26 31 ];
+        %tmp.255 = 0;
+        %tmp.256 = agetv %tmp.254 %tmp.255;
+        %tmp.257 = lgetv %minPt.8;
+        symbol [ minPt %tmp.257 229 36 41 ];
+        %tmp.258 = 1;
+        %tmp.259 = agetv %tmp.257 %tmp.258;
+        symbol [ MIN_RADIUS %tmp.261 229 46 56 ];
+        %tmp.261 = getv ? :MIN_RADIUS;
+        %tmp.262 = 2;
+        %tmp.263 = add %tmp.261 %tmp.262;
+        invoke %tmp.252 %tmp.253(%tmp.256, %tmp.259, %tmp.263);
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_227_22_230_8_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_227_8_230_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_227_8_230_8_if_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 231 8 ]
         %tmp.264 = lgetv %dc;
-        symbol [ dc %tmp.264 230 8 10 ];
-        symbol [ fillCircle %tmp.265 230 11 21 ];
-        %tmp.265 = getv function %tmp.264 :fillCircle;
-        %tmp.266 = lgetv %minPt.8;
-        symbol [ minPt %tmp.266 230 22 27 ];
-        %tmp.267 = 0;
-        %tmp.268 = agetv %tmp.266 %tmp.267;
-        %tmp.269 = lgetv %minPt.8;
-        symbol [ minPt %tmp.269 230 32 37 ];
-        %tmp.270 = 1;
-        %tmp.271 = agetv %tmp.269 %tmp.270;
-        symbol [ MIN_RADIUS %tmp.273 230 42 52 ];
-        %tmp.273 = getv ? :MIN_RADIUS;
-        invoke %tmp.264 %tmp.265(%tmp.268, %tmp.271, %tmp.273);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 233 8 ]
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_8_240_8_if_stmt:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_12_233_43_begin:
-        symbol [ isSleeping %tmp.275 233 13 23 ];
-        %tmp.275 = getv ? :isSleeping;
-        %tmp.276 = not %tmp.275;
-        bf %tmp.276 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_8_240_8_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_27_233_43_true:
-        symbol [ _secondsMode %tmp.278 233 27 39 ];
-        %tmp.278 = getv ? :_secondsMode;
-        %tmp.279 = 1;
-        %tmp.280 = eq %tmp.278 %tmp.279;
-        push %tmp.280;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_27_233_43_end:
-        %tmp.281 = phi [%tmp.276 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_12_233_43_begin] [%tmp.280 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_27_233_43_true] [%tmp.281 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_27_233_43_end];
-        bf %tmp.281 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_8_240_8_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_8_240_8_if_true:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_46_240_8_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 234 12 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_46_240_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_46_240_8_stop" ]
-        %secAngle.10 = local;
-        symbol [ secAngle %secAngle.10 234 16 24 ];
-        %tmp.282 = lgetv %clockTime.1;
-        symbol [ clockTime %tmp.282 234 28 37 ];
-        symbol [ sec %tmp.283 234 38 41 ];
-        %tmp.283 = getv %tmp.282 :sec;
-        %tmp.284 = 60.0;
-        %tmp.285 = div %tmp.283 %tmp.284;
-        %tmp.286 = 2.0;
-        %tmp.287 = mul %tmp.285 %tmp.286;
-        symbol [ Math %tmp.288 234 58 62 ];
-        %tmp.288 = getm $.Toybox.Math;
-        symbol [ PI %tmp.289 234 63 65 ];
-        %tmp.289 = getv %tmp.288 :PI;
-        %tmp.290 = mul %tmp.287 %tmp.289;
-        symbol [ Math %tmp.291 234 69 73 ];
-        %tmp.291 = getm $.Toybox.Math;
-        symbol [ PI %tmp.292 234 74 76 ];
-        %tmp.292 = getv %tmp.291 :PI;
-        %tmp.293 = 2.0;
-        %tmp.294 = div %tmp.292 %tmp.293;
-        %tmp.295 = sub %tmp.290 %tmp.294;
-        lputv %secAngle.10 %tmp.295;
-        symbol [ secAngle %secAngle.10 234 16 24 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 235 12 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_46_240_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_46_240_8_stop" ]
-        %secPt.11 = local;
-        symbol [ secPt %secPt.11 235 16 21 ];
-        symbol [ _geo %tmp.297 235 24 28 ];
-        %tmp.297 = getv ? :_geo;
-        symbol [ pointOnOrbit %tmp.298 235 29 41 ];
-        %tmp.298 = getv function %tmp.297 :pointOnOrbit;
-        symbol [ R_SEC_DOT %tmp.300 235 42 51 ];
-        %tmp.300 = getv ? :R_SEC_DOT;
-        %tmp.301 = lgetv %secAngle.10;
-        symbol [ secAngle %tmp.301 235 53 61 ];
-        %tmp.302 = invoke %tmp.297 %tmp.298(%tmp.300, %tmp.301);
-        lputv %secPt.11 %tmp.302;
-        symbol [ secPt %secPt.11 235 16 21 ];
+        symbol [ dc %tmp.264 231 8 10 ];
+        symbol [ setColor %tmp.265 231 11 19 ];
+        %tmp.265 = getv function %tmp.264 :setColor;
+        symbol [ _minColor %tmp.267 231 20 29 ];
+        %tmp.267 = getv ? :_minColor;
+        symbol [ _minColor %tmp.269 231 31 40 ];
+        %tmp.269 = getv ? :_minColor;
+        invoke %tmp.264 %tmp.265(%tmp.267, %tmp.269);
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 232 8 ]
+        %tmp.270 = lgetv %dc;
+        symbol [ dc %tmp.270 232 8 10 ];
+        symbol [ fillCircle %tmp.271 232 11 21 ];
+        %tmp.271 = getv function %tmp.270 :fillCircle;
+        %tmp.272 = lgetv %minPt.8;
+        symbol [ minPt %tmp.272 232 22 27 ];
+        %tmp.273 = 0;
+        %tmp.274 = agetv %tmp.272 %tmp.273;
+        %tmp.275 = lgetv %minPt.8;
+        symbol [ minPt %tmp.275 232 32 37 ];
+        %tmp.276 = 1;
+        %tmp.277 = agetv %tmp.275 %tmp.276;
+        symbol [ MIN_RADIUS %tmp.279 232 42 52 ];
+        %tmp.279 = getv ? :MIN_RADIUS;
+        invoke %tmp.270 %tmp.271(%tmp.274, %tmp.277, %tmp.279);
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 235 8 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_8_242_8_if_stmt:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_12_235_43_begin:
+        symbol [ isSleeping %tmp.281 235 13 23 ];
+        %tmp.281 = getv ? :isSleeping;
+        %tmp.282 = not %tmp.281;
+        bf %tmp.282 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_8_242_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_27_235_43_true:
+        symbol [ _secondsMode %tmp.284 235 27 39 ];
+        %tmp.284 = getv ? :_secondsMode;
+        %tmp.285 = 1;
+        %tmp.286 = eq %tmp.284 %tmp.285;
+        push %tmp.286;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_27_235_43_end:
+        %tmp.287 = phi [%tmp.282 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_12_235_43_begin] [%tmp.286 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_27_235_43_true] [%tmp.287 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_27_235_43_end];
+        bf %tmp.287 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_8_242_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_8_242_8_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_46_242_8_start:
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 236 12 ]
-        %tmp.303 = lgetv %dc;
-        symbol [ dc %tmp.303 236 12 14 ];
-        symbol [ setColor %tmp.304 236 15 23 ];
-        %tmp.304 = getv function %tmp.303 :setColor;
-        symbol [ _dialBg %tmp.306 236 24 31 ];
-        %tmp.306 = getv ? :_dialBg;
-        symbol [ _dialBg %tmp.308 236 33 40 ];
-        %tmp.308 = getv ? :_dialBg;
-        invoke %tmp.303 %tmp.304(%tmp.306, %tmp.308);
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_46_242_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_46_242_8_stop" ]
+        %secAngle.10 = local;
+        symbol [ secAngle %secAngle.10 236 16 24 ];
+        %tmp.288 = lgetv %clockTime.1;
+        symbol [ clockTime %tmp.288 236 28 37 ];
+        symbol [ sec %tmp.289 236 38 41 ];
+        %tmp.289 = getv %tmp.288 :sec;
+        %tmp.290 = 60.0;
+        %tmp.291 = div %tmp.289 %tmp.290;
+        %tmp.292 = 2.0;
+        %tmp.293 = mul %tmp.291 %tmp.292;
+        symbol [ Math %tmp.294 236 58 62 ];
+        %tmp.294 = getm $.Toybox.Math;
+        symbol [ PI %tmp.295 236 63 65 ];
+        %tmp.295 = getv %tmp.294 :PI;
+        %tmp.296 = mul %tmp.293 %tmp.295;
+        symbol [ Math %tmp.297 236 69 73 ];
+        %tmp.297 = getm $.Toybox.Math;
+        symbol [ PI %tmp.298 236 74 76 ];
+        %tmp.298 = getv %tmp.297 :PI;
+        %tmp.299 = 2.0;
+        %tmp.300 = div %tmp.298 %tmp.299;
+        %tmp.301 = sub %tmp.296 %tmp.300;
+        lputv %secAngle.10 %tmp.301;
+        symbol [ secAngle %secAngle.10 236 16 24 ];
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 237 12 ]
-        %tmp.309 = lgetv %dc;
-        symbol [ dc %tmp.309 237 12 14 ];
-        symbol [ fillCircle %tmp.310 237 15 25 ];
-        %tmp.310 = getv function %tmp.309 :fillCircle;
-        %tmp.311 = lgetv %secPt.11;
-        symbol [ secPt %tmp.311 237 26 31 ];
-        %tmp.312 = 0;
-        %tmp.313 = agetv %tmp.311 %tmp.312;
-        %tmp.314 = lgetv %secPt.11;
-        symbol [ secPt %tmp.314 237 36 41 ];
-        %tmp.315 = 1;
-        %tmp.316 = agetv %tmp.314 %tmp.315;
-        symbol [ SEC_RADIUS %tmp.318 237 46 56 ];
-        %tmp.318 = getv ? :SEC_RADIUS;
-        %tmp.319 = 1;
-        %tmp.320 = add %tmp.318 %tmp.319;
-        invoke %tmp.309 %tmp.310(%tmp.313, %tmp.316, %tmp.320);
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_46_242_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_46_242_8_stop" ]
+        %secPt.11 = local;
+        symbol [ secPt %secPt.11 237 16 21 ];
+        symbol [ _geo %tmp.303 237 24 28 ];
+        %tmp.303 = getv ? :_geo;
+        symbol [ pointOnOrbit %tmp.304 237 29 41 ];
+        %tmp.304 = getv function %tmp.303 :pointOnOrbit;
+        symbol [ R_SEC_DOT %tmp.306 237 42 51 ];
+        %tmp.306 = getv ? :R_SEC_DOT;
+        %tmp.307 = lgetv %secAngle.10;
+        symbol [ secAngle %tmp.307 237 53 61 ];
+        %tmp.308 = invoke %tmp.303 %tmp.304(%tmp.306, %tmp.307);
+        lputv %secPt.11 %tmp.308;
+        symbol [ secPt %secPt.11 237 16 21 ];
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 238 12 ]
-        %tmp.321 = lgetv %dc;
-        symbol [ dc %tmp.321 238 12 14 ];
-        symbol [ setColor %tmp.322 238 15 23 ];
-        %tmp.322 = getv function %tmp.321 :setColor;
-        symbol [ _secColor %tmp.324 238 24 33 ];
-        %tmp.324 = getv ? :_secColor;
-        symbol [ _secColor %tmp.326 238 35 44 ];
-        %tmp.326 = getv ? :_secColor;
-        invoke %tmp.321 %tmp.322(%tmp.324, %tmp.326);
+        %tmp.309 = lgetv %dc;
+        symbol [ dc %tmp.309 238 12 14 ];
+        symbol [ setColor %tmp.310 238 15 23 ];
+        %tmp.310 = getv function %tmp.309 :setColor;
+        symbol [ _dialBg %tmp.312 238 24 31 ];
+        %tmp.312 = getv ? :_dialBg;
+        symbol [ _dialBg %tmp.314 238 33 40 ];
+        %tmp.314 = getv ? :_dialBg;
+        invoke %tmp.309 %tmp.310(%tmp.312, %tmp.314);
 [ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 239 12 ]
+        %tmp.315 = lgetv %dc;
+        symbol [ dc %tmp.315 239 12 14 ];
+        symbol [ fillCircle %tmp.316 239 15 25 ];
+        %tmp.316 = getv function %tmp.315 :fillCircle;
+        %tmp.317 = lgetv %secPt.11;
+        symbol [ secPt %tmp.317 239 26 31 ];
+        %tmp.318 = 0;
+        %tmp.319 = agetv %tmp.317 %tmp.318;
+        %tmp.320 = lgetv %secPt.11;
+        symbol [ secPt %tmp.320 239 36 41 ];
+        %tmp.321 = 1;
+        %tmp.322 = agetv %tmp.320 %tmp.321;
+        symbol [ SEC_RADIUS %tmp.324 239 46 56 ];
+        %tmp.324 = getv ? :SEC_RADIUS;
+        %tmp.325 = 1;
+        %tmp.326 = add %tmp.324 %tmp.325;
+        invoke %tmp.315 %tmp.316(%tmp.319, %tmp.322, %tmp.326);
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 240 12 ]
         %tmp.327 = lgetv %dc;
-        symbol [ dc %tmp.327 239 12 14 ];
-        symbol [ fillCircle %tmp.328 239 15 25 ];
-        %tmp.328 = getv function %tmp.327 :fillCircle;
-        %tmp.329 = lgetv %secPt.11;
-        symbol [ secPt %tmp.329 239 26 31 ];
-        %tmp.330 = 0;
-        %tmp.331 = agetv %tmp.329 %tmp.330;
-        %tmp.332 = lgetv %secPt.11;
-        symbol [ secPt %tmp.332 239 36 41 ];
-        %tmp.333 = 1;
-        %tmp.334 = agetv %tmp.332 %tmp.333;
-        symbol [ SEC_RADIUS %tmp.336 239 46 56 ];
-        %tmp.336 = getv ? :SEC_RADIUS;
-        invoke %tmp.327 %tmp.328(%tmp.331, %tmp.334, %tmp.336);
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_46_240_8_stop:
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_8_240_8_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_233_8_240_8_if_end:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 242 8 ]
-        %tmp.337 = lgetv %minuteKey.2;
-        symbol [ minuteKey %tmp.337 242 24 33 ];
-        symbol [ lastMinuteKey ? 242 8 21 ];
-        putv self :lastMinuteKey %tmp.337;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_243_4_stop:
+        symbol [ dc %tmp.327 240 12 14 ];
+        symbol [ setColor %tmp.328 240 15 23 ];
+        %tmp.328 = getv function %tmp.327 :setColor;
+        symbol [ _secColor %tmp.330 240 24 33 ];
+        %tmp.330 = getv ? :_secColor;
+        symbol [ _secColor %tmp.332 240 35 44 ];
+        %tmp.332 = getv ? :_secColor;
+        invoke %tmp.327 %tmp.328(%tmp.330, %tmp.332);
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 241 12 ]
+        %tmp.333 = lgetv %dc;
+        symbol [ dc %tmp.333 241 12 14 ];
+        symbol [ fillCircle %tmp.334 241 15 25 ];
+        %tmp.334 = getv function %tmp.333 :fillCircle;
+        %tmp.335 = lgetv %secPt.11;
+        symbol [ secPt %tmp.335 241 26 31 ];
+        %tmp.336 = 0;
+        %tmp.337 = agetv %tmp.335 %tmp.336;
+        %tmp.338 = lgetv %secPt.11;
+        symbol [ secPt %tmp.338 241 36 41 ];
+        %tmp.339 = 1;
+        %tmp.340 = agetv %tmp.338 %tmp.339;
+        symbol [ SEC_RADIUS %tmp.342 241 46 56 ];
+        %tmp.342 = getv ? :SEC_RADIUS;
+        invoke %tmp.333 %tmp.334(%tmp.337, %tmp.340, %tmp.342);
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_46_242_8_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_8_242_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_235_8_242_8_if_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 244 8 ]
+        %tmp.343 = lgetv %minuteKey.2;
+        symbol [ minuteKey %tmp.343 244 24 33 ];
+        symbol [ lastMinuteKey ? 244 8 21 ];
+        putv self :lastMinuteKey %tmp.343;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_145_26_245_4_stop:
     }
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc"; @line = 245; @symbol_functiondef = [drawChapterRing,245,13,28]; @symbol_param<0> = [dc,245,29,31]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc"; @line = 247; @symbol_functiondef = [drawChapterRing,247,13,28]; @symbol_param<0> = [dc,247,29,31]; ]
     function drawChapterRing(dc) {
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_245_33_269_4_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 246 8 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_247_33_277_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 248 8 ]
         %tmp.1 = lgetv %dc;
-        symbol [ dc %tmp.1 246 8 10 ];
-        symbol [ setColor %tmp.2 246 11 19 ];
+        symbol [ dc %tmp.1 248 8 10 ];
+        symbol [ setColor %tmp.2 248 11 19 ];
         %tmp.2 = getv function %tmp.1 :setColor;
-        symbol [ _tickColor %tmp.4 246 20 30 ];
+        symbol [ _tickColor %tmp.4 248 20 30 ];
         %tmp.4 = getv ? :_tickColor;
-        symbol [ Graphics %tmp.5 246 32 40 ];
+        symbol [ Graphics %tmp.5 248 32 40 ];
         %tmp.5 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.6 246 41 58 ];
+        symbol [ COLOR_TRANSPARENT %tmp.6 248 41 58 ];
         %tmp.6 = getv %tmp.5 :COLOR_TRANSPARENT;
         invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 248 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_245_33_269_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_245_33_269_4_stop" ]
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 250 8 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_247_33_277_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_247_33_277_4_stop" ]
         %useConcept.1 = local;
-        symbol [ useConcept %useConcept.1 248 12 22 ];
-        symbol [ _chapterStyle %tmp.8 248 26 39 ];
+        symbol [ useConcept %useConcept.1 250 12 22 ];
+        symbol [ _chapterStyle %tmp.8 250 26 39 ];
         %tmp.8 = getv ? :_chapterStyle;
         %tmp.9 = 3;
         %tmp.10 = eq %tmp.8 %tmp.9;
         lputv %useConcept.1 %tmp.10;
-        symbol [ useConcept %useConcept.1 248 12 22 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 249 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_245_33_269_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_245_33_269_4_stop" ]
+        symbol [ useConcept %useConcept.1 250 12 22 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 251 8 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_247_33_277_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_247_33_277_4_stop" ]
         %tickEndX.2 = local;
-        symbol [ tickEndX %tickEndX.2 249 12 20 ];
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_249_23_249_62_begin:
+        symbol [ tickEndX %tickEndX.2 251 12 20 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_251_23_251_62_begin:
         %tmp.11 = lgetv %useConcept.1;
-        symbol [ useConcept %tmp.11 249 23 33 ];
-        bf %tmp.11 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_249_23_249_62_else_false;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_249_23_249_62_true:
-        symbol [ _geo %tmp.13 249 36 40 ];
+        symbol [ useConcept %tmp.11 251 23 33 ];
+        bf %tmp.11 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_251_23_251_62_else_false;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_251_23_251_62_true:
+        symbol [ _geo %tmp.13 251 36 40 ];
         %tmp.13 = getv ? :_geo;
-        symbol [ conceptTickX1 %tmp.14 249 41 54 ];
+        symbol [ conceptTickX1 %tmp.14 251 41 54 ];
         %tmp.14 = getv %tmp.13 :conceptTickX1;
         push %tmp.14;
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_249_23_249_62_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_249_23_249_62_else_false:
-        symbol [ _geo %tmp.16 249 57 61 ];
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_251_23_251_62_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_251_23_251_62_else_false:
+        symbol [ _geo %tmp.16 251 57 61 ];
         %tmp.16 = getv ? :_geo;
-        symbol [ tickX1 %tmp.17 249 62 68 ];
+        symbol [ tickX1 %tmp.17 251 62 68 ];
         %tmp.17 = getv %tmp.16 :tickX1;
         push %tmp.17;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_249_23_249_62_end:
-        %tmp.18 = phi [%tmp.11 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_249_23_249_62_begin] [%tmp.14 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_249_23_249_62_true] [%tmp.17 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_249_23_249_62_else_false] [%tmp.18 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_249_23_249_62_end];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_251_23_251_62_end:
+        %tmp.18 = phi [%tmp.11 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_251_23_251_62_begin] [%tmp.14 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_251_23_251_62_true] [%tmp.17 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_251_23_251_62_else_false] [%tmp.18 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_251_23_251_62_end];
         lputv %tickEndX.2 %tmp.18;
-        symbol [ tickEndX %tickEndX.2 249 12 20 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 250 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_245_33_269_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_245_33_269_4_stop" ]
+        symbol [ tickEndX %tickEndX.2 251 12 20 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 252 8 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_247_33_277_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_247_33_277_4_stop" ]
         %tickEndY.3 = local;
-        symbol [ tickEndY %tickEndY.3 250 12 20 ];
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_250_23_250_62_begin:
+        symbol [ tickEndY %tickEndY.3 252 12 20 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_252_23_252_62_begin:
         %tmp.19 = lgetv %useConcept.1;
-        symbol [ useConcept %tmp.19 250 23 33 ];
-        bf %tmp.19 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_250_23_250_62_else_false;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_250_23_250_62_true:
-        symbol [ _geo %tmp.21 250 36 40 ];
+        symbol [ useConcept %tmp.19 252 23 33 ];
+        bf %tmp.19 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_252_23_252_62_else_false;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_252_23_252_62_true:
+        symbol [ _geo %tmp.21 252 36 40 ];
         %tmp.21 = getv ? :_geo;
-        symbol [ conceptTickY1 %tmp.22 250 41 54 ];
+        symbol [ conceptTickY1 %tmp.22 252 41 54 ];
         %tmp.22 = getv %tmp.21 :conceptTickY1;
         push %tmp.22;
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_250_23_250_62_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_250_23_250_62_else_false:
-        symbol [ _geo %tmp.24 250 57 61 ];
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_252_23_252_62_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_252_23_252_62_else_false:
+        symbol [ _geo %tmp.24 252 57 61 ];
         %tmp.24 = getv ? :_geo;
-        symbol [ tickY1 %tmp.25 250 62 68 ];
+        symbol [ tickY1 %tmp.25 252 62 68 ];
         %tmp.25 = getv %tmp.24 :tickY1;
         push %tmp.25;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_250_23_250_62_end:
-        %tmp.26 = phi [%tmp.19 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_250_23_250_62_begin] [%tmp.22 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_250_23_250_62_true] [%tmp.25 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_250_23_250_62_else_false] [%tmp.26 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_250_23_250_62_end];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_252_23_252_62_end:
+        %tmp.26 = phi [%tmp.19 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_252_23_252_62_begin] [%tmp.22 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_252_23_252_62_true] [%tmp.25 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_252_23_252_62_else_false] [%tmp.26 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_252_23_252_62_end];
         lputv %tickEndY.3 %tmp.26;
-        symbol [ tickEndY %tickEndY.3 250 12 20 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 253 8 ]
+        symbol [ tickEndY %tickEndY.3 252 12 20 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 255 8 ]
         %tmp.27 = lgetv %dc;
-        symbol [ dc %tmp.27 253 8 10 ];
-        symbol [ setPenWidth %tmp.28 253 11 22 ];
+        symbol [ dc %tmp.27 255 8 10 ];
+        symbol [ setPenWidth %tmp.28 255 11 22 ];
         %tmp.28 = getv function %tmp.27 :setPenWidth;
         %tmp.29 = 2;
         invoke %tmp.27 %tmp.28(%tmp.29);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 254 8 ]
-        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_8_259_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_8_259_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_8_259_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_8_259_8_for_init:
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_8_259_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_8_259_8_for_end" ]
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 256 8 ]
+        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_8_261_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_8_261_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_8_261_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_8_261_8_for_init:
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_8_261_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_8_261_8_for_end" ]
         %j.4 = local;
-        symbol [ j %j.4 254 17 18 ];
+        symbol [ j %j.4 256 17 18 ];
         %tmp.30 = 0;
         lputv %j.4 %tmp.30;
-        symbol [ j %j.4 254 17 18 ];
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_8_259_8_for_test:
+        symbol [ j %j.4 256 17 18 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_8_261_8_for_test:
         %tmp.31 = lgetv %j.4;
-        symbol [ j %tmp.31 254 24 25 ];
+        symbol [ j %tmp.31 256 24 25 ];
         %tmp.32 = 60;
         %tmp.33 = lt %tmp.31 %tmp.32;
-        bf %tmp.33 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_8_259_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_8_259_8_for_begin:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_40_259_8_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 255 12 ]
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_12_257_12_if_stmt:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_16_255_53_begin:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_16_255_42_begin:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_16_255_31_begin:
+        bf %tmp.33 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_8_261_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_8_261_8_for_begin:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_40_261_8_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 257 12 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_12_259_12_if_stmt:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_16_257_53_begin:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_16_257_42_begin:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_16_257_31_begin:
         %tmp.34 = lgetv %j.4;
-        symbol [ j %tmp.34 255 16 17 ];
+        symbol [ j %tmp.34 257 16 17 ];
         %tmp.35 = 0;
         %tmp.36 = eq %tmp.34 %tmp.35;
-        bt %tmp.36 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_12_257_12_if_true;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_26_255_31_false:
+        bt %tmp.36 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_12_259_12_if_true;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_26_257_31_false:
         %tmp.37 = lgetv %j.4;
-        symbol [ j %tmp.37 255 26 27 ];
+        symbol [ j %tmp.37 257 26 27 ];
         %tmp.38 = 15;
         %tmp.39 = eq %tmp.37 %tmp.38;
         push %tmp.39;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_26_255_31_end:
-        %tmp.40 = phi [%tmp.36 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_16_255_31_begin] [%tmp.39 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_26_255_31_false] [%tmp.40 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_26_255_31_end];
-        bt %tmp.40 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_12_257_12_if_true;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_37_255_42_false:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_26_257_31_end:
+        %tmp.40 = phi [%tmp.36 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_16_257_31_begin] [%tmp.39 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_26_257_31_false] [%tmp.40 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_26_257_31_end];
+        bt %tmp.40 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_12_259_12_if_true;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_37_257_42_false:
         %tmp.41 = lgetv %j.4;
-        symbol [ j %tmp.41 255 37 38 ];
+        symbol [ j %tmp.41 257 37 38 ];
         %tmp.42 = 30;
         %tmp.43 = eq %tmp.41 %tmp.42;
         push %tmp.43;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_37_255_42_end:
-        %tmp.44 = phi [%tmp.40 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_16_255_42_begin] [%tmp.43 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_37_255_42_false] [%tmp.44 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_37_255_42_end];
-        bt %tmp.44 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_12_257_12_if_true;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_48_255_53_false:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_37_257_42_end:
+        %tmp.44 = phi [%tmp.40 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_16_257_42_begin] [%tmp.43 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_37_257_42_false] [%tmp.44 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_37_257_42_end];
+        bt %tmp.44 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_12_259_12_if_true;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_48_257_53_false:
         %tmp.45 = lgetv %j.4;
-        symbol [ j %tmp.45 255 48 49 ];
+        symbol [ j %tmp.45 257 48 49 ];
         %tmp.46 = 45;
         %tmp.47 = eq %tmp.45 %tmp.46;
         push %tmp.47;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_48_255_53_end:
-        %tmp.48 = phi [%tmp.44 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_16_255_53_begin] [%tmp.47 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_48_255_53_false] [%tmp.48 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_48_255_53_end];
-        bf %tmp.48 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_12_257_12_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_12_257_12_if_true:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_57_257_12_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 256 16 ]
-        goto break @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_8_259_8_for_incr;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_57_257_12_stop:
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_12_257_12_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_255_12_257_12_if_end:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 258 12 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_48_257_53_end:
+        %tmp.48 = phi [%tmp.44 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_16_257_53_begin] [%tmp.47 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_48_257_53_false] [%tmp.48 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_48_257_53_end];
+        bf %tmp.48 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_12_259_12_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_12_259_12_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_57_259_12_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 258 16 ]
+        goto break @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_8_261_8_for_incr;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_57_259_12_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_12_259_12_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_257_12_259_12_if_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 260 12 ]
         %tmp.49 = lgetv %dc;
-        symbol [ dc %tmp.49 258 12 14 ];
-        symbol [ drawLine %tmp.50 258 15 23 ];
+        symbol [ dc %tmp.49 260 12 14 ];
+        symbol [ drawLine %tmp.50 260 15 23 ];
         %tmp.50 = getv function %tmp.49 :drawLine;
-        symbol [ _geo %tmp.52 258 24 28 ];
+        symbol [ _geo %tmp.52 260 24 28 ];
         %tmp.52 = getv ? :_geo;
-        symbol [ tickX0 %tmp.53 258 29 35 ];
+        symbol [ tickX0 %tmp.53 260 29 35 ];
         %tmp.53 = getv %tmp.52 :tickX0;
         %tmp.54 = lgetv %j.4;
-        symbol [ j %tmp.54 258 36 37 ];
+        symbol [ j %tmp.54 260 36 37 ];
         %tmp.55 = agetv %tmp.53 %tmp.54;
-        symbol [ _geo %tmp.57 258 40 44 ];
+        symbol [ _geo %tmp.57 260 40 44 ];
         %tmp.57 = getv ? :_geo;
-        symbol [ tickY0 %tmp.58 258 45 51 ];
+        symbol [ tickY0 %tmp.58 260 45 51 ];
         %tmp.58 = getv %tmp.57 :tickY0;
         %tmp.59 = lgetv %j.4;
-        symbol [ j %tmp.59 258 52 53 ];
+        symbol [ j %tmp.59 260 52 53 ];
         %tmp.60 = agetv %tmp.58 %tmp.59;
         %tmp.61 = lgetv %tickEndX.2;
-        symbol [ tickEndX %tmp.61 258 56 64 ];
+        symbol [ tickEndX %tmp.61 260 56 64 ];
         %tmp.62 = lgetv %j.4;
-        symbol [ j %tmp.62 258 65 66 ];
+        symbol [ j %tmp.62 260 65 66 ];
         %tmp.63 = agetv %tmp.61 %tmp.62;
         %tmp.64 = lgetv %tickEndY.3;
-        symbol [ tickEndY %tmp.64 258 69 77 ];
+        symbol [ tickEndY %tmp.64 260 69 77 ];
         %tmp.65 = lgetv %j.4;
-        symbol [ j %tmp.65 258 78 79 ];
+        symbol [ j %tmp.65 260 78 79 ];
         %tmp.66 = agetv %tmp.64 %tmp.65;
         invoke %tmp.49 %tmp.50(%tmp.55, %tmp.60, %tmp.63, %tmp.66);
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_40_259_8_stop:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_8_259_8_for_incr:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 254 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_40_261_8_stop:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_8_261_8_for_incr:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 256 ]
         %tmp.67 = lgetv %j.4;
-        symbol [ j %tmp.67 254 32 33 ];
+        symbol [ j %tmp.67 256 32 33 ];
         %tmp.68 = 5;
         %tmp.69 = add %tmp.67 %tmp.68;
         lputv %j.4 %tmp.69;
-        symbol [ j %j.4 254 32 33 ];
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_8_259_8_for_test;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_254_8_259_8_for_end:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 260 8 ]
+        symbol [ j %j.4 256 32 33 ];
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_8_261_8_for_test;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_256_8_261_8_for_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 262 8 ]
         %tmp.70 = lgetv %dc;
-        symbol [ dc %tmp.70 260 8 10 ];
-        symbol [ setPenWidth %tmp.71 260 11 22 ];
+        symbol [ dc %tmp.70 262 8 10 ];
+        symbol [ setPenWidth %tmp.71 262 11 22 ];
         %tmp.71 = getv function %tmp.70 :setPenWidth;
         %tmp.72 = 1;
         invoke %tmp.70 %tmp.71(%tmp.72);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 263 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_245_33_269_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_245_33_269_4_stop" ]
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 265 8 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_247_33_277_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_247_33_277_4_stop" ]
         %hourLabels.5 = local;
-        symbol [ hourLabels %hourLabels.5 263 12 22 ];
+        symbol [ hourLabels %hourLabels.5 265 12 22 ];
         %tmp.73 = newa 4;
         %tmp.74 = "12";
         %tmp.75 = dup %tmp.73;
@@ -1496,11 +1510,11 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_2
         %tmp.84 = dup %tmp.82;
         %tmp.85 = aputv %tmp.84 3 %tmp.83;
         lputv %hourLabels.5 %tmp.85;
-        symbol [ hourLabels %hourLabels.5 263 12 22 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 264 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_245_33_269_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_245_33_269_4_stop" ]
+        symbol [ hourLabels %hourLabels.5 265 12 22 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 266 8 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_247_33_277_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_247_33_277_4_stop" ]
         %idxs.6 = local;
-        symbol [ idxs %idxs.6 264 12 16 ];
+        symbol [ idxs %idxs.6 266 12 16 ];
         %tmp.86 = newa 4;
         %tmp.87 = 0;
         %tmp.88 = dup %tmp.86;
@@ -1515,373 +1529,417 @@ C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_2
         %tmp.97 = dup %tmp.95;
         %tmp.98 = aputv %tmp.97 3 %tmp.96;
         lputv %idxs.6 %tmp.98;
-        symbol [ idxs %idxs.6 264 12 16 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 265 8 ]
-        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_8_268_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_8_268_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_8_268_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_8_268_8_for_init:
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_8_268_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_8_268_8_for_end" ]
+        symbol [ idxs %idxs.6 266 12 16 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 267 8 ]
+        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_8_276_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_8_276_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_8_276_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_8_276_8_for_init:
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_8_276_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_8_276_8_for_end" ]
         %h.7 = local;
-        symbol [ h %h.7 265 17 18 ];
+        symbol [ h %h.7 267 17 18 ];
         %tmp.99 = 0;
         lputv %h.7 %tmp.99;
-        symbol [ h %h.7 265 17 18 ];
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_8_268_8_for_test:
+        symbol [ h %h.7 267 17 18 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_8_276_8_for_test:
         %tmp.100 = lgetv %h.7;
-        symbol [ h %tmp.100 265 24 25 ];
+        symbol [ h %tmp.100 267 24 25 ];
         %tmp.101 = 4;
         %tmp.102 = lt %tmp.100 %tmp.101;
-        bf %tmp.102 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_8_268_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_8_268_8_for_begin:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_36_268_8_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 266 12 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_36_268_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_36_268_8_stop" ]
+        bf %tmp.102 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_8_276_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_8_276_8_for_begin:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_36_276_8_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 268 12 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_36_276_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_36_276_8_stop" ]
         %n.8 = local;
-        symbol [ n %n.8 266 16 17 ];
+        symbol [ n %n.8 268 16 17 ];
         %tmp.103 = lgetv %idxs.6;
-        symbol [ idxs %tmp.103 266 20 24 ];
+        symbol [ idxs %tmp.103 268 20 24 ];
         %tmp.104 = lgetv %h.7;
-        symbol [ h %tmp.104 266 25 26 ];
+        symbol [ h %tmp.104 268 25 26 ];
         %tmp.105 = agetv %tmp.103 %tmp.104;
         lputv %n.8 %tmp.105;
-        symbol [ n %n.8 266 16 17 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 267 12 ]
-        symbol [ MiniFont %tmp.107 267 12 20 ];
-        %tmp.107 = getv ? :MiniFont;
-        symbol [ drawCentered %tmp.108 267 21 33 ];
-        %tmp.108 = getv function %tmp.107 :drawCentered;
-        %tmp.109 = lgetv %dc;
-        symbol [ dc %tmp.109 267 34 36 ];
-        %tmp.110 = lgetv %hourLabels.5;
-        symbol [ hourLabels %tmp.110 267 38 48 ];
-        %tmp.111 = lgetv %h.7;
-        symbol [ h %tmp.111 267 49 50 ];
-        %tmp.112 = agetv %tmp.110 %tmp.111;
-        symbol [ _geo %tmp.114 267 53 57 ];
-        %tmp.114 = getv ? :_geo;
-        symbol [ fiveNumX %tmp.115 267 58 66 ];
-        %tmp.115 = getv %tmp.114 :fiveNumX;
-        %tmp.116 = lgetv %n.8;
-        symbol [ n %tmp.116 267 67 68 ];
-        %tmp.117 = agetv %tmp.115 %tmp.116;
-        symbol [ _geo %tmp.119 267 71 75 ];
-        %tmp.119 = getv ? :_geo;
-        symbol [ fiveNumY %tmp.120 267 76 84 ];
-        %tmp.120 = getv %tmp.119 :fiveNumY;
-        %tmp.121 = lgetv %n.8;
-        symbol [ n %tmp.121 267 85 86 ];
-        %tmp.122 = agetv %tmp.120 %tmp.121;
-        %tmp.123 = 2;
-        %tmp.124 = sub %tmp.122 %tmp.123;
-        %tmp.125 = 3;
-        %tmp.126 = 1;
-        symbol [ _tickColor %tmp.128 267 99 109 ];
-        %tmp.128 = getv ? :_tickColor;
-        invoke %tmp.107 %tmp.108(%tmp.109, %tmp.112, %tmp.117, %tmp.124, %tmp.125, %tmp.126, %tmp.128);
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_36_268_8_stop:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_8_268_8_for_incr:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 265 ]
-        %tmp.131 = lgetv %h.7;
-        symbol [ h %tmp.131 265 31 32 ];
-        %tmp.132 = add %tmp.131 1;
-        lputv %h.7 %tmp.132;
-        symbol [ h %h.7 265 31 32 ];
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_8_268_8_for_test;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_265_8_268_8_for_end:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_245_33_269_4_stop:
+        symbol [ n %n.8 268 16 17 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 269 12 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_36_276_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_36_276_8_stop" ]
+        %drawX.9 = local;
+        symbol [ drawX %drawX.9 269 16 21 ];
+        symbol [ _geo %tmp.107 269 24 28 ];
+        %tmp.107 = getv ? :_geo;
+        symbol [ fiveNumX %tmp.108 269 29 37 ];
+        %tmp.108 = getv %tmp.107 :fiveNumX;
+        %tmp.109 = lgetv %n.8;
+        symbol [ n %tmp.109 269 38 39 ];
+        %tmp.110 = agetv %tmp.108 %tmp.109;
+        lputv %drawX.9 %tmp.110;
+        symbol [ drawX %drawX.9 269 16 21 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 270 12 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_36_276_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_36_276_8_stop" ]
+        %drawY.10 = local;
+        symbol [ drawY %drawY.10 270 16 21 ];
+        symbol [ _geo %tmp.112 270 24 28 ];
+        %tmp.112 = getv ? :_geo;
+        symbol [ fiveNumY %tmp.113 270 29 37 ];
+        %tmp.113 = getv %tmp.112 :fiveNumY;
+        %tmp.114 = lgetv %n.8;
+        symbol [ n %tmp.114 270 38 39 ];
+        %tmp.115 = agetv %tmp.113 %tmp.114;
+        lputv %drawY.10 %tmp.115;
+        symbol [ drawY %drawY.10 270 16 21 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 271 12 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_271_12_274_12_if_stmt:
+        %tmp.116 = lgetv %hourLabels.5;
+        symbol [ hourLabels %tmp.116 271 16 26 ];
+        %tmp.117 = lgetv %h.7;
+        symbol [ h %tmp.117 271 27 28 ];
+        %tmp.118 = agetv %tmp.116 %tmp.117;
+        %tmp.119 = "6";
+        %tmp.120 = eq %tmp.118 %tmp.119;
+        bf %tmp.120 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_271_12_274_12_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_271_12_274_12_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_271_38_274_12_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 272 16 ]
+        %tmp.121 = 100;
+        lputv %drawX.9 %tmp.121;
+        symbol [ drawX %drawX.9 272 16 21 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 273 16 ]
+        %tmp.122 = 196;
+        lputv %drawY.10 %tmp.122;
+        symbol [ drawY %drawY.10 273 16 21 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_271_38_274_12_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_271_12_274_12_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_271_12_274_12_if_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 275 12 ]
+        %tmp.123 = lgetv %dc;
+        symbol [ dc %tmp.123 275 12 14 ];
+        symbol [ drawText %tmp.124 275 15 23 ];
+        %tmp.124 = getv function %tmp.123 :drawText;
+        %tmp.125 = lgetv %drawX.9;
+        symbol [ drawX %tmp.125 275 24 29 ];
+        %tmp.126 = lgetv %drawY.10;
+        symbol [ drawY %tmp.126 275 31 36 ];
+        symbol [ Graphics %tmp.127 275 38 46 ];
+        %tmp.127 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.128 275 47 57 ];
+        %tmp.128 = getv %tmp.127 :FONT_SMALL;
+        %tmp.129 = lgetv %hourLabels.5;
+        symbol [ hourLabels %tmp.129 275 59 69 ];
+        %tmp.130 = lgetv %h.7;
+        symbol [ h %tmp.130 275 70 71 ];
+        %tmp.131 = agetv %tmp.129 %tmp.130;
+        symbol [ Graphics %tmp.132 275 74 82 ];
+        %tmp.132 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.133 275 83 102 ];
+        %tmp.133 = getv %tmp.132 :TEXT_JUSTIFY_CENTER;
+        symbol [ Graphics %tmp.134 275 105 113 ];
+        %tmp.134 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.135 275 114 134 ];
+        %tmp.135 = getv %tmp.134 :TEXT_JUSTIFY_VCENTER;
+        %tmp.136 = bitor %tmp.133 %tmp.135;
+        invoke %tmp.123 %tmp.124(%tmp.125, %tmp.126, %tmp.128, %tmp.131, %tmp.136);
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_36_276_8_stop:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_8_276_8_for_incr:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 267 ]
+        %tmp.139 = lgetv %h.7;
+        symbol [ h %tmp.139 267 31 32 ];
+        %tmp.140 = add %tmp.139 1;
+        lputv %h.7 %tmp.140;
+        symbol [ h %h.7 267 31 32 ];
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_8_276_8_for_test;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_267_8_276_8_for_end:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_247_33_277_4_stop:
     }
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc"; @line = 271; @symbol_functiondef = [drawOrbitTracks,271,13,28]; @symbol_param<0> = [dc,271,29,31]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc"; @line = 279; @symbol_functiondef = [drawOrbitTracks,279,13,28]; @symbol_param<0> = [dc,279,29,31]; ]
     function drawOrbitTracks(dc) {
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_271_33_280_4_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 272 8 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_279_33_288_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 280 8 ]
         %tmp.1 = lgetv %dc;
-        symbol [ dc %tmp.1 272 8 10 ];
-        symbol [ setColor %tmp.2 272 11 19 ];
+        symbol [ dc %tmp.1 280 8 10 ];
+        symbol [ setColor %tmp.2 280 11 19 ];
         %tmp.2 = getv function %tmp.1 :setColor;
-        symbol [ _hourColor %tmp.4 272 20 30 ];
+        symbol [ _hourColor %tmp.4 280 20 30 ];
         %tmp.4 = getv ? :_hourColor;
-        symbol [ Graphics %tmp.5 272 32 40 ];
+        symbol [ Graphics %tmp.5 280 32 40 ];
         %tmp.5 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.6 272 41 58 ];
+        symbol [ COLOR_TRANSPARENT %tmp.6 280 41 58 ];
         %tmp.6 = getv %tmp.5 :COLOR_TRANSPARENT;
         invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 273 8 ]
-        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_8_275_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_8_275_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_8_275_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_8_275_8_for_init:
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_8_275_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_8_275_8_for_end" ]
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 281 8 ]
+        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_8_283_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_8_283_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_8_283_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_8_283_8_for_init:
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_8_283_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_8_283_8_for_end" ]
         %h.1 = local;
-        symbol [ h %h.1 273 17 18 ];
+        symbol [ h %h.1 281 17 18 ];
         %tmp.7 = 0;
         lputv %h.1 %tmp.7;
-        symbol [ h %h.1 273 17 18 ];
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_8_275_8_for_test:
+        symbol [ h %h.1 281 17 18 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_8_283_8_for_test:
         %tmp.8 = lgetv %h.1;
-        symbol [ h %tmp.8 273 24 25 ];
+        symbol [ h %tmp.8 281 24 25 ];
         %tmp.9 = 36;
         %tmp.10 = lt %tmp.8 %tmp.9;
-        bf %tmp.10 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_8_275_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_8_275_8_for_begin:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_37_275_8_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 274 12 ]
+        bf %tmp.10 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_8_283_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_8_283_8_for_begin:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_37_283_8_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 282 12 ]
         %tmp.11 = lgetv %dc;
-        symbol [ dc %tmp.11 274 12 14 ];
-        symbol [ drawPoint %tmp.12 274 15 24 ];
+        symbol [ dc %tmp.11 282 12 14 ];
+        symbol [ drawPoint %tmp.12 282 15 24 ];
         %tmp.12 = getv function %tmp.11 :drawPoint;
-        symbol [ _geo %tmp.14 274 25 29 ];
+        symbol [ _geo %tmp.14 282 25 29 ];
         %tmp.14 = getv ? :_geo;
-        symbol [ hourTrackX %tmp.15 274 30 40 ];
+        symbol [ hourTrackX %tmp.15 282 30 40 ];
         %tmp.15 = getv %tmp.14 :hourTrackX;
         %tmp.16 = lgetv %h.1;
-        symbol [ h %tmp.16 274 41 42 ];
+        symbol [ h %tmp.16 282 41 42 ];
         %tmp.17 = agetv %tmp.15 %tmp.16;
-        symbol [ _geo %tmp.19 274 45 49 ];
+        symbol [ _geo %tmp.19 282 45 49 ];
         %tmp.19 = getv ? :_geo;
-        symbol [ hourTrackY %tmp.20 274 50 60 ];
+        symbol [ hourTrackY %tmp.20 282 50 60 ];
         %tmp.20 = getv %tmp.19 :hourTrackY;
         %tmp.21 = lgetv %h.1;
-        symbol [ h %tmp.21 274 61 62 ];
+        symbol [ h %tmp.21 282 61 62 ];
         %tmp.22 = agetv %tmp.20 %tmp.21;
         invoke %tmp.11 %tmp.12(%tmp.17, %tmp.22);
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_37_275_8_stop:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_8_275_8_for_incr:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 273 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_37_283_8_stop:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_8_283_8_for_incr:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 281 ]
         %tmp.25 = lgetv %h.1;
-        symbol [ h %tmp.25 273 32 33 ];
+        symbol [ h %tmp.25 281 32 33 ];
         %tmp.26 = add %tmp.25 1;
         lputv %h.1 %tmp.26;
-        symbol [ h %h.1 273 32 33 ];
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_8_275_8_for_test;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_273_8_275_8_for_end:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 276 8 ]
+        symbol [ h %h.1 281 32 33 ];
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_8_283_8_for_test;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_281_8_283_8_for_end:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 284 8 ]
         %tmp.27 = lgetv %dc;
-        symbol [ dc %tmp.27 276 8 10 ];
-        symbol [ setColor %tmp.28 276 11 19 ];
+        symbol [ dc %tmp.27 284 8 10 ];
+        symbol [ setColor %tmp.28 284 11 19 ];
         %tmp.28 = getv function %tmp.27 :setColor;
-        symbol [ _minColor %tmp.30 276 20 29 ];
+        symbol [ _minColor %tmp.30 284 20 29 ];
         %tmp.30 = getv ? :_minColor;
-        symbol [ Graphics %tmp.31 276 31 39 ];
+        symbol [ Graphics %tmp.31 284 31 39 ];
         %tmp.31 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.32 276 40 57 ];
+        symbol [ COLOR_TRANSPARENT %tmp.32 284 40 57 ];
         %tmp.32 = getv %tmp.31 :COLOR_TRANSPARENT;
         invoke %tmp.27 %tmp.28(%tmp.30, %tmp.32);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 277 8 ]
-        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_8_279_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_8_279_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_8_279_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_8_279_8_for_init:
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_8_279_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_8_279_8_for_end" ]
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 285 8 ]
+        for @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_8_287_8_for_test @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_8_287_8_for_incr @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_8_287_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_8_287_8_for_init:
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_8_287_8_for_begin" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_8_287_8_for_end" ]
         %m.2 = local;
-        symbol [ m %m.2 277 17 18 ];
+        symbol [ m %m.2 285 17 18 ];
         %tmp.33 = 0;
         lputv %m.2 %tmp.33;
-        symbol [ m %m.2 277 17 18 ];
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_8_279_8_for_test:
+        symbol [ m %m.2 285 17 18 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_8_287_8_for_test:
         %tmp.34 = lgetv %m.2;
-        symbol [ m %tmp.34 277 24 25 ];
+        symbol [ m %tmp.34 285 24 25 ];
         %tmp.35 = 60;
         %tmp.36 = lt %tmp.34 %tmp.35;
-        bf %tmp.36 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_8_279_8_for_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_8_279_8_for_begin:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_37_279_8_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 278 12 ]
+        bf %tmp.36 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_8_287_8_for_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_8_287_8_for_begin:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_37_287_8_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 286 12 ]
         %tmp.37 = lgetv %dc;
-        symbol [ dc %tmp.37 278 12 14 ];
-        symbol [ drawPoint %tmp.38 278 15 24 ];
+        symbol [ dc %tmp.37 286 12 14 ];
+        symbol [ drawPoint %tmp.38 286 15 24 ];
         %tmp.38 = getv function %tmp.37 :drawPoint;
-        symbol [ _geo %tmp.40 278 25 29 ];
+        symbol [ _geo %tmp.40 286 25 29 ];
         %tmp.40 = getv ? :_geo;
-        symbol [ minTrackX %tmp.41 278 30 39 ];
+        symbol [ minTrackX %tmp.41 286 30 39 ];
         %tmp.41 = getv %tmp.40 :minTrackX;
         %tmp.42 = lgetv %m.2;
-        symbol [ m %tmp.42 278 40 41 ];
+        symbol [ m %tmp.42 286 40 41 ];
         %tmp.43 = agetv %tmp.41 %tmp.42;
-        symbol [ toNumber %tmp.44 278 43 51 ];
+        symbol [ toNumber %tmp.44 286 43 51 ];
         %tmp.44 = getv function %tmp.43 :toNumber;
         %tmp.45 = invoke %tmp.43 %tmp.44();
-        symbol [ _geo %tmp.47 278 55 59 ];
+        symbol [ _geo %tmp.47 286 55 59 ];
         %tmp.47 = getv ? :_geo;
-        symbol [ minTrackY %tmp.48 278 60 69 ];
+        symbol [ minTrackY %tmp.48 286 60 69 ];
         %tmp.48 = getv %tmp.47 :minTrackY;
         %tmp.49 = lgetv %m.2;
-        symbol [ m %tmp.49 278 70 71 ];
+        symbol [ m %tmp.49 286 70 71 ];
         %tmp.50 = agetv %tmp.48 %tmp.49;
-        symbol [ toNumber %tmp.51 278 73 81 ];
+        symbol [ toNumber %tmp.51 286 73 81 ];
         %tmp.51 = getv function %tmp.50 :toNumber;
         %tmp.52 = invoke %tmp.50 %tmp.51();
         invoke %tmp.37 %tmp.38(%tmp.45, %tmp.52);
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_37_279_8_stop:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_8_279_8_for_incr:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 277 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_37_287_8_stop:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_8_287_8_for_incr:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 285 ]
         %tmp.55 = lgetv %m.2;
-        symbol [ m %tmp.55 277 32 33 ];
+        symbol [ m %tmp.55 285 32 33 ];
         %tmp.56 = add %tmp.55 1;
         lputv %m.2 %tmp.56;
-        symbol [ m %m.2 277 32 33 ];
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_8_279_8_for_test;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_277_8_279_8_for_end:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_271_33_280_4_stop:
+        symbol [ m %m.2 285 32 33 ];
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_8_287_8_for_test;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_285_8_287_8_for_end:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_279_33_288_4_stop:
     }
-    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc"; @line = 283; @symbol_functiondef = [drawDataOverlay,283,13,28]; @symbol_param<0> = [dc,283,29,31]; @symbol_param<1> = [currentMinute,283,33,46]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc"; @line = 291; @symbol_functiondef = [drawDataOverlay,291,13,28]; @symbol_param<0> = [dc,291,29,31]; @symbol_param<1> = [currentMinute,291,33,46]; ]
     function drawDataOverlay(dc, currentMinute) {
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_283_48_301_4_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 284 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_283_48_301_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_283_48_301_4_stop" ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_291_48_309_4_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 292 8 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_291_48_309_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_291_48_309_4_stop" ]
         %greg.1 = local;
-        symbol [ greg %greg.1 284 12 16 ];
-        symbol [ Gregorian %tmp.1 284 19 28 ];
+        symbol [ greg %greg.1 292 12 16 ];
+        symbol [ Gregorian %tmp.1 292 19 28 ];
         %tmp.1 = getm $.Toybox.Time.Gregorian;
-        symbol [ info %tmp.2 284 29 33 ];
+        symbol [ info %tmp.2 292 29 33 ];
         %tmp.2 = getv function %tmp.1 :info;
-        symbol [ Time %tmp.3 284 34 38 ];
+        symbol [ Time %tmp.3 292 34 38 ];
         %tmp.3 = getm $.Toybox.Time;
-        symbol [ now %tmp.4 284 39 42 ];
+        symbol [ now %tmp.4 292 39 42 ];
         %tmp.4 = getv function %tmp.3 :now;
         %tmp.5 = invoke %tmp.3 %tmp.4();
-        symbol [ Time %tmp.6 284 46 50 ];
+        symbol [ Time %tmp.6 292 46 50 ];
         %tmp.6 = getm $.Toybox.Time;
-        symbol [ FORMAT_SHORT %tmp.7 284 51 63 ];
+        symbol [ FORMAT_SHORT %tmp.7 292 51 63 ];
         %tmp.7 = getv %tmp.6 :FORMAT_SHORT;
         %tmp.8 = invoke %tmp.1 %tmp.2(%tmp.5, %tmp.7);
         lputv %greg.1 %tmp.8;
-        symbol [ greg %greg.1 284 12 16 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 285 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_283_48_301_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_283_48_301_4_stop" ]
+        symbol [ greg %greg.1 292 12 16 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 293 8 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_291_48_309_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_291_48_309_4_stop" ]
         %dateStr.2 = local;
-        symbol [ dateStr %dateStr.2 285 12 19 ];
+        symbol [ dateStr %dateStr.2 293 12 19 ];
         %tmp.9 = self;
-        symbol [ getDayCode %tmp.10 285 22 32 ];
+        symbol [ getDayCode %tmp.10 293 22 32 ];
         %tmp.10 = getv function %tmp.9 :getDayCode;
         %tmp.11 = lgetv %greg.1;
-        symbol [ greg %tmp.11 285 33 37 ];
-        symbol [ day_of_week %tmp.12 285 38 49 ];
+        symbol [ greg %tmp.11 293 33 37 ];
+        symbol [ day_of_week %tmp.12 293 38 49 ];
         %tmp.12 = getv %tmp.11 :day_of_week;
         %tmp.13 = invoke %tmp.9 %tmp.10(%tmp.12);
         %tmp.14 = " ";
         %tmp.15 = add %tmp.13 %tmp.14;
         %tmp.16 = lgetv %greg.1;
-        symbol [ greg %tmp.16 285 59 63 ];
-        symbol [ day %tmp.17 285 64 67 ];
+        symbol [ greg %tmp.16 293 59 63 ];
+        symbol [ day %tmp.17 293 64 67 ];
         %tmp.17 = getv %tmp.16 :day;
-        symbol [ format %tmp.18 285 68 74 ];
+        symbol [ format %tmp.18 293 68 74 ];
         %tmp.18 = getv function %tmp.17 :format;
         %tmp.19 = "%02d";
         %tmp.20 = invoke %tmp.17 %tmp.18(%tmp.19);
         %tmp.21 = add %tmp.15 %tmp.20;
         lputv %dateStr.2 %tmp.21;
-        symbol [ dateStr %dateStr.2 285 12 19 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 286 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_283_48_301_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_283_48_301_4_stop" ]
+        symbol [ dateStr %dateStr.2 293 12 19 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 294 8 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_291_48_309_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_291_48_309_4_stop" ]
         %batStr.3 = local;
-        symbol [ batStr %batStr.3 286 12 18 ];
+        symbol [ batStr %batStr.3 294 12 18 ];
         %tmp.22 = self;
-        symbol [ readBatteryPct %tmp.23 286 21 35 ];
+        symbol [ readBatteryPct %tmp.23 294 21 35 ];
         %tmp.23 = getv function %tmp.22 :readBatteryPct;
         %tmp.24 = lgetv %currentMinute;
-        symbol [ currentMinute %tmp.24 286 36 49 ];
+        symbol [ currentMinute %tmp.24 294 36 49 ];
         %tmp.25 = invoke %tmp.22 %tmp.23(%tmp.24);
-        symbol [ format %tmp.26 286 51 57 ];
+        symbol [ format %tmp.26 294 51 57 ];
         %tmp.26 = getv function %tmp.25 :format;
         %tmp.27 = "%d";
         %tmp.28 = invoke %tmp.25 %tmp.26(%tmp.27);
         %tmp.29 = "%";
         %tmp.30 = add %tmp.28 %tmp.29;
         lputv %batStr.3 %tmp.30;
-        symbol [ batStr %batStr.3 286 12 18 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 288 8 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_283_48_301_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_283_48_301_4_stop" ]
+        symbol [ batStr %batStr.3 294 12 18 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 296 8 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_291_48_309_4_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_291_48_309_4_stop" ]
         %textColor.4 = local;
-        symbol [ textColor %textColor.4 288 12 21 ];
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_288_24_288_57_begin:
-        symbol [ _dialBg %tmp.32 288 25 32 ];
+        symbol [ textColor %textColor.4 296 12 21 ];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_296_24_296_57_begin:
+        symbol [ _dialBg %tmp.32 296 25 32 ];
         %tmp.32 = getv ? :_dialBg;
-        symbol [ C_WHITE %tmp.34 288 36 43 ];
+        symbol [ C_WHITE %tmp.34 296 36 43 ];
         %tmp.34 = getv ? :C_WHITE;
         %tmp.35 = eq %tmp.32 %tmp.34;
-        bf %tmp.35 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_288_24_288_57_else_false;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_288_24_288_57_true:
-        symbol [ C_BLACK %tmp.37 288 47 54 ];
+        bf %tmp.35 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_296_24_296_57_else_false;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_296_24_296_57_true:
+        symbol [ C_BLACK %tmp.37 296 47 54 ];
         %tmp.37 = getv ? :C_BLACK;
         push %tmp.37;
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_288_24_288_57_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_288_24_288_57_else_false:
-        symbol [ C_WHITE %tmp.39 288 57 64 ];
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_296_24_296_57_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_296_24_296_57_else_false:
+        symbol [ C_WHITE %tmp.39 296 57 64 ];
         %tmp.39 = getv ? :C_WHITE;
         push %tmp.39;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_288_24_288_57_end:
-        %tmp.40 = phi [%tmp.35 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_288_24_288_57_begin] [%tmp.37 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_288_24_288_57_true] [%tmp.39 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_288_24_288_57_else_false] [%tmp.40 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_288_24_288_57_end];
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_296_24_296_57_end:
+        %tmp.40 = phi [%tmp.35 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_296_24_296_57_begin] [%tmp.37 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_296_24_296_57_true] [%tmp.39 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_296_24_296_57_else_false] [%tmp.40 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_296_24_296_57_end];
         lputv %textColor.4 %tmp.40;
-        symbol [ textColor %textColor.4 288 12 21 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 291 8 ]
-        symbol [ MiniFont %tmp.42 291 8 16 ];
+        symbol [ textColor %textColor.4 296 12 21 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 299 8 ]
+        symbol [ MiniFont %tmp.42 299 8 16 ];
         %tmp.42 = getv ? :MiniFont;
-        symbol [ drawCentered %tmp.43 291 17 29 ];
+        symbol [ drawCentered %tmp.43 299 17 29 ];
         %tmp.43 = getv function %tmp.42 :drawCentered;
         %tmp.44 = lgetv %dc;
-        symbol [ dc %tmp.44 291 30 32 ];
+        symbol [ dc %tmp.44 299 30 32 ];
         %tmp.45 = lgetv %dateStr.2;
-        symbol [ dateStr %tmp.45 291 34 41 ];
-        symbol [ _cx %tmp.47 291 43 46 ];
+        symbol [ dateStr %tmp.45 299 34 41 ];
+        symbol [ _cx %tmp.47 299 43 46 ];
         %tmp.47 = getv ? :_cx;
         %tmp.48 = 79;
         %tmp.49 = 1;
         %tmp.50 = 1;
         %tmp.51 = lgetv %textColor.4;
-        symbol [ textColor %tmp.51 291 58 67 ];
+        symbol [ textColor %tmp.51 299 58 67 ];
         invoke %tmp.42 %tmp.43(%tmp.44, %tmp.45, %tmp.47, %tmp.48, %tmp.49, %tmp.50, %tmp.51);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 294 8 ]
-        symbol [ MiniFont %tmp.53 294 8 16 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 302 8 ]
+        symbol [ MiniFont %tmp.53 302 8 16 ];
         %tmp.53 = getv ? :MiniFont;
-        symbol [ drawCentered %tmp.54 294 17 29 ];
+        symbol [ drawCentered %tmp.54 302 17 29 ];
         %tmp.54 = getv function %tmp.53 :drawCentered;
         %tmp.55 = lgetv %dc;
-        symbol [ dc %tmp.55 294 30 32 ];
+        symbol [ dc %tmp.55 302 30 32 ];
         %tmp.56 = lgetv %batStr.3;
-        symbol [ batStr %tmp.56 294 34 40 ];
-        symbol [ _cx %tmp.58 294 42 45 ];
+        symbol [ batStr %tmp.56 302 34 40 ];
+        symbol [ _cx %tmp.58 302 42 45 ];
         %tmp.58 = getv ? :_cx;
         %tmp.59 = 124;
         %tmp.60 = 1;
         %tmp.61 = 1;
         %tmp.62 = lgetv %textColor.4;
-        symbol [ textColor %tmp.62 294 58 67 ];
+        symbol [ textColor %tmp.62 302 58 67 ];
         invoke %tmp.53 %tmp.54(%tmp.55, %tmp.56, %tmp.58, %tmp.59, %tmp.60, %tmp.61, %tmp.62);
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 297 8 ]
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_297_8_300_8_if_stmt:
-        symbol [ _dataOverlay %tmp.64 297 12 24 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 305 8 ]
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_305_8_308_8_if_stmt:
+        symbol [ _dataOverlay %tmp.64 305 12 24 ];
         %tmp.64 = getv ? :_dataOverlay;
         %tmp.65 = 2;
         %tmp.66 = eq %tmp.64 %tmp.65;
-        bf %tmp.66 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_297_8_300_8_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_297_8_300_8_if_true:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_297_31_300_8_start:
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 298 12 ]
-        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_297_31_300_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_297_31_300_8_stop" ]
+        bf %tmp.66 @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_305_8_308_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_305_8_308_8_if_true:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_305_31_308_8_start:
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 306 12 ]
+        [ "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_305_31_308_8_start" "C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_305_31_308_8_stop" ]
         %hrStr.5 = local;
-        symbol [ hrStr %hrStr.5 298 16 21 ];
+        symbol [ hrStr %hrStr.5 306 16 21 ];
         %tmp.67 = self;
-        symbol [ readHeartRateString %tmp.68 298 24 43 ];
+        symbol [ readHeartRateString %tmp.68 306 24 43 ];
         %tmp.68 = getv function %tmp.67 :readHeartRateString;
         %tmp.69 = invoke %tmp.67 %tmp.68();
         lputv %hrStr.5 %tmp.69;
-        symbol [ hrStr %hrStr.5 298 16 21 ];
-[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 299 12 ]
-        symbol [ MiniFont %tmp.71 299 12 20 ];
+        symbol [ hrStr %hrStr.5 306 16 21 ];
+[ "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc" 307 12 ]
+        symbol [ MiniFont %tmp.71 307 12 20 ];
         %tmp.71 = getv ? :MiniFont;
-        symbol [ drawCentered %tmp.72 299 21 33 ];
+        symbol [ drawCentered %tmp.72 307 21 33 ];
         %tmp.72 = getv function %tmp.71 :drawCentered;
         %tmp.73 = lgetv %dc;
-        symbol [ dc %tmp.73 299 34 36 ];
+        symbol [ dc %tmp.73 307 34 36 ];
         %tmp.74 = lgetv %hrStr.5;
-        symbol [ hrStr %tmp.74 299 38 43 ];
-        symbol [ _cx %tmp.76 299 45 48 ];
+        symbol [ hrStr %tmp.74 307 38 43 ];
+        symbol [ _cx %tmp.76 307 45 48 ];
         %tmp.76 = getv ? :_cx;
         %tmp.77 = 160;
         %tmp.78 = 1;
         %tmp.79 = 1;
         %tmp.80 = lgetv %textColor.4;
-        symbol [ textColor %tmp.80 299 61 70 ];
+        symbol [ textColor %tmp.80 307 61 70 ];
         invoke %tmp.71 %tmp.72(%tmp.73, %tmp.74, %tmp.76, %tmp.77, %tmp.78, %tmp.79, %tmp.80);
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_297_31_300_8_stop:
-        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_297_8_300_8_if_end;
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_297_8_300_8_if_end:
-C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_283_48_301_4_stop:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_305_31_308_8_stop:
+        goto @C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_305_8_308_8_if_end;
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_305_8_308_8_if_end:
+C__Users_Administrator_Local_Sites_Planet_Orbit_FR55_source_PlanetOrbitView_mc_291_48_309_4_stop:
     }
 }
 [ @file = "C:\Users\Administrator\Local Sites\Planet-Orbit-FR55\source\PlanetOrbitView.mc"; @line = 1; ]

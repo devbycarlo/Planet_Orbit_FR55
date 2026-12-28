@@ -205,13 +205,15 @@ class PlanetOrbitView extends BaseFaceView {
         var needHalo = _showOrbitTracks || (_dataOverlay > 0);
 
         // 7. Render the three celestial bodies
-        // Center Sun / axis dot
+        // Center Sun / axis dot — thick outline "O"
+        dc.setPenWidth(3);
         if (needHalo) {
             dc.setColor(_dialBg, _dialBg);
-            dc.fillCircle(_cx, _cy, SUN_RADIUS + 2);
+            dc.drawCircle(_cx, _cy, SUN_RADIUS + 2);
         }
         dc.setColor(_sunColor, _sunColor);
-        dc.fillCircle(_cx, _cy, SUN_RADIUS);
+        dc.drawCircle(_cx, _cy, SUN_RADIUS);
+        dc.setPenWidth(1);
 
         // Inner larger planet = HOUR
         if (needHalo) {
@@ -259,12 +261,18 @@ class PlanetOrbitView extends BaseFaceView {
         }
         dc.setPenWidth(1);
 
-        // Hour numerals 12, 3, 6, 9 on the cardinal large ticks
+        // Hour numerals 12, 3, 6, 9 on cardinal ticks (default Garmin font)
         var hourLabels = ["12", "3", "6", "9"];
         var idxs = [0, 3, 6, 9];
         for (var h = 0; h < 4; h++) {
             var n = idxs[h];
-            MiniFont.drawCentered(dc, hourLabels[h], _geo.fiveNumX[n], _geo.fiveNumY[n] - 2, 3, 1, _tickColor);
+            var drawX = _geo.fiveNumX[n];
+            var drawY = _geo.fiveNumY[n];
+            if (hourLabels[h] == "6") {
+                drawX = 100;
+                drawY = 196;
+            }
+            dc.drawText(drawX, drawY, Graphics.FONT_SMALL, hourLabels[h], Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
         }
     }
 

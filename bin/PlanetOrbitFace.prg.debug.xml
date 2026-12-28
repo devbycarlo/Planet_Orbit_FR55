@@ -189,176 +189,183 @@
         <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="15" lineNum="127" parent="globals/PlanetOrbitView" pc="268441065" symbol="readNumberProp"/>
         <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="15" lineNum="129" parent="globals/PlanetOrbitView" pc="268441080" symbol="readNumberProp"/>
         <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="15" lineNum="131" parent="globals/PlanetOrbitView" pc="268441096" symbol="readNumberProp"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="245" parent="globals/PlanetOrbitView" pc="268441099" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="246" parent="globals/PlanetOrbitView" pc="268441103" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="248" parent="globals/PlanetOrbitView" pc="268441128" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="249" parent="globals/PlanetOrbitView" pc="268441144" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="250" parent="globals/PlanetOrbitView" pc="268441182" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="253" parent="globals/PlanetOrbitView" pc="268441220" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="254" parent="globals/PlanetOrbitView" pc="268441237" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="255" parent="globals/PlanetOrbitView" pc="268441255" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="256" parent="globals/PlanetOrbitView" pc="268441299" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="258" parent="globals/PlanetOrbitView" pc="268441305" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="260" parent="globals/PlanetOrbitView" pc="268441374" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="263" parent="globals/PlanetOrbitView" pc="268441391" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="264" parent="globals/PlanetOrbitView" pc="268441451" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="265" parent="globals/PlanetOrbitView" pc="268441511" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="266" parent="globals/PlanetOrbitView" pc="268441529" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="267" parent="globals/PlanetOrbitView" pc="268441536" symbol="drawChapterRing"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="87" parent="globals/PlanetOrbitView" pc="268441631" symbol="reloadSettings"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="88" parent="globals/PlanetOrbitView" pc="268441633" symbol="reloadSettings"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="89" parent="globals/PlanetOrbitView" pc="268441662" symbol="reloadSettings"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="90" parent="globals/PlanetOrbitView" pc="268441691" symbol="reloadSettings"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="91" parent="globals/PlanetOrbitView" pc="268441717" symbol="reloadSettings"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="92" parent="globals/PlanetOrbitView" pc="268441746" symbol="reloadSettings"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="93" parent="globals/PlanetOrbitView" pc="268441775" symbol="reloadSettings"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="94" parent="globals/PlanetOrbitView" pc="268441801" symbol="reloadSettings"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="95" parent="globals/PlanetOrbitView" pc="268441821" symbol="reloadSettings"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="283" parent="globals/PlanetOrbitView" pc="268441834" symbol="drawDataOverlay"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="284" parent="globals/PlanetOrbitView" pc="268441838" symbol="drawDataOverlay"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="285" parent="globals/PlanetOrbitView" pc="268441875" symbol="drawDataOverlay"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="286" parent="globals/PlanetOrbitView" pc="268441925" symbol="drawDataOverlay"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="288" parent="globals/PlanetOrbitView" pc="268441960" symbol="drawDataOverlay"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="291" parent="globals/PlanetOrbitView" pc="268441992" symbol="drawDataOverlay"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="294" parent="globals/PlanetOrbitView" pc="268442037" symbol="drawDataOverlay"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="297" parent="globals/PlanetOrbitView" pc="268442082" symbol="drawDataOverlay"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="298" parent="globals/PlanetOrbitView" pc="268442099" symbol="drawDataOverlay"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="299" parent="globals/PlanetOrbitView" pc="268442112" symbol="drawDataOverlay"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="70" parent="globals/PlanetOrbitView" pc="268442161" symbol="onLayout"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="71" parent="globals/PlanetOrbitView" pc="268442163" symbol="onLayout"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="72" parent="globals/PlanetOrbitView" pc="268442188" symbol="onLayout"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="73" parent="globals/PlanetOrbitView" pc="268442213" symbol="onLayout"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="74" parent="globals/PlanetOrbitView" pc="268442243" symbol="onLayout"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="80" parent="globals/PlanetOrbitView" pc="268442312" symbol="onLayout"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="84" parent="globals/PlanetOrbitView" pc="268442345" symbol="onLayout"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="271" parent="globals/PlanetOrbitView" pc="268442364" symbol="drawOrbitTracks"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="272" parent="globals/PlanetOrbitView" pc="268442368" symbol="drawOrbitTracks"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="273" parent="globals/PlanetOrbitView" pc="268442393" symbol="drawOrbitTracks"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="274" parent="globals/PlanetOrbitView" pc="268442411" symbol="drawOrbitTracks"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="276" parent="globals/PlanetOrbitView" pc="268442470" symbol="drawOrbitTracks"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="277" parent="globals/PlanetOrbitView" pc="268442495" symbol="drawOrbitTracks"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="278" parent="globals/PlanetOrbitView" pc="268442513" symbol="drawOrbitTracks"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="21" lineNum="134" parent="globals/PlanetOrbitView" pc="268442591" symbol="readBoolProp"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="21" lineNum="136" parent="globals/PlanetOrbitView" pc="268442595" symbol="readBoolProp"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="21" lineNum="137" parent="globals/PlanetOrbitView" pc="268442614" symbol="readBoolProp"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="21" lineNum="138" parent="globals/PlanetOrbitView" pc="268442639" symbol="readBoolProp"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="21" lineNum="140" parent="globals/PlanetOrbitView" pc="268442654" symbol="readBoolProp"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="21" lineNum="142" parent="globals/PlanetOrbitView" pc="268442670" symbol="readBoolProp"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="22" lineNum="65" parent="globals/PlanetOrbitView" pc="268442673" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="22" lineNum="66" parent="globals/PlanetOrbitView" pc="268442675" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="22" lineNum="67" parent="globals/PlanetOrbitView" pc="268442693" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="145" parent="globals/PlanetOrbitView" pc="268442706" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="146" parent="globals/PlanetOrbitView" pc="268442710" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="147" parent="globals/PlanetOrbitView" pc="268442722" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="151" parent="globals/PlanetOrbitView" pc="268442739" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="152" parent="globals/PlanetOrbitView" pc="268442761" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="153" parent="globals/PlanetOrbitView" pc="268442783" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="154" parent="globals/PlanetOrbitView" pc="268442795" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="157" parent="globals/PlanetOrbitView" pc="268442799" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="158" parent="globals/PlanetOrbitView" pc="268442816" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="160" parent="globals/PlanetOrbitView" pc="268442841" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="161" parent="globals/PlanetOrbitView" pc="268442852" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="165" parent="globals/PlanetOrbitView" pc="268442869" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="166" parent="globals/PlanetOrbitView" pc="268442897" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="169" parent="globals/PlanetOrbitView" pc="268442909" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="172" parent="globals/PlanetOrbitView" pc="268442923" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="173" parent="globals/PlanetOrbitView" pc="268442951" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="175" parent="globals/PlanetOrbitView" pc="268442984" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="176" parent="globals/PlanetOrbitView" pc="268442995" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="177" parent="globals/PlanetOrbitView" pc="268443012" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="178" parent="globals/PlanetOrbitView" pc="268443037" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="182" parent="globals/PlanetOrbitView" pc="268443073" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="183" parent="globals/PlanetOrbitView" pc="268443084" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="187" parent="globals/PlanetOrbitView" pc="268443101" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="188" parent="globals/PlanetOrbitView" pc="268443118" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="192" parent="globals/PlanetOrbitView" pc="268443143" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="193" parent="globals/PlanetOrbitView" pc="268443174" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="194" parent="globals/PlanetOrbitView" pc="268443193" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="196" parent="globals/PlanetOrbitView" pc="268443222" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="199" parent="globals/PlanetOrbitView" pc="268443244" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="200" parent="globals/PlanetOrbitView" pc="268443272" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="202" parent="globals/PlanetOrbitView" pc="268443300" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="203" parent="globals/PlanetOrbitView" pc="268443326" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="205" parent="globals/PlanetOrbitView" pc="268443352" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="209" parent="globals/PlanetOrbitView" pc="268443382" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="210" parent="globals/PlanetOrbitView" pc="268443387" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="211" parent="globals/PlanetOrbitView" pc="268443415" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="213" parent="globals/PlanetOrbitView" pc="268443451" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="214" parent="globals/PlanetOrbitView" pc="268443479" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="217" parent="globals/PlanetOrbitView" pc="268443512" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="218" parent="globals/PlanetOrbitView" pc="268443517" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="219" parent="globals/PlanetOrbitView" pc="268443545" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="221" parent="globals/PlanetOrbitView" pc="268443581" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="222" parent="globals/PlanetOrbitView" pc="268443609" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="225" parent="globals/PlanetOrbitView" pc="268443642" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="226" parent="globals/PlanetOrbitView" pc="268443647" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="227" parent="globals/PlanetOrbitView" pc="268443675" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="229" parent="globals/PlanetOrbitView" pc="268443711" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="230" parent="globals/PlanetOrbitView" pc="268443739" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="233" parent="globals/PlanetOrbitView" pc="268443772" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="234" parent="globals/PlanetOrbitView" pc="268443801" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="235" parent="globals/PlanetOrbitView" pc="268443835" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="236" parent="globals/PlanetOrbitView" pc="268443861" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="237" parent="globals/PlanetOrbitView" pc="268443889" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="238" parent="globals/PlanetOrbitView" pc="268443922" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="239" parent="globals/PlanetOrbitView" pc="268443950" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="242" parent="globals/PlanetOrbitView" pc="268443986" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="24" lineNum="33" parent="globals/BaseFaceView" pc="268443997" symbol="onExitSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="24" lineNum="34" parent="globals/BaseFaceView" pc="268443999" symbol="onExitSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="24" lineNum="35" parent="globals/BaseFaceView" pc="268444009" symbol="onExitSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="24" lineNum="36" parent="globals/BaseFaceView" pc="268444021" symbol="onExitSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="60" parent="globals/BaseFaceView" pc="268444038" symbol="readBatteryPct"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="61" parent="globals/BaseFaceView" pc="268444042" symbol="readBatteryPct"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="62" parent="globals/BaseFaceView" pc="268444073" symbol="readBatteryPct"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="63" parent="globals/BaseFaceView" pc="268444105" symbol="readBatteryPct"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="63" parent="globals/BaseFaceView" pc="268444116" symbol="readBatteryPct"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="64" parent="globals/BaseFaceView" pc="268444126" symbol="readBatteryPct"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="64" parent="globals/BaseFaceView" pc="268444137" symbol="readBatteryPct"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="65" parent="globals/BaseFaceView" pc="268444147" symbol="readBatteryPct"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="66" parent="globals/BaseFaceView" pc="268444157" symbol="readBatteryPct"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="68" parent="globals/BaseFaceView" pc="268444170" symbol="readBatteryPct"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="26" lineNum="23" parent="globals/BaseFaceView" pc="268444179" symbol="onShow"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="26" lineNum="24" parent="globals/BaseFaceView" pc="268444181" symbol="onShow"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="27" lineNum="72" parent="globals/BaseFaceView" pc="268444194" symbol="readHeartRateString"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="27" lineNum="73" parent="globals/BaseFaceView" pc="268444198" symbol="readHeartRateString"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="27" lineNum="74" parent="globals/BaseFaceView" pc="268444215" symbol="readHeartRateString"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="27" lineNum="75" parent="globals/BaseFaceView" pc="268444235" symbol="readHeartRateString"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="27" lineNum="77" parent="globals/BaseFaceView" pc="268444261" symbol="readHeartRateString"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="28" lineNum="42" parent="globals/BaseFaceView" pc="268444267" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="28" lineNum="43" parent="globals/BaseFaceView" pc="268444269" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="28" lineNum="44" parent="globals/BaseFaceView" pc="268444282" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="28" lineNum="45" parent="globals/BaseFaceView" pc="268444295" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="29" lineNum="27" parent="globals/BaseFaceView" pc="268444309" symbol="onEnterSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="29" lineNum="28" parent="globals/BaseFaceView" pc="268444311" symbol="onEnterSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="29" lineNum="29" parent="globals/BaseFaceView" pc="268444321" symbol="onEnterSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="29" lineNum="30" parent="globals/BaseFaceView" pc="268444333" symbol="onEnterSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="49" parent="globals/BaseFaceView" pc="268444350" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="50" parent="globals/BaseFaceView" pc="268444352" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="50" parent="globals/BaseFaceView" pc="268444363" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="51" parent="globals/BaseFaceView" pc="268444372" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="51" parent="globals/BaseFaceView" pc="268444383" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="52" parent="globals/BaseFaceView" pc="268444392" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="52" parent="globals/BaseFaceView" pc="268444403" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="53" parent="globals/BaseFaceView" pc="268444412" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="53" parent="globals/BaseFaceView" pc="268444423" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="54" parent="globals/BaseFaceView" pc="268444432" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="54" parent="globals/BaseFaceView" pc="268444443" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="55" parent="globals/BaseFaceView" pc="268444452" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="55" parent="globals/BaseFaceView" pc="268444463" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="56" parent="globals/BaseFaceView" pc="268444472" symbol="getDayCode"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="31" lineNum="19" parent="globals/BaseFaceView" pc="268444479" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="31" lineNum="20" parent="globals/BaseFaceView" pc="268444481" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="33" lineNum="14" parent="globals/PlanetOrbitApp" pc="268444500" symbol="onStart"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="34" lineNum="25" parent="globals/PlanetOrbitApp" pc="268444503" symbol="onSettingsChanged"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="34" lineNum="26" parent="globals/PlanetOrbitApp" pc="268444505" symbol="onSettingsChanged"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="34" lineNum="27" parent="globals/PlanetOrbitApp" pc="268444518" symbol="onSettingsChanged"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="34" lineNum="29" parent="globals/PlanetOrbitApp" pc="268444539" symbol="onSettingsChanged"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="35" lineNum="20" parent="globals/PlanetOrbitApp" pc="268444556" symbol="getInitialView"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="35" lineNum="21" parent="globals/PlanetOrbitApp" pc="268444558" symbol="getInitialView"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="35" lineNum="22" parent="globals/PlanetOrbitApp" pc="268444588" symbol="getInitialView"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="36" lineNum="10" parent="globals/PlanetOrbitApp" pc="268444611" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="36" lineNum="11" parent="globals/PlanetOrbitApp" pc="268444613" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="37" lineNum="17" parent="globals/PlanetOrbitApp" pc="268444632" symbol="onStop"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="247" parent="globals/PlanetOrbitView" pc="268441099" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="248" parent="globals/PlanetOrbitView" pc="268441103" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="250" parent="globals/PlanetOrbitView" pc="268441128" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="251" parent="globals/PlanetOrbitView" pc="268441144" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="252" parent="globals/PlanetOrbitView" pc="268441182" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="255" parent="globals/PlanetOrbitView" pc="268441220" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="256" parent="globals/PlanetOrbitView" pc="268441237" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="257" parent="globals/PlanetOrbitView" pc="268441255" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="258" parent="globals/PlanetOrbitView" pc="268441299" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="260" parent="globals/PlanetOrbitView" pc="268441305" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="262" parent="globals/PlanetOrbitView" pc="268441374" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="265" parent="globals/PlanetOrbitView" pc="268441391" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="266" parent="globals/PlanetOrbitView" pc="268441451" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="267" parent="globals/PlanetOrbitView" pc="268441511" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="268" parent="globals/PlanetOrbitView" pc="268441529" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="269" parent="globals/PlanetOrbitView" pc="268441536" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="270" parent="globals/PlanetOrbitView" pc="268441555" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="271" parent="globals/PlanetOrbitView" pc="268441574" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="272" parent="globals/PlanetOrbitView" pc="268441588" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="273" parent="globals/PlanetOrbitView" pc="268441595" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="16" lineNum="275" parent="globals/PlanetOrbitView" pc="268441605" symbol="drawChapterRing"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="87" parent="globals/PlanetOrbitView" pc="268441650" symbol="reloadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="88" parent="globals/PlanetOrbitView" pc="268441652" symbol="reloadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="89" parent="globals/PlanetOrbitView" pc="268441681" symbol="reloadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="90" parent="globals/PlanetOrbitView" pc="268441710" symbol="reloadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="91" parent="globals/PlanetOrbitView" pc="268441736" symbol="reloadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="92" parent="globals/PlanetOrbitView" pc="268441765" symbol="reloadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="93" parent="globals/PlanetOrbitView" pc="268441794" symbol="reloadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="94" parent="globals/PlanetOrbitView" pc="268441820" symbol="reloadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="17" lineNum="95" parent="globals/PlanetOrbitView" pc="268441840" symbol="reloadSettings"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="291" parent="globals/PlanetOrbitView" pc="268441853" symbol="drawDataOverlay"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="292" parent="globals/PlanetOrbitView" pc="268441857" symbol="drawDataOverlay"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="293" parent="globals/PlanetOrbitView" pc="268441894" symbol="drawDataOverlay"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="294" parent="globals/PlanetOrbitView" pc="268441944" symbol="drawDataOverlay"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="296" parent="globals/PlanetOrbitView" pc="268441979" symbol="drawDataOverlay"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="299" parent="globals/PlanetOrbitView" pc="268442011" symbol="drawDataOverlay"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="302" parent="globals/PlanetOrbitView" pc="268442056" symbol="drawDataOverlay"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="305" parent="globals/PlanetOrbitView" pc="268442101" symbol="drawDataOverlay"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="306" parent="globals/PlanetOrbitView" pc="268442118" symbol="drawDataOverlay"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="18" lineNum="307" parent="globals/PlanetOrbitView" pc="268442131" symbol="drawDataOverlay"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="70" parent="globals/PlanetOrbitView" pc="268442180" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="71" parent="globals/PlanetOrbitView" pc="268442182" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="72" parent="globals/PlanetOrbitView" pc="268442207" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="73" parent="globals/PlanetOrbitView" pc="268442232" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="74" parent="globals/PlanetOrbitView" pc="268442262" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="80" parent="globals/PlanetOrbitView" pc="268442331" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="19" lineNum="84" parent="globals/PlanetOrbitView" pc="268442364" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="279" parent="globals/PlanetOrbitView" pc="268442383" symbol="drawOrbitTracks"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="280" parent="globals/PlanetOrbitView" pc="268442387" symbol="drawOrbitTracks"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="281" parent="globals/PlanetOrbitView" pc="268442412" symbol="drawOrbitTracks"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="282" parent="globals/PlanetOrbitView" pc="268442430" symbol="drawOrbitTracks"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="284" parent="globals/PlanetOrbitView" pc="268442489" symbol="drawOrbitTracks"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="285" parent="globals/PlanetOrbitView" pc="268442514" symbol="drawOrbitTracks"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="20" lineNum="286" parent="globals/PlanetOrbitView" pc="268442532" symbol="drawOrbitTracks"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="21" lineNum="134" parent="globals/PlanetOrbitView" pc="268442610" symbol="readBoolProp"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="21" lineNum="136" parent="globals/PlanetOrbitView" pc="268442614" symbol="readBoolProp"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="21" lineNum="137" parent="globals/PlanetOrbitView" pc="268442633" symbol="readBoolProp"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="21" lineNum="138" parent="globals/PlanetOrbitView" pc="268442658" symbol="readBoolProp"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="21" lineNum="140" parent="globals/PlanetOrbitView" pc="268442673" symbol="readBoolProp"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="21" lineNum="142" parent="globals/PlanetOrbitView" pc="268442689" symbol="readBoolProp"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="22" lineNum="65" parent="globals/PlanetOrbitView" pc="268442692" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="22" lineNum="66" parent="globals/PlanetOrbitView" pc="268442694" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="22" lineNum="67" parent="globals/PlanetOrbitView" pc="268442712" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="145" parent="globals/PlanetOrbitView" pc="268442725" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="146" parent="globals/PlanetOrbitView" pc="268442729" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="147" parent="globals/PlanetOrbitView" pc="268442741" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="151" parent="globals/PlanetOrbitView" pc="268442758" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="152" parent="globals/PlanetOrbitView" pc="268442780" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="153" parent="globals/PlanetOrbitView" pc="268442802" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="154" parent="globals/PlanetOrbitView" pc="268442814" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="157" parent="globals/PlanetOrbitView" pc="268442818" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="158" parent="globals/PlanetOrbitView" pc="268442835" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="160" parent="globals/PlanetOrbitView" pc="268442860" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="161" parent="globals/PlanetOrbitView" pc="268442871" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="165" parent="globals/PlanetOrbitView" pc="268442888" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="166" parent="globals/PlanetOrbitView" pc="268442916" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="169" parent="globals/PlanetOrbitView" pc="268442928" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="172" parent="globals/PlanetOrbitView" pc="268442942" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="173" parent="globals/PlanetOrbitView" pc="268442970" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="175" parent="globals/PlanetOrbitView" pc="268443003" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="176" parent="globals/PlanetOrbitView" pc="268443014" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="177" parent="globals/PlanetOrbitView" pc="268443031" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="178" parent="globals/PlanetOrbitView" pc="268443056" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="182" parent="globals/PlanetOrbitView" pc="268443092" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="183" parent="globals/PlanetOrbitView" pc="268443103" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="187" parent="globals/PlanetOrbitView" pc="268443120" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="188" parent="globals/PlanetOrbitView" pc="268443137" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="192" parent="globals/PlanetOrbitView" pc="268443162" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="193" parent="globals/PlanetOrbitView" pc="268443193" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="194" parent="globals/PlanetOrbitView" pc="268443212" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="196" parent="globals/PlanetOrbitView" pc="268443241" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="199" parent="globals/PlanetOrbitView" pc="268443263" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="200" parent="globals/PlanetOrbitView" pc="268443291" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="202" parent="globals/PlanetOrbitView" pc="268443319" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="203" parent="globals/PlanetOrbitView" pc="268443345" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="205" parent="globals/PlanetOrbitView" pc="268443371" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="209" parent="globals/PlanetOrbitView" pc="268443401" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="210" parent="globals/PlanetOrbitView" pc="268443418" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="211" parent="globals/PlanetOrbitView" pc="268443423" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="212" parent="globals/PlanetOrbitView" pc="268443451" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="214" parent="globals/PlanetOrbitView" pc="268443487" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="215" parent="globals/PlanetOrbitView" pc="268443515" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="216" parent="globals/PlanetOrbitView" pc="268443548" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="219" parent="globals/PlanetOrbitView" pc="268443565" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="220" parent="globals/PlanetOrbitView" pc="268443570" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="221" parent="globals/PlanetOrbitView" pc="268443598" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="223" parent="globals/PlanetOrbitView" pc="268443634" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="224" parent="globals/PlanetOrbitView" pc="268443662" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="227" parent="globals/PlanetOrbitView" pc="268443695" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="228" parent="globals/PlanetOrbitView" pc="268443700" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="229" parent="globals/PlanetOrbitView" pc="268443728" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="231" parent="globals/PlanetOrbitView" pc="268443764" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="232" parent="globals/PlanetOrbitView" pc="268443792" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="235" parent="globals/PlanetOrbitView" pc="268443825" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="236" parent="globals/PlanetOrbitView" pc="268443854" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="237" parent="globals/PlanetOrbitView" pc="268443888" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="238" parent="globals/PlanetOrbitView" pc="268443914" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="239" parent="globals/PlanetOrbitView" pc="268443942" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="240" parent="globals/PlanetOrbitView" pc="268443975" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="241" parent="globals/PlanetOrbitView" pc="268444003" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitView.mc" id="23" lineNum="244" parent="globals/PlanetOrbitView" pc="268444039" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="24" lineNum="33" parent="globals/BaseFaceView" pc="268444050" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="24" lineNum="34" parent="globals/BaseFaceView" pc="268444052" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="24" lineNum="35" parent="globals/BaseFaceView" pc="268444062" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="24" lineNum="36" parent="globals/BaseFaceView" pc="268444074" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="60" parent="globals/BaseFaceView" pc="268444091" symbol="readBatteryPct"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="61" parent="globals/BaseFaceView" pc="268444095" symbol="readBatteryPct"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="62" parent="globals/BaseFaceView" pc="268444126" symbol="readBatteryPct"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="63" parent="globals/BaseFaceView" pc="268444158" symbol="readBatteryPct"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="63" parent="globals/BaseFaceView" pc="268444169" symbol="readBatteryPct"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="64" parent="globals/BaseFaceView" pc="268444179" symbol="readBatteryPct"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="64" parent="globals/BaseFaceView" pc="268444190" symbol="readBatteryPct"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="65" parent="globals/BaseFaceView" pc="268444200" symbol="readBatteryPct"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="66" parent="globals/BaseFaceView" pc="268444210" symbol="readBatteryPct"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="25" lineNum="68" parent="globals/BaseFaceView" pc="268444223" symbol="readBatteryPct"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="26" lineNum="23" parent="globals/BaseFaceView" pc="268444232" symbol="onShow"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="26" lineNum="24" parent="globals/BaseFaceView" pc="268444234" symbol="onShow"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="27" lineNum="72" parent="globals/BaseFaceView" pc="268444247" symbol="readHeartRateString"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="27" lineNum="73" parent="globals/BaseFaceView" pc="268444251" symbol="readHeartRateString"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="27" lineNum="74" parent="globals/BaseFaceView" pc="268444268" symbol="readHeartRateString"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="27" lineNum="75" parent="globals/BaseFaceView" pc="268444288" symbol="readHeartRateString"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="27" lineNum="77" parent="globals/BaseFaceView" pc="268444314" symbol="readHeartRateString"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="28" lineNum="42" parent="globals/BaseFaceView" pc="268444320" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="28" lineNum="43" parent="globals/BaseFaceView" pc="268444322" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="28" lineNum="44" parent="globals/BaseFaceView" pc="268444335" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="28" lineNum="45" parent="globals/BaseFaceView" pc="268444348" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="29" lineNum="27" parent="globals/BaseFaceView" pc="268444362" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="29" lineNum="28" parent="globals/BaseFaceView" pc="268444364" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="29" lineNum="29" parent="globals/BaseFaceView" pc="268444374" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="29" lineNum="30" parent="globals/BaseFaceView" pc="268444386" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="49" parent="globals/BaseFaceView" pc="268444403" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="50" parent="globals/BaseFaceView" pc="268444405" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="50" parent="globals/BaseFaceView" pc="268444416" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="51" parent="globals/BaseFaceView" pc="268444425" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="51" parent="globals/BaseFaceView" pc="268444436" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="52" parent="globals/BaseFaceView" pc="268444445" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="52" parent="globals/BaseFaceView" pc="268444456" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="53" parent="globals/BaseFaceView" pc="268444465" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="53" parent="globals/BaseFaceView" pc="268444476" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="54" parent="globals/BaseFaceView" pc="268444485" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="54" parent="globals/BaseFaceView" pc="268444496" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="55" parent="globals/BaseFaceView" pc="268444505" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="55" parent="globals/BaseFaceView" pc="268444516" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="30" lineNum="56" parent="globals/BaseFaceView" pc="268444525" symbol="getDayCode"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="31" lineNum="19" parent="globals/BaseFaceView" pc="268444532" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\BaseFaceView.mc" id="31" lineNum="20" parent="globals/BaseFaceView" pc="268444534" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="33" lineNum="14" parent="globals/PlanetOrbitApp" pc="268444553" symbol="onStart"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="34" lineNum="25" parent="globals/PlanetOrbitApp" pc="268444556" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="34" lineNum="26" parent="globals/PlanetOrbitApp" pc="268444558" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="34" lineNum="27" parent="globals/PlanetOrbitApp" pc="268444571" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="34" lineNum="29" parent="globals/PlanetOrbitApp" pc="268444592" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="35" lineNum="20" parent="globals/PlanetOrbitApp" pc="268444609" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="35" lineNum="21" parent="globals/PlanetOrbitApp" pc="268444611" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="35" lineNum="22" parent="globals/PlanetOrbitApp" pc="268444641" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="36" lineNum="10" parent="globals/PlanetOrbitApp" pc="268444664" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="36" lineNum="11" parent="globals/PlanetOrbitApp" pc="268444666" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\Planet-Orbit-FR55\\source\\PlanetOrbitApp.mc" id="37" lineNum="17" parent="globals/PlanetOrbitApp" pc="268444685" symbol="onStop"/>
     </pcToLineNum>
     <symbolTable>
         <entry id="8388639" module="true" symbol="Graphics"/>
@@ -544,46 +551,48 @@
         <entry arg="true" endPc="268441098" name="fallback" stackId="2" startPc="268441017"/>
         <entry endPc="268441073" name="val" stackId="3" startPc="268441021"/>
         <entry endPc="268441090" name="ex" stackId="4" startPc="268441080"/>
-        <entry arg="true" endPc="268441630" name="dc" stackId="1" startPc="268441099"/>
-        <entry endPc="268441629" name="useConcept" stackId="2" startPc="268441103"/>
-        <entry endPc="268441629" name="tickEndX" stackId="3" startPc="268441103"/>
-        <entry endPc="268441629" name="tickEndY" stackId="4" startPc="268441103"/>
+        <entry arg="true" endPc="268441649" name="dc" stackId="1" startPc="268441099"/>
+        <entry endPc="268441648" name="useConcept" stackId="2" startPc="268441103"/>
+        <entry endPc="268441648" name="tickEndX" stackId="3" startPc="268441103"/>
+        <entry endPc="268441648" name="tickEndY" stackId="4" startPc="268441103"/>
         <entry endPc="268441373" name="j" stackId="5" startPc="268441255"/>
-        <entry endPc="268441629" name="hourLabels" stackId="6" startPc="268441103"/>
-        <entry endPc="268441629" name="idxs" stackId="7" startPc="268441103"/>
-        <entry endPc="268441629" name="h" stackId="8" startPc="268441529"/>
-        <entry endPc="268441616" name="n" stackId="9" startPc="268441529"/>
-        <entry arg="true" endPc="268442160" name="dc" stackId="1" startPc="268441834"/>
-        <entry arg="true" endPc="268442160" name="currentMinute" stackId="2" startPc="268441834"/>
-        <entry endPc="268442159" name="greg" stackId="3" startPc="268441838"/>
-        <entry endPc="268442159" name="dateStr" stackId="4" startPc="268441838"/>
-        <entry endPc="268442159" name="batStr" stackId="5" startPc="268441838"/>
-        <entry endPc="268442159" name="textColor" stackId="6" startPc="268441838"/>
-        <entry endPc="268442156" name="hrStr" stackId="7" startPc="268442099"/>
-        <entry arg="true" endPc="268442363" name="dc" stackId="1" startPc="268442161"/>
-        <entry arg="true" endPc="268442590" name="dc" stackId="1" startPc="268442364"/>
-        <entry endPc="268442469" name="h" stackId="2" startPc="268442411"/>
-        <entry endPc="268442589" name="m" stackId="3" startPc="268442513"/>
-        <entry arg="true" endPc="268442672" name="key" stackId="1" startPc="268442591"/>
-        <entry arg="true" endPc="268442672" name="fallback" stackId="2" startPc="268442591"/>
-        <entry endPc="268442647" name="val" stackId="3" startPc="268442595"/>
-        <entry endPc="268442664" name="ex" stackId="4" startPc="268442654"/>
-        <entry arg="true" endPc="268443996" name="dc" stackId="1" startPc="268442706"/>
-        <entry endPc="268443995" name="clockTime" stackId="2" startPc="268442710"/>
-        <entry endPc="268443995" name="minuteKey" stackId="3" startPc="268442710"/>
-        <entry endPc="268443995" name="hourFrac" stackId="4" startPc="268442710"/>
-        <entry endPc="268443995" name="minFrac" stackId="5" startPc="268442710"/>
-        <entry endPc="268443995" name="hourAngle" stackId="6" startPc="268442710"/>
-        <entry endPc="268443995" name="minAngle" stackId="7" startPc="268442710"/>
-        <entry endPc="268443995" name="hourPt" stackId="8" startPc="268442710"/>
-        <entry endPc="268443995" name="minPt" stackId="9" startPc="268442710"/>
-        <entry endPc="268443995" name="needHalo" stackId="10" startPc="268442710"/>
-        <entry endPc="268443982" name="secAngle" stackId="11" startPc="268443801"/>
-        <entry endPc="268443982" name="secPt" stackId="12" startPc="268443801"/>
-        <entry arg="true" endPc="268444178" name="currentMinute" stackId="1" startPc="268444038"/>
-        <entry endPc="268444166" name="pct" stackId="2" startPc="268444073"/>
-        <entry endPc="268444266" name="info" stackId="1" startPc="268444198"/>
-        <entry arg="true" endPc="268444478" name="dow" stackId="1" startPc="268444350"/>
+        <entry endPc="268441648" name="hourLabels" stackId="6" startPc="268441103"/>
+        <entry endPc="268441648" name="idxs" stackId="7" startPc="268441103"/>
+        <entry endPc="268441648" name="h" stackId="8" startPc="268441529"/>
+        <entry endPc="268441635" name="n" stackId="9" startPc="268441529"/>
+        <entry endPc="268441635" name="drawX" stackId="10" startPc="268441529"/>
+        <entry endPc="268441635" name="drawY" stackId="11" startPc="268441529"/>
+        <entry arg="true" endPc="268442179" name="dc" stackId="1" startPc="268441853"/>
+        <entry arg="true" endPc="268442179" name="currentMinute" stackId="2" startPc="268441853"/>
+        <entry endPc="268442178" name="greg" stackId="3" startPc="268441857"/>
+        <entry endPc="268442178" name="dateStr" stackId="4" startPc="268441857"/>
+        <entry endPc="268442178" name="batStr" stackId="5" startPc="268441857"/>
+        <entry endPc="268442178" name="textColor" stackId="6" startPc="268441857"/>
+        <entry endPc="268442175" name="hrStr" stackId="7" startPc="268442118"/>
+        <entry arg="true" endPc="268442382" name="dc" stackId="1" startPc="268442180"/>
+        <entry arg="true" endPc="268442609" name="dc" stackId="1" startPc="268442383"/>
+        <entry endPc="268442488" name="h" stackId="2" startPc="268442430"/>
+        <entry endPc="268442608" name="m" stackId="3" startPc="268442532"/>
+        <entry arg="true" endPc="268442691" name="key" stackId="1" startPc="268442610"/>
+        <entry arg="true" endPc="268442691" name="fallback" stackId="2" startPc="268442610"/>
+        <entry endPc="268442666" name="val" stackId="3" startPc="268442614"/>
+        <entry endPc="268442683" name="ex" stackId="4" startPc="268442673"/>
+        <entry arg="true" endPc="268444049" name="dc" stackId="1" startPc="268442725"/>
+        <entry endPc="268444048" name="clockTime" stackId="2" startPc="268442729"/>
+        <entry endPc="268444048" name="minuteKey" stackId="3" startPc="268442729"/>
+        <entry endPc="268444048" name="hourFrac" stackId="4" startPc="268442729"/>
+        <entry endPc="268444048" name="minFrac" stackId="5" startPc="268442729"/>
+        <entry endPc="268444048" name="hourAngle" stackId="6" startPc="268442729"/>
+        <entry endPc="268444048" name="minAngle" stackId="7" startPc="268442729"/>
+        <entry endPc="268444048" name="hourPt" stackId="8" startPc="268442729"/>
+        <entry endPc="268444048" name="minPt" stackId="9" startPc="268442729"/>
+        <entry endPc="268444048" name="needHalo" stackId="10" startPc="268442729"/>
+        <entry endPc="268444035" name="secAngle" stackId="11" startPc="268443854"/>
+        <entry endPc="268444035" name="secPt" stackId="12" startPc="268443854"/>
+        <entry arg="true" endPc="268444231" name="currentMinute" stackId="1" startPc="268444091"/>
+        <entry endPc="268444219" name="pct" stackId="2" startPc="268444126"/>
+        <entry endPc="268444319" name="info" stackId="1" startPc="268444251"/>
+        <entry arg="true" endPc="268444531" name="dow" stackId="1" startPc="268444403"/>
     </localVars>
     <deviceInfo deviceVersion="3d0fb192a2cf01699aefd0f384af3f527e5885bd" partNumber="006-B3869-00"/>
     <annotations>
@@ -704,81 +713,81 @@
             <param id="fallback"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268441630" name="drawChapterRing" parent="PlanetOrbitView" startPc="268441099">
+        <functionEntry accessMode="public" endPc="268441649" name="drawChapterRing" parent="PlanetOrbitView" startPc="268441099">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268441833" name="reloadSettings" parent="PlanetOrbitView" startPc="268441631">
+        <functionEntry accessMode="public" endPc="268441852" name="reloadSettings" parent="PlanetOrbitView" startPc="268441650">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268442160" name="drawDataOverlay" parent="PlanetOrbitView" startPc="268441834">
+        <functionEntry accessMode="public" endPc="268442179" name="drawDataOverlay" parent="PlanetOrbitView" startPc="268441853">
             <param id="dc"/>
             <param id="currentMinute"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268442363" name="onLayout" parent="PlanetOrbitView" startPc="268442161">
+        <functionEntry accessMode="public" endPc="268442382" name="onLayout" parent="PlanetOrbitView" startPc="268442180">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268442590" name="drawOrbitTracks" parent="PlanetOrbitView" startPc="268442364">
+        <functionEntry accessMode="public" endPc="268442609" name="drawOrbitTracks" parent="PlanetOrbitView" startPc="268442383">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268442672" name="readBoolProp" parent="PlanetOrbitView" startPc="268442591">
+        <functionEntry accessMode="public" endPc="268442691" name="readBoolProp" parent="PlanetOrbitView" startPc="268442610">
             <param id="key"/>
             <param id="fallback"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268442705" name="initialize" parent="PlanetOrbitView" startPc="268442673">
+        <functionEntry accessMode="public" endPc="268442724" name="initialize" parent="PlanetOrbitView" startPc="268442692">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268443996" name="onUpdate" parent="PlanetOrbitView" startPc="268442706">
+        <functionEntry accessMode="public" endPc="268444049" name="onUpdate" parent="PlanetOrbitView" startPc="268442725">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268444037" name="onExitSleep" parent="BaseFaceView" startPc="268443997">
+        <functionEntry accessMode="public" endPc="268444090" name="onExitSleep" parent="BaseFaceView" startPc="268444050">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268444178" name="readBatteryPct" parent="BaseFaceView" startPc="268444038">
+        <functionEntry accessMode="public" endPc="268444231" name="readBatteryPct" parent="BaseFaceView" startPc="268444091">
             <param id="currentMinute"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268444193" name="onShow" parent="BaseFaceView" startPc="268444179">
+        <functionEntry accessMode="public" endPc="268444246" name="onShow" parent="BaseFaceView" startPc="268444232">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268444266" name="readHeartRateString" parent="BaseFaceView" startPc="268444194">
+        <functionEntry accessMode="public" endPc="268444319" name="readHeartRateString" parent="BaseFaceView" startPc="268444247">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268444308" name="invalidateCache" parent="BaseFaceView" startPc="268444267">
+        <functionEntry accessMode="public" endPc="268444361" name="invalidateCache" parent="BaseFaceView" startPc="268444320">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268444349" name="onEnterSleep" parent="BaseFaceView" startPc="268444309">
+        <functionEntry accessMode="public" endPc="268444402" name="onEnterSleep" parent="BaseFaceView" startPc="268444362">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268444478" name="getDayCode" parent="BaseFaceView" startPc="268444350">
+        <functionEntry accessMode="public" endPc="268444531" name="getDayCode" parent="BaseFaceView" startPc="268444403">
             <param id="dow"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268444499" name="initialize" parent="BaseFaceView" startPc="268444479">
+        <functionEntry accessMode="public" endPc="268444552" name="initialize" parent="BaseFaceView" startPc="268444532">
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" name="onHide" parent="BaseFaceView">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268444502" name="onStart" parent="PlanetOrbitApp" startPc="268444500">
+        <functionEntry accessMode="public" endPc="268444555" name="onStart" parent="PlanetOrbitApp" startPc="268444553">
             <param id="state"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268444555" name="onSettingsChanged" parent="PlanetOrbitApp" startPc="268444503">
+        <functionEntry accessMode="public" endPc="268444608" name="onSettingsChanged" parent="PlanetOrbitApp" startPc="268444556">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268444610" name="getInitialView" parent="PlanetOrbitApp" startPc="268444556">
+        <functionEntry accessMode="public" endPc="268444663" name="getInitialView" parent="PlanetOrbitApp" startPc="268444609">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268444631" name="initialize" parent="PlanetOrbitApp" startPc="268444611">
+        <functionEntry accessMode="public" endPc="268444684" name="initialize" parent="PlanetOrbitApp" startPc="268444664">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268444634" name="onStop" parent="PlanetOrbitApp" startPc="268444632">
+        <functionEntry accessMode="public" endPc="268444687" name="onStop" parent="PlanetOrbitApp" startPc="268444685">
             <param id="state"/>
             <documentation/>
         </functionEntry>
